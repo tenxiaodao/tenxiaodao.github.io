@@ -105,6 +105,7 @@ deploy:
   branch: main
 #单个文件夹下的全部文件,把文件放到HTML文件夹下不会被Hexo处理
 skip_render:
+  - games/**
   - HTML/*
 #envelope_comment
 #seehttps://akilar.top/posts/e2d3c450/
