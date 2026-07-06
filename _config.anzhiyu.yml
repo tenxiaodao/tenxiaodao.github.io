@@ -10,6 +10,7 @@ menu:
     留言板: /comments/ || anzhiyu-icon-envelope
 
   我的:
+    # 导航页: /nav/ || anzhiyu-icon-location-dot
     音乐馆: /music/?id=13738866688&server=netease || anzhiyu-icon-music
     # 追番页: /bangumis/ || anzhiyu-icon-bilibili
     相册集: /album/ || anzhiyu-icon-images
@@ -40,6 +41,11 @@ nav:
         - name: 软件/工具
           link: https://pan.quark.cn/s/c98d1ceee692
           icon: https://image.anheyu.com/favicon.ico
+    - title: 常用网站
+      item:
+        - name: 导航页
+          link: /nav/
+          icon: /img/up.jpg
 
 # mourn （哀悼日，指定日期网站简单变灰，不包括滚动条）
 # 注意： 仅网站首页变灰，其他页面正常显示
@@ -1047,17 +1053,17 @@ home_top:
   siteText: hello,wold
   category:
     - name: 前端
-      path: /categories/前端开发/
+      path: /tags/前端/
       shadow: var(--anzhiyu-shadow-blue)
       class: blue
       icon: anzhiyu-icon-dove
     - name: 知识
-      path: /categories/知识分享/
+      path: /categories/技术笔记/
       shadow: var(--anzhiyu-shadow-red)
       class: red
       icon: anzhiyu-icon-fire
     - name: 生活
-      path: /categories/生活日常/
+      path: /categories/生活随笔/
       shadow: var(--anzhiyu-shadow-green)
       class: green
       icon: anzhiyu-icon-book

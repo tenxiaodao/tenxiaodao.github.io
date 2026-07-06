@@ -15,6 +15,7 @@
     "@rollup/rollup-darwin-arm64": "^4.62.0",
     "hexo": "^7.0.0",
     "hexo-bilibili-bangumi": "^1.10.5",
+    "hexo-butterfly-envelope": "^1.0.15",
     "hexo-deployer-git": "^4.0.0",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
