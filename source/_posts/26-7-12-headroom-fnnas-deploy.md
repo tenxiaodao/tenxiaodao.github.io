@@ -32,6 +32,8 @@ CowAgent (zhipu/OpenAI 格式) → headroom (:8787/v1, 压缩上下文) → http
 
 Headroom 是一个透明代理，CowAgent 发的智谱 key 会原样透传到上游，**不用装 cc-switch**。CowAgent 的 `bot_type`、`model`、`zhipu_ai_api_key` 都不动，只改 `zhipu_ai_api_base` 指向 headroom。
 
+> 如果你还没部署 CowAgent，先看 [飞牛 NAS 部署 CowAgent 并开放局域网访问](/cowagent-fnnas-deploy/)，本文假设 CowAgent 已经跑起来并且能用智谱 GLM 正常回复。
+
 ## 先知道这些
 
 1. **安装包很大**：`headroom-ai` 会拖 torch / transformers / opencv / scipy / sentence-transformers / pandas 等一堆 ML 依赖，aarch64 上约 **3–5 GB**，装十几分钟正常。若某个包没有 aarch64 wheel 会尝试源码编译（可能失败，届时单独处理）。
@@ -162,7 +164,48 @@ grep zhipu_ai_api_base /root/CowAgent/config.json
 
 ## 6. 重启 CowAgent
 
-按你平时的方式重启 CowAgent（之前是怎么跑起来的就怎么重启）。然后在网页/微信/飞书发条消息测一下，能正常回复就成。
+改完 `zhipu_ai_api_base` 后必须重启 CowAgent 才能生效。CowAgent 的重启方式取决于它是怎么跑起来的：
+
+### 如果用 systemd 托管（推荐）
+
+```bash
+systemctl restart cowagent
+systemctl status cowagent --no-pager
+```
+
+看到 `active (running)` 即已重启。日志在 `/var/log/cowagent.log`：
+
+```bash
+tail -f /var/log/cowagent.log
+```
+
+> 如果还没给 CowAgent 配 systemd，参考 [CowAgent 部署指南](/cowagent-fnnas-deploy/) 第 4 节。
+
+### 如果用 screen / nohup 跑的
+
+```bash
+# screen 方式
+screen -r cowagent       # 进入会话
+# Ctrl+C 停掉旧进程
+cd /root/CowAgent && source venv/bin/activate && python3 app.py
+# Ctrl+A 再按 D 脱离会话
+
+# nohup 方式
+kill $(pgrep -f cowagent)
+nohup /root/CowAgent/venv/bin/python3 app.py > /var/log/cowagent.log 2>&1 &
+```
+
+### 验证链路
+
+重启后在 Web 控制台或微信/飞书发一条消息，能正常回复就说明整条链路通了——headroom 压缩 + GLM 转发没有断。如果报错，先看两头日志定位：
+
+```bash
+# headroom 日志
+tail -f /var/log/headroom.log
+
+# CowAgent 日志
+tail -f /var/log/cowagent.log
+```
 
 ## 7. 确认压缩在生效
 
@@ -213,3 +256,15 @@ EOF
 ```
 
 然后重启 CowAgent。
+---
+
+## 文件清单
+
+| 路径 | 作用 |
+|------|------|
+| `~/.headroom-venv/` | Headroom 专用 Python 虚拟环境 |
+| `~/.headroom-start.sh` | Headroom 启动脚本（含环境变量配置） |
+| `/etc/systemd/system/headroom.service` | systemd 服务文件 |
+| `/var/log/headroom.log` | Headroom 运行日志 |
+| `/root/CowAgent/config.json` | CowAgent 主配置（`zhipu_ai_api_base` 改成了 headroom） |
+| `/root/CowAgent/config.json.bak.*` | 改配置前的备份（回滚用） |

@@ -5,7 +5,7 @@ tags: [游戏开发, HTML5, Canvas, ECS, JavaScript]
 categories: 游戏开发
 permalink: /strike-force-shoot-em-up/
 slug: strike-force-shoot-em-up
-cover: https://picsum.photos/seed/strikeforce/800/400
+cover: https://bu.dusays.com/2026/08/26/6a8dfd1436433.jpg
 ---
 
 > 一款基于 Entity-Component-System (ECS) 架构的 HTML5 竖屏打飞机游戏——**Strike Force**。Canvas 原生渲染、纯 JS 实现，直接在浏览器里玩。
