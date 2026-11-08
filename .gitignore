@@ -6,3 +6,4 @@ db.json
 .DS_Store
 .github/
 .node/
+.codex/
