@@ -12,7 +12,6 @@
     "version": "7.3.0"
   },
   "dependencies": {
-    "@rollup/rollup-darwin-arm64": "^4.62.0",
     "hexo": "^7.0.0",
     "hexo-bilibili-bangumi": "^1.10.5",
     "hexo-butterfly-envelope": "^1.0.15",
