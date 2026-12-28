@@ -66,35 +66,6 @@
     
     
     <entry>
-      <title>ctf</title>
-      <link href="/ctf/"/>
-      <url>/ctf/</url>
-      
-        <content type="html"><![CDATA[<p>CTF(Capture The Flag,夺旗赛)是一种网络安全竞赛形式,参赛者通过分析、破解各类安全题目获取 flag(一串特定格式的字符串)来得分。本文整理 CTF 各方向的入门资料、练习平台、常用工具与 Writeup 来源,方便随时查阅。</p><span id="more"></span><h2 id="主要方向"><a href="#主要方向" class="headerlink" title="主要方向"></a>主要方向</h2><p>CTF 题目通常按技术方向分类,常见的有以下几类:</p><ul><li><strong>Web</strong>:Web 安全。涉及 SQL 注入、XSS、SSRF、文件上传、文件包含、反序列化、SSTI 模板注入、命令注入等。</li><li><strong>Pwn</strong>:二进制漏洞利用。涉及栈溢出、堆利用(UAF、Double Free、Tcache 攻击等)、格式化字符串漏洞、ROP 等。</li><li><strong>Reverse</strong>:逆向工程。分析二进制程序逻辑还原算法,涉及反汇编、反编译、脱壳、反混淆等。</li><li><strong>Crypto</strong>:密码学。涉及 RSA、AES、DES、古典密码、椭圆曲线、哈希碰撞等。</li><li><strong>Misc</strong>:杂项。涉及隐写术、流量分析、数字取证、内存取证、编码转换、脑洞题等。</li><li><strong>其他方向</strong>:Mobile(安卓逆向)、IoT(固件分析)、区块链智能合约安全等。</li></ul><h2 id="知识库与教程"><a href="#知识库与教程" class="headerlink" title="知识库与教程"></a>知识库与教程</h2><ul><li><a href="https://ctf-wiki.org/">CTF Wiki</a>:中文最系统的 CTF 知识库,涵盖各方向基础到进阶,入门必看。</li><li><a href="https://github.com/firmianalive/ctf-wiki">CTF All In One</a>:GitHub 上的综合资料。</li><li>书籍推荐:<ul><li>《从0到1:CTFer成长之路》—— 适合入门,覆盖各方向基础。</li><li>《CTF特训营》—— 较为系统的实战训练。</li><li>《密码学原理与实践》—— Crypto 方向理论补充。</li><li>《加密与解密》(段钢)—— Reverse 方向经典。</li></ul></li></ul><h2 id="练习平台"><a href="#练习平台" class="headerlink" title="练习平台"></a>练习平台</h2><table><thead><tr><th>平台</th><th>地址</th><th>特点</th></tr></thead><tbody><tr><td>BUUCTF</td><td><a href="https://buuoj.cn/">https://buuoj.cn</a></td><td>国内最常用,题目丰富,收录大量历年赛题</td></tr><tr><td>攻防世界</td><td><a href="https://adworld.xctf.org.cn/">https://adworld.xctf.org.cn</a></td><td>XCTF 旗下,按难度分级,适合刷题</td></tr><tr><td>CTFHub</td><td><a href="https://www.ctfhub.com/">https://www.ctfhub.com</a></td><td>技能树式引导学习,适合入门</td></tr><tr><td>NSSCTF</td><td><a href="https://www.nssctf.cn/">https://www.nssctf.cn</a></td><td>国内平台,题目持续更新</td></tr><tr><td>BugKu</td><td><a href="https://ctf.bugku.com/">https://ctf.bugku.com</a></td><td>老牌平台,Misc 题较多</td></tr><tr><td>PicoCTF</td><td><a href="https://picoctf.org/">https://picoctf.org</a></td><td>卡内基梅隆出品,英文,非常适合零基础入门</td></tr><tr><td>HackTheBox</td><td><a href="https://www.hackthebox.com/">https://www.hackthebox.com</a></td><td>偏渗透测试,实战性强</td></tr><tr><td>TryHackMe</td><td><a href="https://tryhackme.com/">https://tryhackme.com</a></td><td>引导式学习路径,适合新手</td></tr><tr><td>RootMe</td><td><a href="https://www.root-me.org/">https://www.root-me.org</a></td><td>法语&#x2F;英语,题目质量高</td></tr><tr><td>CTFtime</td><td><a href="https://ctftime.org/">https://ctftime.org</a></td><td>全球赛事日历与 Writeup 聚合</td></tr></tbody></table><h2 id="常用工具"><a href="#常用工具" class="headerlink" title="常用工具"></a>常用工具</h2><h3 id="Web"><a href="#Web" class="headerlink" title="Web"></a>Web</h3><ul><li><strong>Burp Suite</strong>:抓包、重放、爆破,Web 题必备。</li><li><strong>sqlmap</strong>:自动化 SQL 注入检测与利用。</li><li><strong>dirsearch &#x2F; gobuster</strong>:目录与文件爆破。</li><li><strong>AntSword(蚁剑)&#x2F; Godzilla(哥斯拉)</strong>:WebShell 管理。</li><li><strong>wfuzz</strong>:模糊测试参数与路径。</li></ul><h3 id="Pwn"><a href="#Pwn" class="headerlink" title="Pwn"></a>Pwn</h3><ul><li><strong>pwntools</strong>:Python 库,编写 exp 脚本的核心工具。</li><li><strong>gdb + pwndbg &#x2F; gef &#x2F; peda</strong>:动态调试插件,增强 gdb。</li><li><strong>ROPgadget &#x2F; ropper</strong>:查找 ROP 链 gadget。</li><li><strong>one_gadget</strong>:查找 libc 中的单 gadget execve。</li><li><strong>LibcSearcher &#x2F; libc-database</strong>:根据泄漏地址匹配 libc 版本。</li><li><strong>checksec</strong>:查看二进制保护机制(NX、Canary、PIE 等)。</li></ul><h3 id="Reverse"><a href="#Reverse" class="headerlink" title="Reverse"></a>Reverse</h3><ul><li><strong>IDA Pro</strong>:反汇编与反编译标杆(有免费版)。</li><li><strong>Ghidra</strong>:NSA 开源的逆向套件,免费功能强。</li><li><strong>x64dbg &#x2F; x32dbg</strong>:Windows 动态调试。</li><li><strong>dnSpy &#x2F; ILSpy</strong>:.NET 程序反编译。</li><li><strong>jd-gui</strong>:Java 反编译。</li><li><strong>APKTool &#x2F; jadx &#x2F; frida</strong>:安卓逆向与 Hook。</li></ul><h3 id="Crypto"><a href="#Crypto" class="headerlink" title="Crypto"></a>Crypto</h3><ul><li><strong>SageMath</strong>:代数与数论计算利器,RSA 题常客。</li><li><strong>CyberChef</strong>:编码&#x2F;解码&#x2F;加密一站式网页工具。</li><li><strong>yafu</strong>:大数分解。</li><li><strong>RSAtool &#x2F; RsaCtfTool</strong>:RSA 攻击工具集。</li><li><strong>openssl</strong>:证书与密钥分析命令行工具。</li></ul><h3 id="Misc"><a href="#Misc" class="headerlink" title="Misc"></a>Misc</h3><ul><li><strong>010 Editor</strong>:十六进制编辑,带模板解析。</li><li><strong>StegSolve</strong>:图片隐写分析。</li><li><strong>binwalk &#x2F; foremost</strong>:文件提取与分离。</li><li><strong>Audacity</strong>:音频隐写查看频谱图。</li><li><strong>Wireshark &#x2F; tshark</strong>:流量包分析。</li><li><strong>Volatility</strong>:内存取证分析框架。</li><li><strong>Zsteg</strong>:PNG&#x2F;BMP LSB 隐写检测。</li><li><strong>ExifTool</strong>:查看图片元数据。</li></ul><h2 id="Writeup-与资讯来源"><a href="#Writeup-与资讯来源" class="headerlink" title="Writeup 与资讯来源"></a>Writeup 与资讯来源</h2><ul><li><a href="https://ctftime.org/writeups">CTFtime Writeups</a>:全球赛事题解聚合。</li><li><a href="https://xz.aliyun.com/">先知社区</a>:阿里安全的攻防技术文章。</li><li><a href="https://www.anquanke.com/">安全客</a>:安全资讯与技术文章。</li><li>GitHub:搜索各高校与战队仓库(如 <code>xxx-ctf-team/writeup</code>)。</li><li>个人博客:多关注常年打比赛的师傅们的博客。</li></ul><h2 id="学习建议"><a href="#学习建议" class="headerlink" title="学习建议"></a>学习建议</h2><ol><li>先确定一到两个感兴趣的方向深入,而非全面铺开。</li><li>从 PicoCTF &#x2F; CTFHub 技能树入门,建立基础概念。</li><li>刷 BUUCTF &#x2F; 攻防世界积累题型,遇到不会的题看 Writeup 复现。</li><li>组队参加线上比赛(如强网杯、网鼎杯、DASCTF),实战中成长最快。</li><li>养成记笔记习惯,整理自己的 exp 模板与工具清单。</li></ol>]]></content>
-      
-      
-      <categories>
-          
-          <category> 安全 </category>
-          
-      </categories>
-      
-      
-        <tags>
-            
-            <tag> CTF </tag>
-            
-            <tag> 安全 </tag>
-            
-            <tag> 学习笔记 </tag>
-            
-        </tags>
-      
-    </entry>
-    
-    
-    
-    <entry>
       <title>信息安全管理与评估 - 省赛备考资料</title>
       <link href="/xin-xi-an-quan-guan-li-yu-ping-gu-sheng-sai-bei-kao-zi-liao/"/>
       <url>/xin-xi-an-quan-guan-li-yu-ping-gu-sheng-sai-bei-kao-zi-liao/</url>
@@ -116,6 +87,35 @@
             <tag> 技能大赛 </tag>
             
             <tag> 备考 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>ctf</title>
+      <link href="/ctf/"/>
+      <url>/ctf/</url>
+      
+        <content type="html"><![CDATA[<p>CTF(Capture The Flag,夺旗赛)是一种网络安全竞赛形式,参赛者通过分析、破解各类安全题目获取 flag(一串特定格式的字符串)来得分。本文整理 CTF 各方向的入门资料、练习平台、常用工具与 Writeup 来源,方便随时查阅。</p><span id="more"></span><h2 id="主要方向"><a href="#主要方向" class="headerlink" title="主要方向"></a>主要方向</h2><p>CTF 题目通常按技术方向分类,常见的有以下几类:</p><ul><li><strong>Web</strong>:Web 安全。涉及 SQL 注入、XSS、SSRF、文件上传、文件包含、反序列化、SSTI 模板注入、命令注入等。</li><li><strong>Pwn</strong>:二进制漏洞利用。涉及栈溢出、堆利用(UAF、Double Free、Tcache 攻击等)、格式化字符串漏洞、ROP 等。</li><li><strong>Reverse</strong>:逆向工程。分析二进制程序逻辑还原算法,涉及反汇编、反编译、脱壳、反混淆等。</li><li><strong>Crypto</strong>:密码学。涉及 RSA、AES、DES、古典密码、椭圆曲线、哈希碰撞等。</li><li><strong>Misc</strong>:杂项。涉及隐写术、流量分析、数字取证、内存取证、编码转换、脑洞题等。</li><li><strong>其他方向</strong>:Mobile(安卓逆向)、IoT(固件分析)、区块链智能合约安全等。</li></ul><h2 id="知识库与教程"><a href="#知识库与教程" class="headerlink" title="知识库与教程"></a>知识库与教程</h2><ul><li><a href="https://ctf-wiki.org/">CTF Wiki</a>:中文最系统的 CTF 知识库,涵盖各方向基础到进阶,入门必看。</li><li><a href="https://github.com/firmianalive/ctf-wiki">CTF All In One</a>:GitHub 上的综合资料。</li><li>书籍推荐:<ul><li>《从0到1:CTFer成长之路》—— 适合入门,覆盖各方向基础。</li><li>《CTF特训营》—— 较为系统的实战训练。</li><li>《密码学原理与实践》—— Crypto 方向理论补充。</li><li>《加密与解密》(段钢)—— Reverse 方向经典。</li></ul></li></ul><h2 id="练习平台"><a href="#练习平台" class="headerlink" title="练习平台"></a>练习平台</h2><table><thead><tr><th>平台</th><th>地址</th><th>特点</th></tr></thead><tbody><tr><td>BUUCTF</td><td><a href="https://buuoj.cn/">https://buuoj.cn</a></td><td>国内最常用,题目丰富,收录大量历年赛题</td></tr><tr><td>攻防世界</td><td><a href="https://adworld.xctf.org.cn/">https://adworld.xctf.org.cn</a></td><td>XCTF 旗下,按难度分级,适合刷题</td></tr><tr><td>CTFHub</td><td><a href="https://www.ctfhub.com/">https://www.ctfhub.com</a></td><td>技能树式引导学习,适合入门</td></tr><tr><td>NSSCTF</td><td><a href="https://www.nssctf.cn/">https://www.nssctf.cn</a></td><td>国内平台,题目持续更新</td></tr><tr><td>BugKu</td><td><a href="https://ctf.bugku.com/">https://ctf.bugku.com</a></td><td>老牌平台,Misc 题较多</td></tr><tr><td>PicoCTF</td><td><a href="https://picoctf.org/">https://picoctf.org</a></td><td>卡内基梅隆出品,英文,非常适合零基础入门</td></tr><tr><td>HackTheBox</td><td><a href="https://www.hackthebox.com/">https://www.hackthebox.com</a></td><td>偏渗透测试,实战性强</td></tr><tr><td>TryHackMe</td><td><a href="https://tryhackme.com/">https://tryhackme.com</a></td><td>引导式学习路径,适合新手</td></tr><tr><td>RootMe</td><td><a href="https://www.root-me.org/">https://www.root-me.org</a></td><td>法语&#x2F;英语,题目质量高</td></tr><tr><td>CTFtime</td><td><a href="https://ctftime.org/">https://ctftime.org</a></td><td>全球赛事日历与 Writeup 聚合</td></tr></tbody></table><h2 id="常用工具"><a href="#常用工具" class="headerlink" title="常用工具"></a>常用工具</h2><h3 id="Web"><a href="#Web" class="headerlink" title="Web"></a>Web</h3><ul><li><strong>Burp Suite</strong>:抓包、重放、爆破,Web 题必备。</li><li><strong>sqlmap</strong>:自动化 SQL 注入检测与利用。</li><li><strong>dirsearch &#x2F; gobuster</strong>:目录与文件爆破。</li><li><strong>AntSword(蚁剑)&#x2F; Godzilla(哥斯拉)</strong>:WebShell 管理。</li><li><strong>wfuzz</strong>:模糊测试参数与路径。</li></ul><h3 id="Pwn"><a href="#Pwn" class="headerlink" title="Pwn"></a>Pwn</h3><ul><li><strong>pwntools</strong>:Python 库,编写 exp 脚本的核心工具。</li><li><strong>gdb + pwndbg &#x2F; gef &#x2F; peda</strong>:动态调试插件,增强 gdb。</li><li><strong>ROPgadget &#x2F; ropper</strong>:查找 ROP 链 gadget。</li><li><strong>one_gadget</strong>:查找 libc 中的单 gadget execve。</li><li><strong>LibcSearcher &#x2F; libc-database</strong>:根据泄漏地址匹配 libc 版本。</li><li><strong>checksec</strong>:查看二进制保护机制(NX、Canary、PIE 等)。</li></ul><h3 id="Reverse"><a href="#Reverse" class="headerlink" title="Reverse"></a>Reverse</h3><ul><li><strong>IDA Pro</strong>:反汇编与反编译标杆(有免费版)。</li><li><strong>Ghidra</strong>:NSA 开源的逆向套件,免费功能强。</li><li><strong>x64dbg &#x2F; x32dbg</strong>:Windows 动态调试。</li><li><strong>dnSpy &#x2F; ILSpy</strong>:.NET 程序反编译。</li><li><strong>jd-gui</strong>:Java 反编译。</li><li><strong>APKTool &#x2F; jadx &#x2F; frida</strong>:安卓逆向与 Hook。</li></ul><h3 id="Crypto"><a href="#Crypto" class="headerlink" title="Crypto"></a>Crypto</h3><ul><li><strong>SageMath</strong>:代数与数论计算利器,RSA 题常客。</li><li><strong>CyberChef</strong>:编码&#x2F;解码&#x2F;加密一站式网页工具。</li><li><strong>yafu</strong>:大数分解。</li><li><strong>RSAtool &#x2F; RsaCtfTool</strong>:RSA 攻击工具集。</li><li><strong>openssl</strong>:证书与密钥分析命令行工具。</li></ul><h3 id="Misc"><a href="#Misc" class="headerlink" title="Misc"></a>Misc</h3><ul><li><strong>010 Editor</strong>:十六进制编辑,带模板解析。</li><li><strong>StegSolve</strong>:图片隐写分析。</li><li><strong>binwalk &#x2F; foremost</strong>:文件提取与分离。</li><li><strong>Audacity</strong>:音频隐写查看频谱图。</li><li><strong>Wireshark &#x2F; tshark</strong>:流量包分析。</li><li><strong>Volatility</strong>:内存取证分析框架。</li><li><strong>Zsteg</strong>:PNG&#x2F;BMP LSB 隐写检测。</li><li><strong>ExifTool</strong>:查看图片元数据。</li></ul><h2 id="Writeup-与资讯来源"><a href="#Writeup-与资讯来源" class="headerlink" title="Writeup 与资讯来源"></a>Writeup 与资讯来源</h2><ul><li><a href="https://ctftime.org/writeups">CTFtime Writeups</a>:全球赛事题解聚合。</li><li><a href="https://xz.aliyun.com/">先知社区</a>:阿里安全的攻防技术文章。</li><li><a href="https://www.anquanke.com/">安全客</a>:安全资讯与技术文章。</li><li>GitHub:搜索各高校与战队仓库(如 <code>xxx-ctf-team/writeup</code>)。</li><li>个人博客:多关注常年打比赛的师傅们的博客。</li></ul><h2 id="学习建议"><a href="#学习建议" class="headerlink" title="学习建议"></a>学习建议</h2><ol><li>先确定一到两个感兴趣的方向深入,而非全面铺开。</li><li>从 PicoCTF &#x2F; CTFHub 技能树入门,建立基础概念。</li><li>刷 BUUCTF &#x2F; 攻防世界积累题型,遇到不会的题看 Writeup 复现。</li><li>组队参加线上比赛(如强网杯、网鼎杯、DASCTF),实战中成长最快。</li><li>养成记笔记习惯,整理自己的 exp 模板与工具清单。</li></ol>]]></content>
+      
+      
+      <categories>
+          
+          <category> 安全 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> CTF </tag>
+            
+            <tag> 安全 </tag>
+            
+            <tag> 学习笔记 </tag>
             
         </tags>
       
@@ -146,9 +146,9 @@
             
             <tag> 飞牛NAS </tag>
             
-            <tag> chatgpt-on-wechat </tag>
-            
             <tag> 局域网 </tag>
+            
+            <tag> chatgpt-on-wechat </tag>
             
         </tags>
       
@@ -173,11 +173,11 @@
       
         <tags>
             
+            <tag> Headroom </tag>
+            
             <tag> CowAgent </tag>
             
             <tag> 飞牛NAS </tag>
-            
-            <tag> Headroom </tag>
             
             <tag> GLM </tag>
             
@@ -210,19 +210,19 @@
       
         <tags>
             
-            <tag> Claude Code </tag>
-            
             <tag> Headroom </tag>
             
             <tag> GLM </tag>
+            
+            <tag> 智谱 </tag>
+            
+            <tag> Claude Code </tag>
             
             <tag> cc-switch </tag>
             
             <tag> 省钱 </tag>
             
             <tag> 代理 </tag>
-            
-            <tag> 智谱 </tag>
             
         </tags>
       
@@ -251,11 +251,11 @@
             
             <tag> 跨平台 </tag>
             
-            <tag> 局域网 </tag>
-            
             <tag> Synergy </tag>
             
             <tag> 键鼠共享 </tag>
+            
+            <tag> 局域网 </tag>
             
         </tags>
       
@@ -631,9 +631,9 @@
             
             <tag> Hexo </tag>
             
-            <tag> CI/CD </tag>
-            
             <tag> GitHub Actions </tag>
+            
+            <tag> CI/CD </tag>
             
             <tag> 自动化部署 </tag>
             
@@ -662,9 +662,9 @@
             
             <tag> Hexo </tag>
             
-            <tag> CI/CD </tag>
-            
             <tag> GitHub Actions </tag>
+            
+            <tag> CI/CD </tag>
             
             <tag> 自动化部署 </tag>
             
@@ -1274,8 +1274,8 @@
     
     <entry>
       <title>Scrapy 安装与部署详细教程</title>
-      <link href="/scrapy-an-zhuang-yu-bu-shu-xiang-xi-jiao-cheng/"/>
-      <url>/scrapy-an-zhuang-yu-bu-shu-xiang-xi-jiao-cheng/</url>
+      <link href="/scrapy-linux/"/>
+      <url>/scrapy-linux/</url>
       
         <content type="html"><![CDATA[<h1 id="Linux-系统下的-Scrapy-安装与部署教程"><a href="#Linux-系统下的-Scrapy-安装与部署教程" class="headerlink" title="Linux 系统下的 Scrapy 安装与部署教程"></a><strong>Linux 系统下的 Scrapy 安装与部署教程</strong></h1><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a><strong>前言</strong></h2><p>Scrapy 是一个强大的 Python 爬虫框架，适用于快速、高效地抓取网页数据。本文将详细介绍如何在 Linux 系统中安装和配置 Scrapy，并创建一个简单的爬虫项目。</p><hr><h2 id="1-环境准备"><a href="#1-环境准备" class="headerlink" title="1. 环境准备"></a><strong>1. 环境准备</strong></h2><p>在 Linux 下安装 Scrapy 的要求如下：</p><ul><li><strong>Python 3.6 及以上版本</strong>：Scrapy 支持 Python 3.6 及以上版本。</li><li><strong>pip</strong>：Python 的包管理工具，用于安装 Scrapy 及其依赖项。</li></ul><hr><h2 id="2-安装-Python-和-pip"><a href="#2-安装-Python-和-pip" class="headerlink" title="2. 安装 Python 和 pip"></a><strong>2. 安装 Python 和 pip</strong></h2><h3 id="2-1-检查系统是否已安装-Python-和-pip"><a href="#2-1-检查系统是否已安装-Python-和-pip" class="headerlink" title="2.1 检查系统是否已安装 Python 和 pip"></a><strong>2.1 检查系统是否已安装 Python 和 pip</strong></h3><p>在终端中执行以下命令，检查 Python 和 pip 的版本：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">python3 --version</span><br><span class="line">pip3 --version</span><br></pre></td></tr></table></figure><p>如果已经安装 Python 3 和 pip 3，你将会看到相应的版本号。如果没有安装或版本不符合要求，接着执行以下步骤进行安装。</p><h3 id="2-2-安装-Python-3-和-pip"><a href="#2-2-安装-Python-3-和-pip" class="headerlink" title="2.2. 安装 Python 3 和 pip"></a><strong>2.2. 安装 Python 3 和 pip</strong></h3><p>在 Ubuntu 或 Debian 系统上，可以通过 <code>apt</code> 来安装 Python 3 和 pip 3：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br><span class="line"><span class="built_in">sudo</span> apt install python3 python3-pip</span><br></pre></td></tr></table></figure><p>对于 CentOS&#x2F;RHEL，使用以下命令安装 Python 3：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> yum install python3</span><br></pre></td></tr></table></figure><p>安装完成后，再次验证 Python 和 pip 是否已正确安装：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">python3 --version</span><br><span class="line">pip3 --version</span><br></pre></td></tr></table></figure><h2 id="3-安装-Scrapy-所需的依赖"><a href="#3-安装-Scrapy-所需的依赖" class="headerlink" title="3. 安装 Scrapy 所需的依赖"></a><strong>3. 安装 Scrapy 所需的依赖</strong></h2><p>在 Linux 上安装 Scrapy 需要一些系统库和 Python 扩展包。在大多数情况下，Scrapy 依赖的库会自动安装，但建议手动安装一些系统工具和编译库以避免潜在的问题。</p><h3 id="3-1-安装必要的系统库"><a href="#3-1-安装必要的系统库" class="headerlink" title="3.1. 安装必要的系统库"></a><strong>3.1. 安装必要的系统库</strong></h3><p>在基于 Debian 的系统上，你可以使用以下命令安装 Scrapy 所需的基础库：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install build-essential libssl-dev libffi-dev python3-dev</span><br></pre></td></tr></table></figure><p>对于 CentOS 或 RHEL 系统，使用以下命令：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> yum groupinstall <span class="string">&quot;Development Tools&quot;</span></span><br><span class="line"><span class="built_in">sudo</span> yum install libffi-devel openssl-devel</span><br></pre></td></tr></table></figure><p>这些库会帮助你在编译和安装 Scrapy 依赖时避免常见的编译问题。</p><h3 id="3-2-安装-Twisted-依赖"><a href="#3-2-安装-Twisted-依赖" class="headerlink" title="3.2. 安装 Twisted 依赖"></a><strong>3.2. 安装 Twisted 依赖</strong></h3><p>Twisted 是 Scrapy 依赖的异步网络框架，在某些系统上，安装 Twisted 需要额外的步骤：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install python3-lxml</span><br></pre></td></tr></table></figure><p>对于 CentOS：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> yum install python3-lxml</span><br></pre></td></tr></table></figure><h2 id="4-安装-Scrapy"><a href="#4-安装-Scrapy" class="headerlink" title="4. 安装 Scrapy"></a><strong>4. 安装 Scrapy</strong></h2><p>一旦环境准备好了，就可以使用 <code>pip3</code> 安装 Scrapy。这里使用 <code>pip3</code> 来确保 Python 3 版本的包管理工具。</p><h3 id="4-1-使用-pip-安装-Scrapy"><a href="#4-1-使用-pip-安装-Scrapy" class="headerlink" title="4.1. 使用 pip 安装 Scrapy"></a><strong>4.1. 使用 pip 安装 Scrapy</strong></h3><p>在终端中运行以下命令安装 Scrapy：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip3 install scrapy</span><br></pre></td></tr></table></figure><p>这会自动安装 Scrapy 以及所有必要的依赖项，包括 <code>Twisted</code>、<code>lxml</code>、<code>cssselect</code> 等。</p><h3 id="4-2-验证安装"><a href="#4-2-验证安装" class="headerlink" title="4.2. 验证安装"></a><strong>4.2. 验证安装</strong></h3><p>安装完成后，运行以下命令来检查 Scrapy 是否成功安装：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">scrapy version</span><br></pre></td></tr></table></figure><p>如果你看到 Scrapy 的版本号，说明安装成功。</p><h2 id="5-创建-Scrapy-项目"><a href="#5-创建-Scrapy-项目" class="headerlink" title="5. 创建 Scrapy 项目"></a><strong>5. 创建 Scrapy 项目</strong></h2><p>现在 Scrapy 已经成功安装，你可以开始创建第一个 Scrapy 项目。</p><h3 id="5-1-创建新项目"><a href="#5-1-创建新项目" class="headerlink" title="5.1. 创建新项目"></a><strong>5.1. 创建新项目</strong></h3><ol><li><p>在终端中，导航到你希望存放项目的目录，例如：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cd</span> ~/projects</span><br></pre></td></tr></table></figure></li><li><p>使用以下命令创建一个新的 Scrapy 项目：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">scrapy startproject myproject</span><br></pre></td></tr></table></figure></li></ol><p>这将创建一个名为 <code>myproject</code> 的文件夹，其中包含 Scrapy 项目的基础结构。</p><h3 id="5-2-项目目录结构"><a href="#5-2-项目目录结构" class="headerlink" title="5.2. 项目目录结构"></a><strong>5.2. 项目目录结构</strong></h3><p>Scrapy 项目结构如下：</p><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">myproject/</span><br><span class="line">    scrapy.cfg</span><br><span class="line">    myproject/</span><br><span class="line">        __init__.py</span><br><span class="line">        items.py</span><br><span class="line">        middlewares.py</span><br><span class="line">        pipelines.py</span><br><span class="line">        settings.py</span><br><span class="line">        spiders/</span><br><span class="line">            __init__.py</span><br></pre></td></tr></table></figure><ul><li><code>spiders/</code> 是定义爬虫的地方。</li><li><code>settings.py</code> 是项目的全局配置文件。</li></ul><h2 id="6-编写你的第一个爬虫"><a href="#6-编写你的第一个爬虫" class="headerlink" title="6. 编写你的第一个爬虫"></a><strong>6. 编写你的第一个爬虫</strong></h2><p>在项目结构中，<code>spiders/</code> 目录用来定义爬虫。接下来，我们将创建一个简单的爬虫，抓取示例网站 <code>example.com</code> 的标题。</p><h3 id="6-1-创建爬虫"><a href="#6-1-创建爬虫" class="headerlink" title="6.1. 创建爬虫"></a><strong>6.1. 创建爬虫</strong></h3><ol><li><p>在 <code>spiders/</code> 目录中，创建一个名为 <code>example_spider.py</code> 的 Python 文件：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cd</span> myproject/myproject/spiders</span><br><span class="line"><span class="built_in">touch</span> example_spider.py</span><br></pre></td></tr></table></figure></li><li><p>编辑 <code>example_spider.py</code> 文件并添加以下代码：</p><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> scrapy</span><br><span class="line"></span><br><span class="line"><span class="keyword">class</span> <span class="title class_">ExampleSpider</span>(scrapy.Spider):</span><br><span class="line">    name = <span class="string">&quot;example&quot;</span></span><br><span class="line">    start_urls = [</span><br><span class="line">        <span class="string">&#x27;https://example.com&#x27;</span>,</span><br><span class="line">    ]</span><br><span class="line"></span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">parse</span>(<span class="params">self, response</span>):</span><br><span class="line">        page_title = response.css(<span class="string">&#x27;title::text&#x27;</span>).get()</span><br><span class="line">        <span class="keyword">yield</span> &#123;<span class="string">&#x27;title&#x27;</span>: page_title&#125;</span><br></pre></td></tr></table></figure></li></ol><h3 id="6-2-运行爬虫"><a href="#6-2-运行爬虫" class="headerlink" title="6.2. 运行爬虫"></a><strong>6.2. 运行爬虫</strong></h3><p>在项目的根目录下，运行以下命令来启动爬虫：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">scrapy crawl example</span><br></pre></td></tr></table></figure><p>这个命令将会启动爬虫并在终端中输出抓取到的网页标题。</p><h3 id="6-3-保存抓取数据"><a href="#6-3-保存抓取数据" class="headerlink" title="6.3. 保存抓取数据"></a><strong>6.3. 保存抓取数据</strong></h3><p>你可以将抓取到的数据保存为 JSON 文件，使用以下命令：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">scrapy crawl example -o output.json</span><br></pre></td></tr></table></figure><p>这会将抓取到的网页标题保存到 <code>output.json</code> 文件中。</p><h2 id="7-常见问题与解决"><a href="#7-常见问题与解决" class="headerlink" title="7. 常见问题与解决"></a><strong>7. 常见问题与解决</strong></h2><h3 id="7-1-Twisted-相关问题"><a href="#7-1-Twisted-相关问题" class="headerlink" title="7.1. Twisted 相关问题"></a><strong>7.1. Twisted 相关问题</strong></h3><p>如果在安装 Scrapy 或 Twisted 时遇到编译错误，可以先安装 Twisted 的预编译版本：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip3 install twisted</span><br></pre></td></tr></table></figure><h3 id="7-2-缺少编译工具"><a href="#7-2-缺少编译工具" class="headerlink" title="7.2. 缺少编译工具"></a><strong>7.2. 缺少编译工具</strong></h3><p>如果在安装过程中遇到任何编译错误，通常是因为缺少必要的编译工具。确保你已经安装了 <code>build-essential</code> 或类似的开发工具包。</p><h3 id="7-3-安装虚拟环境（可选）"><a href="#7-3-安装虚拟环境（可选）" class="headerlink" title="7.3. 安装虚拟环境（可选）"></a><strong>7.3. 安装虚拟环境（可选）</strong></h3><p>为了避免包之间的冲突，建议使用虚拟环境管理 Python 项目。你可以使用 <code>virtualenv</code> 或 <code>venv</code> 来创建隔离的 Python 环境：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install python3-venv</span><br><span class="line">python3 -m venv scrapyenv</span><br><span class="line"><span class="built_in">source</span> scrapyenv/bin/activate</span><br></pre></td></tr></table></figure><p>在虚拟环境中，你可以按照本文的步骤安装 Scrapy 和所有依赖项。</p><h2 id="8-总结"><a href="#8-总结" class="headerlink" title="8. 总结"></a><strong>8. 总结</strong></h2><ul><li>本教程详细介绍了如何在 Linux 环境下安装和配置 Scrapy 爬虫框架，包括安装 Python、pip 和 Scrapy 依赖库。</li><li>在 Linux 上安装 Scrapy 相对 Windows 更加简便，因为大多数必要的编译工具和库在 Linux 系统中已经存在或可以轻松安装。</li><li>完成安装后，你可以创建 Scrapy 项目并开始编写爬虫，使用 Scrapy 高效地抓取网页数据。</li></ul>]]></content>
       
