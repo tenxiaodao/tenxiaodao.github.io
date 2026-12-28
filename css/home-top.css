@@ -1,0 +1,17 @@
+/* 推荐区关闭时，让标语和分类填满原来的两栏。 */
+#home_top #bannerGroup:only-of-type {
+  width: 100%;
+}
+
+@media screen and (max-width: 1200px) {
+  #bannerGroup:only-of-type .categoryGroup {
+    flex-direction: row;
+    height: 4rem;
+  }
+
+  #bannerGroup:only-of-type .categoryItem {
+    display: block;
+    min-width: 0;
+    height: 100%;
+  }
+}
