@@ -1,6 +1,7 @@
 ---
 title: 在 OECT 上部署 OpenClaw 并接入微信
 date: 2026-06-22 22:00:00
+updated: 2026-06-22 22:00:00
 tags:
   - OpenClaw
   - OECT
@@ -9,11 +10,12 @@ tags:
   - 部署
 categories: AI 探索
 cover: https://bu.dusays.com/2026/06/19/6a34ba5a4e2ed.webp
+aside: false
+sticky: false
 permalink: /deploy-openclaw-on-oect-with-wechat/
 slug: deploy-openclaw-on-oect-with-wechat
 description: 本文记录在 OECT 平台上部署 OpenClaw AI 助手，并通过微信公众号/个人微信与其交互的完整流程，含能力介绍、部署配置与使用技巧。
 comments: true
-aside: false
 ---
 
 # 前言

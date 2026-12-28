@@ -1,11 +1,19 @@
 ---
 title: Strike Force - 我用 ECS 架构做了一款打飞机小游戏
 date: 2026-06-24 23:59:00
-tags: [游戏开发, HTML5, Canvas, ECS, JavaScript]
+updated: 2026-06-24 23:59:00
+tags:
+  - 游戏开发
+  - HTML5
+  - Canvas
+  - ECS
+  - JavaScript
 categories: 游戏开发
+cover: https://bu.dusays.com/2026/08/26/6a8dfd1436433.jpg
+aside: true
+sticky: false
 permalink: /strike-force-shoot-em-up/
 slug: strike-force-shoot-em-up
-cover: https://bu.dusays.com/2026/08/26/6a8dfd1436433.jpg
 ---
 
 > 一款基于 Entity-Component-System (ECS) 架构的 HTML5 竖屏打飞机游戏——**Strike Force**。Canvas 原生渲染、纯 JS 实现，直接在浏览器里玩。

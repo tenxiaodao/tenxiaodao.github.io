@@ -1,6 +1,7 @@
 ---
 title: 我的 Homelab 全家桶
 date: 2026-06-17 16:00:00
+updated: 2026-06-17 16:00:00
 tags:
   - Homelab
   - NAS
@@ -8,6 +9,8 @@ tags:
   - 设备
 categories: 网络运维
 cover: https://bu.dusays.com/2026/06/17/6a32390e62dd0.webp
+aside: true
+sticky: false
 permalink: /my-homelab-setup/
 slug: my-homelab-setup
 ---

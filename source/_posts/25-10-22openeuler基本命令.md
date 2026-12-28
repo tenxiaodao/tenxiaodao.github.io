@@ -1,13 +1,16 @@
 ---
 title: openEuler 常用命令与管理指南
 date: 2025-10-22 16:05:21
+updated: 2025-10-22 16:05:21
 tags:
   - openEuler
   - Linux
   - 运维
-cover: https://bu.dusays.com/2025/10/22/68f8a07a013b1.webp
 categories: Linux
 series: Linux 入门系列
+cover: https://bu.dusays.com/2025/10/22/68f8a07a013b1.webp
+aside: true
+sticky: false
 permalink: /openeuler-chang-yong-ming-ling-yu-guan-li-zhi-nan/
 slug: openeuler-chang-yong-ming-ling-yu-guan-li-zhi-nan
 ---

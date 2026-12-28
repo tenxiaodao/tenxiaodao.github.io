@@ -1,16 +1,19 @@
 ---
 title: 在windows11下用wsl2安装Ubuntu子系统安装kvm运行macos
 date: 2024-10-05 13:32:04
+updated: 2024-10-05 13:32:04
 tags:
   - WSL2
   - KVM
   - macOS
   - Ubuntu
-cover: https://bu.dusays.com/2025/10/18/68f395aef2c48.webp
 # comments: false
 # aside: false
 
 categories: 苹果生态
+cover: https://bu.dusays.com/2025/10/18/68f395aef2c48.webp
+aside: true
+sticky: false
 permalink: /zai-windows11-xia-yong-wsl2-an-zhuang-ubuntu-zi-xi-tong-an-zhuang-kvm-yun-xing-macos/
 slug: zai-windows11-xia-yong-wsl2-an-zhuang-ubuntu-zi-xi-tong-an-zhuang-kvm-yun-xing-macos
 ---

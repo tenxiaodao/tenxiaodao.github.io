@@ -1,13 +1,15 @@
 ---
 title: Windows系统下载仓储站
 date: 2025-04-07 19:37:30
+updated: 2025-04-07 19:37:30
 tags:
   - windows镜像
-cover: https://bu.dusays.com/2025/10/18/68f395b40583f.webp
 categories: 工具资源
+cover: https://bu.dusays.com/2025/10/18/68f395b40583f.webp
+aside: true
+sticky: false
 permalink: /windows-xi-tong-xia-zai-cang-chu-zhan/
 slug: windows-xi-tong-xia-zai-cang-chu-zhan
-sticky:
 ---
 # 精校 完整 极致 Windows系统下载仓储站
 

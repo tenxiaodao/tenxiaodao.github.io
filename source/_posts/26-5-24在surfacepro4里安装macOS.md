@@ -1,14 +1,13 @@
 ---
 title: 在surfacepro4里安装macOS
-date: 2026-05-24
+date: 2026-05-24 00:00:00
 updated: 2026-05-24 12:00:00
-tags: 
+tags: []
 categories: 苹果生态
 series: 黑苹果系列
 cover: https://bu.dusays.com/2026/03/30/69ca04388de10.webp
 aside: false
-sticky: 
-# copyright_author: andylizhennan8
+sticky: false # copyright_author: andylizhennan8
 permalink: /surfacepro4/
 slug: surfacepro4
 ---

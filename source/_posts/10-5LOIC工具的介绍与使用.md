@@ -1,15 +1,17 @@
 ---
 title: LOIC工具的介绍与使用
 date: 2024-10-05 13:13:34
+updated: 2024-10-05 13:13:34
 tags:
   - 网络安全
   - 压力测试
 categories: 网络运维
+cover: https://bu.dusays.com/2025/10/18/68f395aeaf8ff.webp
+aside: false
+sticky: false
 permalink: /loic-gong-ju-de-jie-shao-yu-shi-yong/
 slug: loic-gong-ju-de-jie-shao-yu-shi-yong
-cover: https://bu.dusays.com/2025/10/18/68f395aeaf8ff.webp
 comments: false
-aside: false
 ---
 # LOIC工具的介绍与使用
 ## 简介

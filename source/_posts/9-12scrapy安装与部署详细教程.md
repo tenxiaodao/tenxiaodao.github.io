@@ -1,7 +1,7 @@
 ---
-layout: windows
 title: Scrapy 安装与部署详细教程
 date: 2024-09-12 19:09:53
+updated: 2024-09-12 19:09:53
 tags:
   - Scrapy
   - 爬虫
@@ -9,9 +9,13 @@ tags:
   - Windows
   - Linux
 categories: 开发实战
+cover: https://bu.dusays.com/2025/10/18/68f395ae4b74c.webp
+aside: true
+sticky: false
 permalink: /scrapy-an-zhuang-yu-bu-shu-xiang-xi-jiao-cheng/
 slug: scrapy-an-zhuang-yu-bu-shu-xiang-xi-jiao-cheng
-cover: https://bu.dusays.com/2025/10/18/68f395ae4b74c.webp
+layout: windows
+
 # comments: true
 # aside: false
 ---

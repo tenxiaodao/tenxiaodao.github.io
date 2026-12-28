@@ -1,9 +1,13 @@
 ---
 title: 如何注册ChatGPT
 date: 2026-02-07 23:09:31
-tags: ChatGPT AI
-cover: https://bu.dusays.com/2026/01/18/696bc5efbb84d.webp
+updated: 2026-02-07 23:09:31
+tags:
+  - ChatGPT AI
 categories: 工具资源
+cover: https://bu.dusays.com/2026/01/18/696bc5efbb84d.webp
+aside: true
+sticky: false
 permalink: /ru-he-zhu-ce-chatgpt/
 slug: ru-he-zhu-ce-chatgpt
 ---

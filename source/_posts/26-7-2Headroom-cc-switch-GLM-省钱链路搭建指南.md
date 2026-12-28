@@ -1,6 +1,7 @@
 ---
 title: Headroom + cc-switch + GLM：给 Claude Code 省钱的代理链路搭建指南
 date: 2026-07-02 18:00:00
+updated: 2026-07-02 18:00:00
 tags:
   - Claude Code
   - Headroom
@@ -11,6 +12,8 @@ tags:
   - 智谱
 categories: 技术笔记
 cover: https://bu.dusays.com/2026/06/25/6a3c192984414.webp
+aside: true
+sticky: false
 permalink: /headroom-cc-switch-glm/
 slug: headroom-cc-switch-glm
 ---

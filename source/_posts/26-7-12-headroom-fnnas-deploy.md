@@ -1,6 +1,7 @@
 ---
 title: 飞牛 NAS 部署 Headroom 压缩代理：给 CowAgent 省 Token 的完整指南
 date: 2026-07-12 14:00:00
+updated: 2026-07-12 14:00:00
 tags:
   - Headroom
   - CowAgent
@@ -11,11 +12,12 @@ tags:
   - systemd
 categories: AI 探索
 cover: https://bu.dusays.com/2026/06/25/6a3c190b4a0b8.webp
+aside: false
+sticky: false
 permalink: /headroom-fnnas-deploy/
 slug: headroom-fnnas-deploy
 description: 本文记录在飞牛 NAS（aarch64）上部署 Headroom 压缩代理的完整过程，通过透明代理压缩上下文、节省 token，为 CowAgent 的 GLM 调用降本增效。
 comments: true
-aside: false
 ---
 
 # 飞牛 NAS 部署 Headroom 压缩代理：给 CowAgent 省 Token 的完整指南

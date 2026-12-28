@@ -1,17 +1,18 @@
 ---
 title: Hexo主题配置教程
 date: 2024-09-03 05:43:33
+updated: 2024-09-03 05:43:33
 tags:
   - Hexo
   - 博客搭建
   - 主题配置
-cover: https://bu.dusays.com/2025/10/18/68f395aa53d17.webp
 categories: Hexo
 series: Hexo 系列
+cover: https://bu.dusays.com/2025/10/18/68f395aa53d17.webp
+aside: true
+sticky: false
 permalink: /hexo-zhu-ti-pei-zhi-jiao-cheng/
 slug: hexo-zhu-ti-pei-zhi-jiao-cheng
-
-sticky:
 ---
 
 # Hexo主题配置教程  

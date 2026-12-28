@@ -1,6 +1,7 @@
 ---
 title: 飞牛 NAS 部署 CowAgent 并开放局域网访问
 date: 2026-07-12 15:00:00
+updated: 2026-07-12 15:00:00
 tags:
   - CowAgent
   - 飞牛NAS
@@ -9,11 +10,12 @@ tags:
   - 局域网
 categories: AI 探索
 cover: https://bu.dusays.com/2026/06/25/6a3c190b7ec32.webp
+aside: false
+sticky: false
 permalink: /cowagent-fnnas-deploy/
 slug: cowagent-fnnas-deploy
 description: 本文记录在飞牛 NAS 上通过源码部署 CowAgent（chatgpt-on-wechat）并开放 Web 控制台局域网访问的完整流程，含源码安装、初始配置、systemd 托管、常见坑与速查命令。
 comments: true
-aside: false
 ---
 
 # 飞牛 NAS 部署 CowAgent 并开放局域网访问

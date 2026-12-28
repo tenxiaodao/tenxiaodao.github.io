@@ -1,16 +1,18 @@
 ---
 title: Hexo疑难解答
 date: 2024-09-03 05:48:11
+updated: 2024-09-03 05:48:11
 tags:
   - Hexo
   - 博客搭建
   - 前端开发
-cover: https://bu.dusays.com/2025/10/18/68f395aedb1e5.webp
 categories: Hexo
 series: Hexo 系列
+cover: https://bu.dusays.com/2025/10/18/68f395aedb1e5.webp
+aside: true
+sticky: false
 permalink: /hexo-yi-nan-jie-da/
 slug: hexo-yi-nan-jie-da
-sticky:
 ---
 
 # Hexo疑难解答

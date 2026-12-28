@@ -1,13 +1,12 @@
 ---
 title: "opcloud的使用"
-date: 2026-03-16
+date: 2026-03-16 00:00:00
 updated: 2026-03-16 12:00:00
-tags: 
+tags: []
 categories: 开发实战
 cover: https://bu.dusays.com/2026/03/30/69c9f53ac2bd7.webp
 aside: false
-sticky: 
-# copyright_author: andylizhennan8
+sticky: false # copyright_author: andylizhennan8
 permalink: /opcloud-usage/
 slug: opcloud-usage
 ---

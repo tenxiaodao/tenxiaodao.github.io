@@ -1,5 +1,12 @@
 ---
-title: {{ title }}
+title: {{ title if title[0] == '"' else title | dump }}
 date: {{ date }}
-tags:
+updated: {{ date }}
+tags: []
+categories:
+cover:
+aside: false
+sticky: false
+permalink:
+slug: {{ slug | dump }}
 ---

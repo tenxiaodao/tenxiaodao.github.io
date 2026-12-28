@@ -1,11 +1,17 @@
 ---
 title: OneClip 开发经验分享：从零到一的 macOS 应用开发
 date: 2026-02-22 17:46:13
-tags: [macOS, SwiftUI, 开发经验]
+updated: 2026-02-22 17:46:13
+tags:
+  - macOS
+  - SwiftUI
+  - 开发经验
 categories: 苹果生态
+cover: https://bu.dusays.com/2025/10/17/68f1e2b2e976f.webp
+aside: true
+sticky: false
 permalink: /oneclip-kai-fa-jing-yan-fen-xiang-cong-ling-dao-yi-de-macos-ying-yong-kai-fa/
 slug: oneclip-kai-fa-jing-yan-fen-xiang-cong-ling-dao-yi-de-macos-ying-yong-kai-fa
-cover: https://bu.dusays.com/2025/10/17/68f1e2b2e976f.webp
 ---
 
 > 🏗️ 分享 OneClip 开发过程中的**真实经验**、**踩坑记录**、**解决方案**和**最佳实践**

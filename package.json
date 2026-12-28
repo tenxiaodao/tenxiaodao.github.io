@@ -3,6 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
+    "post": "hexo new",
+    "posts:format": "node tools/posts.cjs",
+    "posts:check": "node tools/posts.cjs --check",
     "build": "hexo generate",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
@@ -32,6 +35,8 @@
     "hexo-server": "^3.0.0",
     "hexo-theme-anzhiyu": "^1.7.0",
     "hexo-util": "^3.3.0",
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.1.0",
+    "pinyin-pro": "^3.29.5",
+    "yaml": "^2.9.1"
   }
 }

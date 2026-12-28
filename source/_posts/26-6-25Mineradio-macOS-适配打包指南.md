@@ -1,6 +1,7 @@
 ---
 title: 把 Mineradio 移植到 macOS：全屏修复与 DMG 打包记录
 date: 2026-06-25 18:00:00
+updated: 2026-06-25 18:00:00
 tags:
   - Electron
   - macOS
@@ -9,6 +10,8 @@ tags:
   - 打包
 categories: 技术笔记
 cover: https://bu.dusays.com/2026/06/25/6a3cebee92607.webp
+aside: true
+sticky: false
 permalink: /mineradio-macos-port/
 slug: mineradio-macos-port
 ---

@@ -1,16 +1,19 @@
 ---
-layout: hexo
 title: 使用 Hexo + GitHub Pages 搭建个人网站
 date: 2024-09-03 05:22:18
-cover: https://bu.dusays.com/2025/10/18/68f395b02b646.webp
-categories: Hexo
-series: Hexo 系列
-permalink: /shi-yong-hexo-github-pages-da-jian-ge-ren-wang-zhan/
-slug: shi-yong-hexo-github-pages-da-jian-ge-ren-wang-zhan
+updated: 2024-09-03 05:22:18
 tags:
   - Hexo
   - GitHub Pages
   - 个人博客
+categories: Hexo
+series: Hexo 系列
+cover: https://bu.dusays.com/2025/10/18/68f395b02b646.webp
+aside: true
+sticky: false
+permalink: /shi-yong-hexo-github-pages-da-jian-ge-ren-wang-zhan/
+slug: shi-yong-hexo-github-pages-da-jian-ge-ren-wang-zhan
+layout: hexo
 ---
 
 # Hexo + GitHub Pages：从零搭建个人网站（精简、实用）

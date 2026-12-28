@@ -1,15 +1,15 @@
 ---
 title: Office/WPS下载
 date: 2025-04-07 20:14:58
+updated: 2025-04-07 20:14:58
 tags:
-    - office
-
+  - office
 categories: 工具资源
+cover: https://bu.dusays.com/2025/10/18/68f395b0318f0.webp
+aside: true
+sticky: false
 permalink: /office-wps-xia-zai/
 slug: office-wps-xia-zai
-
-cover: https://bu.dusays.com/2025/10/18/68f395b0318f0.webp
-sticky:
 ---
 # Office/WPS下载
 

@@ -1,19 +1,21 @@
 ---
 title: 走进 Markdown 的世界
 date: 2024-09-09 19:22:08
+updated: 2024-09-09 19:22:08
 tags:
   - Markdown
   - 博客搭建
   - 前端开发
-cover: https://bu.dusays.com/2025/10/18/68f395b0a136b.webp
 categories: Hexo
 series: Hexo 系列
-permalink: /zou-jin-markdown-de-shi-jie/
-slug: zou-jin-markdown-de-shi-jie
+cover: https://bu.dusays.com/2025/10/18/68f395b0a136b.webp
+aside: true
 # comments: true
 # aside: falses
 # type: copyright
-sticky:
+sticky: false
+permalink: /zou-jin-markdown-de-shi-jie/
+slug: zou-jin-markdown-de-shi-jie
 ---
 
 # 走进 Markdown 的世界

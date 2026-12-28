@@ -1,17 +1,18 @@
 ---
 title: Hexo如何写文章
 date: 2024-09-04 09:53:21
-cover: https://bu.dusays.com/2025/10/18/68f395b055ed7.webp
-categories: Hexo
-series: Hexo 系列
-permalink: /hexo-ru-he-xie-wen-zhang/
-slug: hexo-ru-he-xie-wen-zhang
+updated: 2024-09-04 09:53:21
 tags:
   - Hexo
   - 博客搭建
   - Markdown
+categories: Hexo
+series: Hexo 系列
+cover: https://bu.dusays.com/2025/10/18/68f395b055ed7.webp
 aside: false
-sticky:
+sticky: false
+permalink: /hexo-ru-he-xie-wen-zhang/
+slug: hexo-ru-he-xie-wen-zhang
 ---
 
 # Hexo如何写文章

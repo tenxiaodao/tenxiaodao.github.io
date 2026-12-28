@@ -1,6 +1,7 @@
 ---
 title: MacBook Air M4（10+10 核）开箱与初体验
 date: 2026-06-18 10:00:00
+updated: 2026-06-18 10:00:00
 tags:
   - MacBook Air
   - M4
@@ -8,6 +9,8 @@ tags:
   - 开箱
 categories: 苹果生态
 cover: https://bu.dusays.com/2026/06/17/6a32412a9f7c1.webp
+aside: true
+sticky: false
 permalink: /macbook-air-m4-unboxing/
 slug: macbook-air-m4-unboxing
 ---

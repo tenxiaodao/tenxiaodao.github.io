@@ -1,6 +1,7 @@
 ---
 title: Synergy 1.14.6 — 多设备键鼠共享，一套键鼠控制多台电脑
 date: 2026-07-01 18:00:00
+updated: 2026-07-01 18:00:00
 tags:
   - Synergy
   - 键鼠共享
@@ -9,6 +10,8 @@ tags:
   - 局域网
 categories: 工具分享
 cover: https://bu.dusays.com/2026/06/25/6a3cebee8e974.webp
+aside: true
+sticky: false
 permalink: /synergy-kvm-share/
 slug: synergy-kvm-share
 ---

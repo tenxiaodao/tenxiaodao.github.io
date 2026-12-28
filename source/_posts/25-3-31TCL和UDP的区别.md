@@ -1,17 +1,19 @@
 ---
-layout: post
 title: TCP 与 UDP 的区别
 date: 2025-03-31 19:31:15
+updated: 2025-03-31 19:31:15
 tags:
   - 网络协议
   - TCP
   - UDP
-cover: https://bu.dusays.com/2025/10/18/68f395ae9d968.webp
 categories: 网络运维
 series: 网络基础系列
+cover: https://bu.dusays.com/2025/10/18/68f395ae9d968.webp
+aside: true
+sticky: false
 permalink: /tcp-yu-udp-de-qu-bie/
 slug: tcp-yu-udp-de-qu-bie
-sticky:
+layout: post
 ---
 
 # TCP 与 UDP 的区别
