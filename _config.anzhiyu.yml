@@ -76,7 +76,7 @@ copy:
 # formal:
 #   name: link || icon
 social:
-  Github: https://github.com/anzhiyu-c || anzhiyu-icon-github
+  Github: https://github.com/tenxiaodao || anzhiyu-icon-github
   BiliBili: https://space.bilibili.com/1803174585 || anzhiyu-icon-bilibili
 
 # 作者卡片 状态
@@ -1047,7 +1047,8 @@ home_top:
   timemode: date #date/updated
   title: 东隅已逝
   subTitle: 桑榆非晚。
-  siteText: hello,wold
+  siteText: Hello, World!
+  show_recommendations: false # 只控制首页右侧推荐区，保留问候语和分类入口
   category:
     - name: 前端
       path: /tags/前端/
@@ -1070,10 +1071,11 @@ home_top:
     swiper_css: https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/swiper/swiper.min.css #swiper css依赖
     swiper_js: https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/swiper/swiper.min.js #swiper js依赖
   banner:
+    top_group_banner_css: /css/home-top.css
     tips: 欲买桂花同载酒
     title: 终不似，少年游。
     image: https://bu.dusays.com/2024/11/15/67370d89e4dfd.png
-    link: http://tool52010.github.io
+    link: /archives/
 
 # 朋友圈配置
 friends_vue:

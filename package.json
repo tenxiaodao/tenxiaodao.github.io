@@ -12,6 +12,7 @@
     "version": "7.3.0"
   },
   "dependencies": {
+    "cheerio": "^1.2.0",
     "hexo": "^7.0.0",
     "hexo-bilibili-bangumi": "^1.10.5",
     "hexo-butterfly-envelope": "^1.0.15",
