@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>图片转 WebP - 言志</title>
+  <meta name="description" content="在浏览器里批量将图片转为 WebP，可调整质量、等比缩小和修改输出文件名。图片只在本机处理。">
+  <link rel="canonical" href="https://www.tenxiaodao.top/HTML/image-to-webp.html">
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg:#f5f7fb; --panel:#fff; --text:#172138; --muted:#5f6c83; --line:#dce2ed;
+      --accent:#4d53cd; --soft:#eff1ff; --dash:#a5afe8; --ok:#087653; --bad:#b82640;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:#0f1115; --panel:#1a1d24; --text:#edf0f7; --muted:#a7afc0; --line:#333847;
+        --accent:#adb5ff; --soft:#232842; --dash:#616cab; --ok:#60dcac; --bad:#ff96a9;
+      }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif; }
+    main { width:min(940px,calc(100% - 36px)); margin:32px auto 56px; }
+    header,.row { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    header { font-size:14px; color:var(--muted); }
+    header span { display:flex; gap:6px; align-items:center; }
+    a { color:var(--accent); text-decoration:none; }
+    header a { color:inherit; }
+    a:hover { color:var(--accent); text-decoration:underline; }
+    h1 { margin:30px 0 22px; font-size:clamp(30px,5vw,40px); line-height:1.2; letter-spacing:-.03em; }
+    h2 { margin:0; font-size:18px; }
+    p { margin:0; }
+    button,input,select { font:inherit; color:inherit; }
+    button,select,input[type=range] { cursor:pointer; }
+    button { border:0; font-weight:600; }
+    button:disabled { opacity:.55; cursor:default; }
+    :focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:24px; }
+    .workspace { display:grid; grid-template-columns:1.35fr 1fr; gap:32px; }
+    .drop {
+      display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;
+      padding:28px 12px; border:2px dashed var(--dash); border-radius:14px; background:var(--soft);
+    }
+    .drop:hover:enabled,.drop.drag { border-color:var(--accent); }
+    .drop.drag { box-shadow:inset 0 0 0 2px var(--accent); }
+    .drop > * { pointer-events:none; }
+    .drop strong { font-size:20px; }
+    .muted,.meta { color:var(--muted); font-size:14px; font-weight:400; }
+    .primary { border-radius:10px; padding:11px 20px; background:#5157d3; color:white; }
+    .drop .primary { margin-top:14px; }
+    .drop:hover:enabled .primary,button.primary:hover:enabled { background:#3f44b9; }
+    fieldset { min-width:0; border:0; margin:0; padding:0; display:grid; gap:17px; }
+    label { display:block; font-weight:600; }
+    output { color:var(--accent); background:var(--soft); padding:1px 10px; border-radius:7px; font-weight:700; }
+    input,select { width:100%; margin:6px 0 0; }
+    input[type=range] { display:block; accent-color:var(--accent); }
+    input[type=number],select { padding:9px 10px; border:1px solid var(--line); border-radius:9px; background:var(--panel); font-weight:400; }
+    .queue { margin-top:18px; }
+    #clear { padding:4px 0; background:transparent; color:var(--accent); font-size:14px; }
+    #hint { margin-top:6px; overflow-wrap:anywhere; }
+    .file { display:grid; grid-template-columns:48px minmax(0,1fr) auto; gap:12px; align-items:center; border-top:1px solid var(--line); padding-top:14px; margin-top:14px; }
+    .thumb { display:grid; place-items:center; height:48px; border-radius:8px; background:var(--soft); color:var(--accent); font-size:12px; font-weight:700; }
+    .thumb canvas { width:48px; height:48px; border-radius:inherit; }
+    .name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:600; }
+    .meta { font-size:13px; }
+    .ok { color:var(--ok); }
+    .bad { color:var(--bad); }
+    .download { font-size:14px; font-weight:600; }
+    details { margin:18px 4px; }
+    summary { cursor:pointer; width:fit-content; }
+    details p { margin-top:8px; }
+    @media (max-width:700px) {
+      main { margin:18px auto 30px; width:calc(100% - 24px); }
+      header { font-size:12px; }
+      h1 { margin:22px 0 16px; }
+      .panel { padding:16px; border-radius:16px; }
+      .workspace { grid-template-columns:1fr; gap:20px; }
+      .drop { padding:18px 10px; gap:4px; }
+      .drop svg { width:88px; height:64px; }
+      .drop .primary { margin-top:10px; }
+      fieldset { gap:14px; }
+      input,select { font-size:16px; }
+      .file { grid-template-columns:48px minmax(0,1fr); gap:6px 12px; }
+      .download { grid-column:2; justify-self:start; padding:4px 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="/nav/#tools">← 返回导航</a>
+      <span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>
+        </svg>
+        仅在本机处理，图片不会上传
+      </span>
+    </header>
+    <h1>图片转 WebP</h1>
+    <form id="converter" class="workspace panel">
+      <input id="picker" type="file" accept="image/*" multiple hidden>
+      <button id="drop" class="drop" type="button" aria-label="选择图片">
+        <svg width="144" height="110" viewBox="0 0 144 110" fill="none" aria-hidden="true">
+          <rect x="15" y="21" width="94" height="69" rx="11" fill="#97a4f4" transform="rotate(-12 62 55)"/>
+          <rect x="33" y="18" width="94" height="69" rx="11" fill="#fff" stroke="#6874dc" stroke-width="2" transform="rotate(7 80 53)"/>
+          <rect x="29" y="23" width="94" height="69" rx="11" fill="#fff" stroke="#5157d3" stroke-width="2"/>
+          <rect x="36" y="30" width="80" height="55" rx="6" fill="#e1e7ff"/>
+          <circle cx="57" cy="46" r="8" fill="#ffb84b"/>
+          <path d="M36 75 52 60q3-3 6 0l25 25H42q-6 0-6-6z" fill="#8896f1"/>
+          <path d="m56 85 31-38q3-4 6 0l23 26v6q0 6-6 6z" fill="#5157d3"/>
+        </svg>
+        <strong>拖拽图片到这里</strong>
+        <span class="muted">支持 PNG、JPG、WebP 等，可多选</span>
+        <span class="primary">选择图片</span>
+      </button>
+      <fieldset id="settings" aria-label="转换设置">
+        <div>
+          <div class="row">
+            <label for="quality">WebP 质量</label>
+            <output id="qualityText" for="quality">85</output>
+          </div>
+          <input id="quality" type="range" min="1" max="100" value="85">
+        </div>
+        <label>最大宽度 <span class="muted">（像素）</span>
+          <input id="maxWidth" type="number" min="1" step="1" placeholder="留空保持原尺寸">
+        </label>
+        <label>输出命名
+          <select id="naming">
+            <option value="same">保留原文件名</option>
+            <option value="webp">文件名加 -webp</option>
+          </select>
+        </label>
+        <button id="convert" class="primary" type="submit" disabled>开始转换</button>
+      </fieldset>
+    </form>
+
+    <section class="panel queue" aria-labelledby="summary">
+      <div class="row">
+        <h2 id="summary">转换列表</h2>
+        <button id="clear" type="button" hidden>清空列表</button>
+      </div>
+      <p class="muted" id="hint" role="status">选择图片后，点击「开始转换」即可逐张下载。</p>
+      <div id="files"></div>
+    </section>
+    <details class="muted">
+      <summary>使用说明与格式限制</summary>
+      <p>质量越高，文件通常越大。最大宽度只会等比缩小图片，不会放大。调整设置后可重新转换。</p>
+      <p>支持浏览器能打开的 PNG、JPEG、BMP、SVG、WebP 等图片。动图只保留静态画面，HEIC、RAW 等格式可能无法解码。</p>
+      <p>请在清空列表或离开页面前下载需要的文件。公开使用他人图片前，请确认授权和署名要求。</p>
+    </details>
+  </main>
+  <template id="fileRow">
+    <div class="file">
+      <div class="thumb" aria-hidden="true"></div>
+      <div>
+        <div class="name"></div>
+        <div class="meta"><span class="size"></span> · <span class="status">等待转换</span></div>
+      </div>
+      <a class="download" hidden>下载 WebP</a>
+    </div>
+  </template>
+  <script>
+    const byId = id => document.getElementById(id);
+    const picker = byId('picker'), drop = byId('drop'), settings = byId('settings');
+    const convert = byId('convert'), clear = byId('clear'), hint = byId('hint');
+    const queue = new Map();
+    const emptyHint = hint.textContent;
+
+    byId('quality').addEventListener('input', event => {
+      byId('qualityText').value = event.target.value;
+    });
+    drop.addEventListener('click', () => picker.click());
+    picker.addEventListener('change', () => {
+      addFiles(picker.files);
+      picker.value = '';
+    });
+    drop.addEventListener('dragover', event => {
+      event.preventDefault();
+      if (!drop.disabled) drop.classList.add('drag');
+    });
+    drop.addEventListener('dragleave', () => drop.classList.remove('drag'));
+    drop.addEventListener('drop', event => {
+      event.preventDefault();
+      drop.classList.remove('drag');
+      if (!drop.disabled) addFiles(event.dataTransfer.files);
+    });
+    // 避免把文件拖到选择区外时，浏览器直接打开图片并丢失当前列表。
+    for (const type of ['dragover', 'drop']) {
+      window.addEventListener(type, event => {
+        if (event.dataTransfer.types.includes('Files')) event.preventDefault();
+      });
+    }
+
+    function bytes(n) {
+      if (n < 1024) return n + ' B';
+      if (n < 1048576) return (n / 1024).toFixed(1) + ' KB';
+      return (n / 1048576).toFixed(2) + ' MB';
+    }
+
+    function sizeChange(before, after) {
+      if (before === after) return '体积不变';
+      const percent = Math.abs(after - before) * 100 / before;
+      return (after < before ? '减小 ' : '增大 ') + (percent < 0.1 ? '不到 0.1' : percent.toFixed(1)) + '%';
+    }
+
+    function addFiles(files) {
+      const before = queue.size;
+      let ignored = 0;
+      for (const file of files) {
+        if (!file.type.startsWith('image/') && !/\.(png|jpe?g|gif|bmp|svg|webp|avif)$/i.test(file.name)) {
+          ignored++;
+          continue;
+        }
+        const key = [file.name, file.size, file.lastModified].join(':');
+        if (queue.has(key)) continue;
+        const row = byId('fileRow').content.firstElementChild.cloneNode(true);
+        row.querySelector('.name').textContent = file.name;
+        row.querySelector('.name').title = file.name;
+        row.querySelector('.size').textContent = bytes(file.size);
+        row.querySelector('.thumb').textContent = queue.size + 1;
+        byId('files').append(row);
+        queue.set(key, { file, row });
+      }
+      if (queue.size > before) {
+        byId('summary').textContent = '转换列表（' + queue.size + '）';
+        convert.disabled = false;
+        convert.textContent = '开始转换';
+        clear.hidden = false;
+        hint.textContent = '已选择 ' + queue.size + ' 张图片，点击「开始转换」处理整个列表。';
+        if (ignored) hint.textContent += '已跳过 ' + ignored + ' 个非图片文件。';
+      } else if (files.length) {
+        hint.textContent = ignored ? '请选择图片文件。' : '这些图片已在列表中。';
+      }
+    }
+
+    function release(item) {
+      if (item.url) URL.revokeObjectURL(item.url);
+      item.url = null;
+      const link = item.row.querySelector('.download');
+      link.hidden = true;
+      link.removeAttribute('href');
+    }
+
+    clear.addEventListener('click', () => {
+      for (const item of queue.values()) release(item);
+      queue.clear();
+      byId('files').replaceChildren();
+      byId('summary').textContent = '转换列表';
+      hint.textContent = emptyHint;
+      convert.disabled = true;
+      convert.textContent = '开始转换';
+      clear.hidden = true;
+      drop.focus();
+    });
+
+    async function encode(file, widthLimit, quality) {
+      const image = new Image();
+      const inputUrl = URL.createObjectURL(file);
+      const canvas = document.createElement('canvas');
+      try {
+        image.src = inputUrl;
+        try {
+          await image.decode();
+        } catch {
+          throw new Error('无法读取，请检查图片格式或文件是否损坏');
+        }
+        const { naturalWidth: w, naturalHeight: h } = image;
+        if (!w || !h) throw new Error('图片尺寸无效');
+        const width = Math.min(w, widthLimit || w);
+        const height = Math.max(1, Math.round(h * width / w));
+        canvas.width = width;
+        canvas.height = height;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) throw new Error('无法创建画布，请尝试缩小最大宽度');
+        ctx.drawImage(image, 0, 0, width, height);
+        const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/webp', quality));
+        if (!blob) throw new Error('转换失败，请尝试缩小最大宽度');
+        if (blob.type !== 'image/webp') throw new Error('此浏览器无法导出 WebP，请使用 Chrome 或 Edge');
+        // 列表只保留小缩略图，避免批量转换后再次解码每张全尺寸图片。
+        const thumb = document.createElement('canvas');
+        thumb.width = thumb.height = 96;
+        const scale = 96 / Math.max(width, height);
+        const tw = width * scale, th = height * scale;
+        thumb.getContext('2d')?.drawImage(canvas, (96 - tw) / 2, (96 - th) / 2, tw, th);
+        return { blob, width, height, thumb };
+      } finally {
+        URL.revokeObjectURL(inputUrl);
+        canvas.width = canvas.height = 0;
+      }
+    }
+
+    byId('converter').addEventListener('submit', async event => {
+      event.preventDefault();
+      if (!queue.size || settings.disabled) return;
+      const widthLimit = Number(byId('maxWidth').value);
+      const quality = Number(byId('quality').value) / 100;
+      const suffix = byId('naming').value === 'webp' ? '-webp.webp' : '.webp';
+      settings.disabled = drop.disabled = picker.disabled = clear.disabled = true;
+      let done = 0, success = 0;
+      try {
+        for (const item of queue.values()) {
+          const { file, row } = item;
+          const status = row.querySelector('.status');
+          const preview = row.querySelector('.thumb');
+          release(item);
+          preview.textContent = done + 1;
+          status.className = 'status';
+          status.textContent = '转换中…';
+          convert.textContent = '转换中 ' + (done + 1) + ' / ' + queue.size;
+          hint.textContent = convert.textContent;
+          try {
+            const { blob, width, height, thumb } = await encode(file, widthLimit, quality);
+            item.url = URL.createObjectURL(blob);
+            const link = row.querySelector('.download');
+            link.download = file.name.replace(/\.[^.]+$/, '') + suffix;
+            link.href = item.url;
+            link.hidden = false;
+            preview.replaceChildren(thumb);
+            status.className = 'status ok';
+            status.textContent = '完成 · ' + bytes(blob.size) + ' · ' + sizeChange(file.size, blob.size) +
+              ' · ' + width + ' × ' + height;
+            success++;
+          } catch (error) {
+            status.className = 'status bad';
+            status.textContent = error.message || '转换失败';
+          }
+          done++;
+        }
+        hint.textContent = '已完成 ' + success + ' / ' + queue.size + ' 张' +
+          (success === queue.size ? '，请逐张下载。' : '，请查看下方失败原因。');
+      } finally {
+        settings.disabled = drop.disabled = picker.disabled = clear.disabled = false;
+        convert.textContent = '重新转换';
+      }
+    });
+  </script>
+</body>
+</html>

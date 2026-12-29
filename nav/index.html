@@ -3,356 +3,791 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>我的导航 - 言志</title>
-<meta name="description" content="言志常用的网站导航，收录开发文档、AI 工具和日常网站，可切换 Google、必应、百度和 DuckDuckGo 搜索。">
+<title>言志导航 - 常用网站与工具</title>
+<meta name="description" content="言志的常用网站、开发文档和 AI 工具。可在浏览器本地批量转换 WebP 图片，支持 Google、必应、百度和 DuckDuckGo 搜索。">
 <link rel="canonical" href="https://www.tenxiaodao.top/nav/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="言志">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="我的导航 - 言志">
-<meta property="og:description" content="言志常用的网站导航，收录开发文档、AI 工具和日常网站，可切换 Google、必应、百度和 DuckDuckGo 搜索。">
+<meta property="og:title" content="言志导航 - 常用网站与工具">
+<meta property="og:description" content="言志的常用网站、开发文档和 AI 工具。可在浏览器本地批量转换 WebP 图片，支持 Google、必应、百度和 DuckDuckGo 搜索。">
 <meta property="og:url" content="https://www.tenxiaodao.top/nav/">
 <meta property="og:image" content="https://www.tenxiaodao.top/img/up.jpg">
 <meta property="og:image:alt" content="言志的头像">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%236861e4'/%3E%3Cpath fill='white' d='M4 14 28 5 18 28 14 18z'/%3E%3Cpath fill='%23bcbfff' d='M14 18 28 5 16 21z'/%3E%3C/svg%3E">
+<script>
+  // 在样式生效前恢复本页的偏好，避免影响博客主题。
+  try {
+    if (localStorage.getItem('yanzhi.nav.theme') === 'light') document.documentElement.dataset.theme = 'light';
+  } catch {}
+</script>
 <style>
   :root {
-    --bg: #0f1115;
-    --card: #1a1d24;
-    --card-hover: #232730;
-    --border: #2a2f3a;
-    --text: #e6e6e6;
-    --text-dim: #9aa0aa;
-    --accent: #5b9dff;
-    --radius: 14px;
+    color-scheme:dark;
+    --bg:#10131d; --panel:#1a1e2b; --border:#2a2f40; --hover:#242a3c;
+    --text:#f1f2fb; --muted:#a2aac0; --dim:#858ea8; --accent:#b5b2ff; --active:#302f54;
+    --top:#101936; --sky:#353c81; --dusk:#a599da; --glow:#ffbd9d;
+    --far:#6664ae; --mid:#454986; --near:#303668; --shore:#1b2345;
+    --pines:#111831; --lake:#424b91; --moon:#fff6d6;
+    --promo:#222142; --promo-edge:#3e3b6d; --orb:#5e5bd7; --promo-muted:#c2c3e7;
+    --gap:14px; --radius:15px;
   }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    min-height: 100vh;
-    padding: 40px 20px 60px;
+  :root[data-theme="light"] {
+    color-scheme:light;
+    --bg:#f5f6fc; --panel:#fff; --border:#e1e4f0; --hover:#fafaff;
+    --text:#191e36; --muted:#606983; --dim:#67718a; --accent:#5349c8; --active:#e6e5ff;
+    --top:#384e99; --sky:#748ede; --dusk:#f0c9d4; --glow:#ffe0ac;
+    --far:#a396cd; --mid:#8183bb; --near:#636eab; --shore:#47598e;
+    --pines:#314476; --lake:#8996d6; --moon:#fff8df;
+    --promo:#f2f2ff; --promo-edge:#d9d7ff; --orb:#a3a0ff; --promo-muted:#55567e;
   }
-
-  .container { max-width: 1000px; margin: 0 auto; }
-
-  header { text-align: center; margin-bottom: 36px; }
-
-  header h1 {
-    font-size: 28px;
-    font-weight: 600;
-    margin-bottom: 20px;
-    letter-spacing: 1px;
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  html { scrollbar-gutter:stable; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--text);
+    font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  a { text-decoration:none; color:inherit; }
+  button,select,input { border:0; padding:0; font:inherit; color:inherit; background:none; }
+  button,select { cursor:pointer; }
+  h1,h2,p { margin:0; }
+  svg { display:block; flex-shrink:0; }
+  a,button { -webkit-tap-highlight-color:transparent; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+  .wrap { width:min(1100px,calc(100% - 80px)); margin-inline:auto; }
+  .line { width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .hero {
+    isolation:isolate; position:relative; height:246px; overflow:hidden; color:white;
+    background:radial-gradient(ellipse 68% 55% at 53% 84%,var(--glow),transparent 80%),
+      linear-gradient(var(--top),var(--sky) 43%,var(--dusk) 80%);
   }
-
+  .sky,.landscape { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }
+  .moon { position:absolute; z-index:-1; top:31%; left:11%; width:clamp(38px,4vw,62px);
+    aspect-ratio:1; border-radius:50%; background:var(--moon);
+    box-shadow:0 0 22px #fff1c066,0 0 64px 22px #ffecbf38; }
+  [data-theme="light"] .sky { opacity:.36; }
+  .mast,.mast h1,.mast nav,.home,.circle,.search,.submit,.engine,.bar,.filters,.filter,.views,.views button,
+  h2,.card,.launch,footer { display:flex; align-items:center; }
+  .mast { height:76px; justify-content:space-between; }
+  .mast h1 { font-size:21px; font-weight:700; gap:10px; letter-spacing:1px; }
+  .mast nav { gap:14px; }
+  .home,.circle { height:36px; justify-content:center; border-radius:20px; font-size:14px; gap:7px; }
+  .home { padding:0 15px; background:#ffffff12; border:1px solid #ffffff47; }
+  .home .line { width:16px; }
+  .circle { width:36px; }
+  .home:hover,.circle:hover { background:#ffffff28; }
+  .hero a:focus-visible,.hero button:focus-visible { outline-color:white; }
+  :root:not([data-theme="light"]) .night-icon,[data-theme="light"] .day-icon { display:none; }
   .search {
-    display: flex;
-    max-width: 560px;
-    margin: 0 auto;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    overflow: hidden;
-    transition: border-color .2s;
+    width:min(680px,66%); height:60px; padding:6px 6px 6px 18px; gap:16px;
+    margin:23px auto 0; border:1px solid #ffffff42; border-radius:18px;
+    color:#242741; background:#fff; box-shadow:0 10px 28px #11153b33;
+    color-scheme:light;
   }
-  .search:focus-within { border-color: var(--accent); }
-
-  .search select {
-    background: transparent;
-    border: none;
-    color: var(--text-dim);
-    padding: 0 16px 0 20px;
-    outline: none;
-    cursor: pointer;
-    font-size: 14px;
+  .search:focus-within { box-shadow:0 0 0 4px #ffffff36,0 10px 28px #11153b33; }
+  .engine { position:relative; gap:8px; height:100%; font-weight:600; font-size:14px; }
+  #engineIcon { display:grid; place-items:center; width:22px; height:22px; font-size:14px; font-weight:700;
+    color:white; background:#4a54dd; border-radius:7px; }
+  .engine .line { width:15px; color:#72798e; }
+  .engine select { position:absolute; inset:0; width:100%; height:100%; opacity:0; }
+  .engine:focus-within { outline:2px solid #706ae5; outline-offset:3px; border-radius:6px; }
+  .divider { width:1px; height:22px; background:#dedfec; }
+  #q { min-width:0; flex:1; height:100%; outline:none; font-size:16px; }
+  #q::placeholder { color:#777f95; }
+  #q::-webkit-search-cancel-button { cursor:pointer; }
+  kbd { font:14px/22px system-ui; text-align:center; width:23px; color:#777e94;
+    border:1px solid #dfe2ed; border-radius:6px; background:#f7f8fc; }
+  #q:not(:placeholder-shown) + kbd { display:none; }
+  .submit,.launch { font-weight:600; background:#5b54d9; color:white; justify-content:center; gap:7px; }
+  .submit { height:100%; padding:0 22px; border-radius:13px; }
+  .search .submit:focus-visible { outline-color:#5b54d9; }
+  .submit:hover,.feature:hover .launch { background:#4840c2; }
+  .bar { justify-content:space-between; gap:12px; padding:22px 0; border-bottom:1px solid var(--border); }
+  .filters { gap:5px; }
+  .filter,.views button { color:var(--muted); justify-content:center; border-radius:10px; font-weight:550; }
+  .filter { height:38px; padding:0 16px; gap:7px; }
+  .filter .line { width:17px; }
+  .filter[aria-pressed="true"] { color:var(--accent); background:var(--active); }
+  .views { border:1px solid var(--border); border-radius:10px; background:var(--panel); padding:3px; gap:2px; }
+  .views button { width:33px; height:29px; border-radius:7px; }
+  .views .line { width:17px; }
+  .views [aria-pressed="true"] { color:var(--accent); background:var(--active); }
+  .bar button:hover { color:var(--accent); }
+  .groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px 24px; margin-top:26px; }
+  section { grid-column:1/-1; min-width:0; scroll-margin-top:22px; }
+  h2 { font-size:18px; gap:9px; margin:0 0 14px; letter-spacing:.02em; }
+  h2 .line { color:var(--accent); width:20px; height:20px; }
+  .grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--gap); }
+  .card { border:1px solid var(--border); background:var(--panel); border-radius:var(--radius);
+    min-height:82px; gap:14px; padding:14px 18px; min-width:0; }
+  .card:hover { background:var(--hover); border-color:var(--accent); transform:translateY(-2px); }
+  .icon { display:grid; place-items:center; flex:none; width:39px; height:39px; border-radius:11px; overflow:hidden;
+    font-size:21px; font-weight:700; color:white; line-height:1; }
+  .icon svg { width:100%; height:100%; }
+  .info { display:grid; gap:3px; min-width:0; }
+  .name { font-size:15px; font-weight:650; overflow-wrap:anywhere; line-height:1.3; }
+  .desc { color:var(--muted); font-size:13px; }
+  .out { margin-left:auto; color:var(--dim); width:16px; opacity:0; }
+  .card:is(:hover,:focus-visible) .out { opacity:1; }
+  .groups.pair #common,.groups.pair #tools { grid-column:auto; }
+  .pair #common .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .feature { position:relative; isolation:isolate; display:flex; align-items:center; overflow:hidden;
+    height:calc(100% - 41px); min-height:178px; border:1px solid var(--promo-edge); border-radius:var(--radius);
+    padding:20px clamp(22px,2.3vw,36px); background:var(--promo); }
+  .feature::before { content:""; position:absolute; inset:0; z-index:-2; background:
+    radial-gradient(ellipse 67% 155% at 86% 128%,var(--orb),transparent),
+    radial-gradient(ellipse 45% 120% at 100% 0%,var(--promo-edge),transparent); }
+  .feature:hover { border-color:var(--accent); }
+  .feature .name { font-size:22px; font-weight:700; }
+  .feature .desc { display:block; margin:7px 0 18px; color:var(--promo-muted); font-size:14px; }
+  .launch { width:max-content; border-radius:10px; padding:8px 15px; font-size:14px; }
+  .launch .line { width:16px; }
+  .art { position:absolute; z-index:-1; right:3%; top:50%; width:min(46%,244px); transform:translateY(-50%); }
+  .feature:hover .art { transform:translateY(-53%) rotate(2deg); }
+  .compact .card { min-height:54px; padding-block:10px; gap:11px; }
+  .compact .icon { width:28px; height:28px; border-radius:8px; font-size:15px; }
+  .compact .card .desc { display:none; }
+  .compact .feature { min-height:122px; padding-block:12px; }
+  .compact .feature .name { font-size:18px; }
+  .compact .art { width:min(38%,155px); }
+  .compact .feature .desc { margin:2px 0 8px; font-size:13px; }
+  .compact .launch { padding:4px 12px; }
+  #empty { text-align:center; padding:40px 4px; color:var(--muted); }
+  #empty button { margin:12px auto 0; padding:8px 14px; background:var(--active); color:var(--accent); border-radius:10px; }
+  .sr-only { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap; }
+  footer { margin-top:42px; padding:22px 0 32px; justify-content:space-between; border-top:1px solid var(--border);
+    color:var(--muted); font-size:13px; }
+  footer a:hover { color:var(--accent); }
+  @media (prefers-reduced-motion:no-preference) {
+    .card,.feature,.art,.launch,.submit,.home,.circle,.bar button { transition:transform .18s,background-color .18s,border-color .18s,color .18s; }
   }
-
-  .search input {
-    flex: 1;
-    background: transparent;
-    border: none;
-    color: var(--text);
-    padding: 14px 8px;
-    font-size: 15px;
-    outline: none;
+  @media (max-width:1050px) {
+    .wrap { width:calc(100% - 52px); }
+    :root { --gap:12px; }
+    .card { padding:14px; gap:11px; }
+    .card .out { display:none; }
+    .filter { padding:0 13px; }
+    .feature { min-height:176px; }
+    .groups { column-gap:18px; }
   }
-  .search input::placeholder { color: var(--text-dim); }
-
-  .search button {
-    background: var(--accent);
-    border: none;
-    color: #fff;
-    padding: 0 22px;
-    cursor: pointer;
-    font-size: 14px;
-    font-weight: 500;
+  @media (max-width:875px) {
+    .wrap { width:calc(100% - 40px); }
+    .hero { height:220px; }
+    .mast { height:66px; }
+    .search { width:72%; height:54px; border-radius:16px; margin-top:18px; gap:12px; }
+    .submit { padding:0 16px; border-radius:11px; }
+    .filter { padding:0 10px; font-size:14px; gap:5px; }
+    .icon { width:34px; height:34px; border-radius:9px; font-size:18px; }
+    .card { padding:12px 11px; gap:9px; min-height:74px; }
+    .name { font-size:14px; }
+    .feature { min-height:160px; padding:16px; }
+    .feature .name { font-size:20px; }
+    .feature .desc { font-size:13px; }
+    .art { width:42%; right:2%; }
+    kbd { display:none; }
   }
-  .search button:hover { filter: brightness(1.1); }
-
-  section { margin-bottom: 32px; }
-
-  section h2 {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--text-dim);
-    margin-bottom: 14px;
-    padding-left: 4px;
-    letter-spacing: .5px;
+  @media (max-width:760px) {
+    .hero { height:205px; }
+    .mast h1 { font-size:19px; gap:8px; }
+    .mast h1 svg { width:28px; }
+    .mast nav { gap:6px; }
+    .home { padding:0 12px; font-size:13px; height:34px; }
+    .landscape { width:134%; left:-17%; }
+    .moon { top:26%; left:11%; width:33px; }
+    .search { width:calc(100% - 40px); margin-top:18px; }
+    .bar { padding:16px 0; }
+    .filters { gap:3px; }
+    .filter { padding:0 12px; }
+    .filter .line { display:none; }
+    .groups { gap:23px 12px; margin-top:20px; }
+    .groups.pair #common,.groups.pair #tools { grid-column:1/-1; }
+    .grid,.pair #common .grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .pair #common .grid,#common .grid,#dev .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .card { padding:14px; gap:11px; }
+    .feature { height:auto; min-height:146px; padding:18px 24px; }
+    .feature .desc { margin:4px 0 13px; }
+    .art { width:min(41%,182px); right:5%; }
+    h2 { font-size:17px; margin-bottom:11px; }
   }
-
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 12px;
+  @media (max-width:580px) {
+    :root { --gap:10px; --radius:13px; }
+    .wrap,.search { width:calc(100% - 32px); }
+    .mast { height:60px; }
+    .hero { height:192px; }
+    .moon { width:26px; top:27%; left:20%; }
+    .search { height:51px; padding:5px 5px 5px 13px; gap:10px; margin-top:25px; }
+    .engine { gap:4px; }
+    #engineName,.submit span { display:none; }
+    .submit { width:44px; flex-shrink:0; padding:0; }
+    #q::placeholder { font-size:14px; }
+    .filters { flex:1; justify-content:space-between; }
+    .filter { padding:0 6px; height:34px; }
+    .views { padding:0; }
+    .views button { width:32px; height:32px; }
+    .views [aria-pressed="true"] { display:none; }
+    .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .card,.compact .card { padding:11px; gap:9px; }
+    .card { min-height:70px; }
+    .feature { padding:18px; }
+    .feature .desc { font-size:12px; }
+    .launch { font-size:13px; padding:7px 12px; }
+    .art { right:2%; }
+    .landscape { width:158%; left:-29%; }
+    footer { margin-top:28px; }
   }
-
-  .card {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 14px;
-    text-decoration: none;
-    color: var(--text);
-    transition: background .15s, transform .15s, border-color .15s;
+  @media (max-width:410px) {
+    .card,.compact .card { padding:10px 8px; gap:7px; }
+    .icon { width:30px; height:30px; border-radius:8px; font-size:16px; }
+    .desc { font-size:12px; }
+    .filter { padding:0 4px; }
+    .filter[aria-pressed="true"] { padding-inline:8px; }
+    .art { width:40%; }
   }
-  .card:hover {
-    background: var(--card-hover);
-    border-color: var(--accent);
-    transform: translateY(-2px);
+  @media (max-width:365px) {
+    .wrap,.search { width:calc(100% - 24px); }
+    .filter,.name { font-size:13px; }
+    .bar { gap:6px; }
+    .filters { gap:0; }
+    .filter { padding:0 3px; white-space:nowrap; }
+    .filter[aria-pressed="true"] { padding-inline:5px; }
+    .search { gap:6px; padding-left:10px; }
+    .card .icon { width:25px; height:25px; }
+    .feature { padding:13px; }
+    .feature .art { width:35%; }
+    .compact .feature .desc { font-size:12px; }
+    #q::placeholder { font-size:12px; }
+    .mast h1 { font-size:17px; }
   }
-
-  .card .icon {
-    width: 28px; height: 28px;
-    flex-shrink: 0;
-    border-radius: 8px;
-    display: flex; align-items: center; justify-content: center;
-    font-weight: 700;
-    font-size: 14px;
-    color: #fff;
-  }
-  .card .name { font-size: 14px; font-weight: 500; }
-  .card .desc { font-size: 12px; color: var(--text-dim); margin-top: 2px; }
-
-  footer {
-    text-align: center;
-    color: var(--text-dim);
-    font-size: 12px;
-    margin-top: 40px;
-  }
-
-  @media (max-width: 600px) {
-    header h1 { font-size: 22px; }
-    .search select { padding: 0 10px 0 14px; }
+  @media (max-width:344px) {
+    .card .name { font-size:12px; }
+    .card,.compact .card { padding-inline:7px; gap:5px; }
   }
 </style>
 </head>
-<body>
-<div class="container">
-
-  <header>
-    <h1>🚀 我的导航</h1>
-    <form class="search" onsubmit="return doSearch(event)">
-      <select id="engine">
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.5 3 6.3 7 1-5 4.9 1.2 6.8L12 18l-6.2 3.5L7 14.7 2 9.8l7-1z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 13h20m-15-1.5v3m10-3v3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><path d="M10 3C9 10 8 11 2 12c6 1 7 2 8 9 1-7 2-8 8-9-6-1-7-2-8-9Zm9-1v6m-3-3h6m-3 12v5m-2.5-2.5h5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M3 9h18M3 15h18"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 18a9 9 0 1 1 4 2.5L3 22Z"/><path d="M8 12h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.5"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M2 10 12 2l10 8M5 8v13h5v-7h4v7h5V8"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5.5 5.5"/></symbol>
+    <symbol id="i-google" viewBox="0 0 24 24">
+      <path fill="#4285f4" d="M22.6 12.3q0-1.1-.2-2.3H12v4.3h6a5.2 5.2 0 0 1-2.3 3.5v2.9h3.7q3.2-3 3.2-8.4"/>
+      <path fill="#34a853" d="M12 23q4.45 0 7.4-2.3l-3.7-2.9q-1.5 1-3.7 1a6.9 6.9 0 0 1-6.4-4.6H2v2.9A11.1 11.1 0 0 0 12 23"/>
+      <path fill="#fbbc05" d="M5.6 14.2a7 7 0 0 1 0-4.4V6.9H2a11 11 0 0 0 0 10.2Z"/>
+      <path fill="#ea4335" d="M12 5.2a6.4 6.4 0 0 1 4.6 1.9l3.2-3.2A11.1 11.1 0 0 0 2 6.9l3.6 2.9A6.8 6.8 0 0 1 12 5.2"/>
+    </symbol>
+  </defs>
+</svg>
+<header class="hero">
+  <svg class="sky" viewBox="0 0 1440 250" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <pattern id="stars" width="341" height="136" patternUnits="userSpaceOnUse" fill="white">
+        <path d="M59 89h1m116-24h.5M252 28h.6M13 38h1M145 19h.3M309 96h1m-93-1h.3M50 12h1M118 113h.5M245 74h1" stroke="white" stroke-linecap="round" opacity=".6"/>
+        <circle cx="104" cy="76" r="1.3"/><circle cx="226" cy="12" r="1"/><circle cx="289" cy="59" r=".8"/>
+      </pattern>
+      <path id="spark" d="M0-6Q.3 0 5 0 .3 0 0 6-.3 0-5 0-.3 0 0-6" fill="white"/>
+      <linearGradient id="meteor"><stop stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+    </defs>
+    <path fill="url(#stars)" d="M0 0h1440v155H0z"/>
+    <use href="#spark" x="319" y="58"/><use href="#spark" x="935" y="30"/>
+    <use href="#spark" x="1172" y="90"/><use href="#spark" x="627" y="78"/>
+    <path d="m1024 76 140-63-138 65z" fill="url(#meteor)"/>
+    <path d="m391 59 80-36-79 38z" fill="url(#meteor)"/>
+  </svg>
+  <div class="moon" aria-hidden="true"></div>
+  <svg class="landscape" viewBox="0 0 1440 250" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="water" x2="0" y2="1">
+        <stop stop-color="var(--dusk)"/><stop offset="1" stop-color="var(--lake)"/>
+      </linearGradient>
+      <path id="fir" d="M0 0-4 13-2 12-7 23-4 22-10 34-6 32-13 47-8 45-15 58H15L8 45 13 47 6 32 10 34 4 22 7 23 2 12 4 13Z"/>
+      <g id="grove">
+        <use href="#fir" transform="translate(0 8) scale(.8)"/>
+        <use href="#fir" transform="translate(16 -4) scale(1.2)"/>
+        <use href="#fir" transform="translate(32 13) scale(.77)"/>
+        <use href="#fir" transform="translate(45 -20) scale(1.4)"/>
+        <use href="#fir" transform="translate(58 10) scale(.9)"/>
+        <use href="#fir" transform="translate(76 -3) scale(1)"/>
+        <use href="#fir" transform="translate(91 10) scale(.79)"/>
+        <use href="#fir" transform="translate(104 16) scale(.65)"/>
+      </g>
+    </defs>
+    <g fill="#ffdfd4" opacity=".33">
+      <path d="m12 120 122-5 29 2 85-1-96 6Zm199-16 95-3 71 2-86 3Zm754 36 163-6 37 4-62 3Z"/>
+      <path d="m1187 120 127-8 62 7-117 2ZM480 181l289-5 138 6-298 3Z"/>
+    </g>
+    <path fill="var(--far)" d="M0 152 95 117 158 152 257 132 319 148 401 139 444 159 483 155 552 177 624 164 710 183 771 176 815 183 928 153 971 159 1052 140 1107 149 1203 116 1292 149 1381 119 1440 145V250H0Z"/>
+    <path fill="#dbc7ec" opacity=".43" d="m199 144 58-12 62 16-59-9-20 4 7-5Zm914 4 90-32 74 28-60-16 8 7-28-10-22 10 3-5Z"/>
+    <path fill="var(--mid)" d="M0 98 71 123 103 146 181 161 255 153 318 170 395 159 467 178 518 181 619 199 711 200 781 192 899 183 1002 157 1034 163 1102 155 1160 173 1263 135 1300 138 1386 96 1440 87V250H0Z"/>
+    <path fill="var(--near)" d="m0 128 85 19 98 37 92-12 95 18 70-7 84 14 88 10h215l114-26 50 5 77-18 101 19 120-24 151-51v138H0Z"/>
+    <path fill="url(#water)" d="M0 205H1440V250H0Z"/>
+    <path fill="#ffdfc1" opacity=".65" d="M637 206h200l-122 2Zm37 5 114-1-22 2Zm-3 5 72-1-36 2Zm79 3 79 1-104 1Zm-88 6 94-1-44 3Zm58 6 72 1-51 1Zm-61 6h71l-34 2Z"/>
+    <path stroke="#b6acf5" opacity=".8" d="M550 214h83m166 2h106m-48 11h98m-449 6h136m-58 7h37m165 2h80"/>
+    <g fill="var(--shore)">
+      <path d="M0 160 127 175 244 193 317 188 418 204 578 209 445 215 174 233 0 250Zm1440-14-155 35-110 16-98-6-124 17-91 5 143 3 435 27Z"/>
+      <use href="#grove" transform="translate(67 139) scale(1.2 .88)"/>
+      <use href="#grove" transform="translate(265 168) scale(.85 .5)"/>
+      <use href="#grove" transform="translate(370 182) scale(.58 .42)"/>
+      <use href="#grove" transform="translate(1098 176) scale(-.82 .44)"/>
+      <use href="#grove" transform="translate(1278 153) scale(-1.1 .83)"/>
+    </g>
+    <g fill="var(--pines)">
+      <path d="M0 170 125 187 205 205 286 210 342 221 483 232 606 250H0ZM1440 176l-116 9-62 13-102 6-80 16-207 30h567Z"/>
+      <use href="#grove" transform="translate(6 119) scale(1.05 1.55)"/>
+      <use href="#grove" transform="translate(120 163) scale(1.1 .9)"/>
+      <use href="#grove" transform="translate(239 184) scale(.81 .64)"/>
+      <use href="#grove" transform="translate(307 201) scale(.64 .45)"/>
+      <use href="#grove" transform="translate(1420 103) scale(-1.1 1.63)"/>
+      <use href="#grove" transform="translate(1317 147) scale(-1.1 1.13)"/>
+      <use href="#grove" transform="translate(1198 166) scale(-.76 .83)"/>
+      <use href="#grove" transform="translate(1051 202) scale(-.65 .45)"/>
+      <path d="M1056 227v-19l20-21 41 3 16 17-5 1v9Z"/>
+      <path fill="#fbca85" d="M1064 209h6v8h-6zm8 0h6v8h-6zm-2-8h5v5h-5zm30 7h8v5h-8zm10 0h8v5h-8z"/>
+    </g>
+  </svg>
+  <div class="wrap mast">
+    <h1>
+      <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true">
+        <path fill="#fff" d="M2 15 33 3 21 34l-6-13Z"/>
+        <path fill="#acb7ff" d="M15 21 33 3 18 27l-4 4Z"/>
+        <path fill="#7f8fe2" d="m14 31 4-6 1.5 2Z"/>
+      </svg>
+      言志导航
+    </h1>
+    <nav aria-label="页面操作">
+      <button type="button" id="theme" class="circle" title="切换亮色或深色" aria-label="切换亮色或深色">
+        <svg class="line day-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        <svg class="line night-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+      </button>
+      <a class="home" href="/"><svg class="line" aria-hidden="true"><use href="#i-home"/></svg>返回博客</a>
+    </nav>
+  </div>
+  <form class="search" role="search" action="https://www.google.com/search" method="get" target="_blank" rel="noopener">
+    <div class="engine">
+      <svg width="22" height="22" id="google" aria-hidden="true"><use href="#i-google"/></svg>
+      <span id="engineIcon" aria-hidden="true" hidden></span>
+      <span id="engineName" aria-hidden="true">Google</span>
+      <svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+      <select id="engine" aria-label="切换搜索引擎">
         <option value="https://www.google.com/search?q=">Google</option>
         <option value="https://www.bing.com/search?q=">Bing</option>
         <option value="https://www.baidu.com/s?wd=">百度</option>
         <option value="https://duckduckgo.com/?q=">DuckDuckGo</option>
       </select>
-      <input type="text" id="q" placeholder="输入关键词搜索，回车跳转…" autocomplete="off">
-      <button type="submit">搜索</button>
-    </form>
-  </header>
-
-  <section>
-    <h2>常用</h2>
-    <div class="grid">
-      <a class="card" href="https://github.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#24292e">G</div>
-        <div><div class="name">GitHub</div><div class="desc">代码托管</div></div>
-      </a>
-      <a class="card" href="https://www.google.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#4285f4">G</div>
-        <div><div class="name">Google</div><div class="desc">搜索引擎</div></div>
-      </a>
-      <a class="card" href="https://mail.google.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#ea4335">M</div>
-        <div><div class="name">Gmail</div><div class="desc">邮箱</div></div>
-      </a>
-      <a class="card" href="https://www.youtube.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#ff0000">Y</div>
-        <div><div class="name">YouTube</div><div class="desc">视频</div></div>
-      </a>
     </div>
-  </section>
+    <span class="divider"></span>
+    <input type="search" name="q" id="q" aria-label="筛选本站链接，回车搜索网页" autocomplete="off" placeholder="搜索网页或筛选下方网站" enterkeyhint="search" required>
+    <kbd aria-hidden="true">/</kbd>
+    <button class="submit" type="submit" aria-label="搜索网页">
+      <svg class="line" aria-hidden="true"><use href="#i-search"/></svg><span>搜索</span>
+    </button>
+  </form>
+</header>
 
-  <section>
-    <h2>开发</h2>
-    <div class="grid">
-      <a class="card" href="https://stackoverflow.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#f48024">S</div>
-        <div><div class="name">StackOverflow</div><div class="desc">问答社区</div></div>
-      </a>
-      <a class="card" href="https://developer.mozilla.org" target="_blank" rel="noopener">
-        <div class="icon" style="background:#000000">M</div>
-        <div><div class="name">MDN</div><div class="desc">Web 文档</div></div>
-      </a>
-      <a class="card" href="https://code.visualstudio.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#007acc">V</div>
-        <div><div class="name">VS Code</div><div class="desc">编辑器</div></div>
-      </a>
-      <a class="card" href="https://docs.anthropic.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#d97757">A</div>
-        <div><div class="name">Anthropic</div><div class="desc">Claude 文档</div></div>
-      </a>
+<main class="wrap">
+  <div class="bar">
+    <nav class="filters" aria-label="网站分类">
+      <button type="button" class="filter" data-category="all" aria-pressed="true"><svg class="line" aria-hidden="true"><use href="#i-grid"/></svg>全部</button>
+      <button type="button" class="filter" data-category="common" aria-pressed="false"><svg class="line" aria-hidden="true"><use href="#i-star"/></svg>常用</button>
+      <button type="button" class="filter" data-category="tools" aria-pressed="false"><svg class="line" aria-hidden="true"><use href="#i-box"/></svg>工具</button>
+      <button type="button" class="filter" data-category="dev" aria-pressed="false"><svg class="line" aria-hidden="true"><use href="#i-code"/></svg>开发</button>
+      <button type="button" class="filter" data-category="ai" aria-pressed="false"><svg class="line" aria-hidden="true"><use href="#i-ai"/></svg>AI</button>
+      <button type="button" class="filter" data-category="china" aria-pressed="false"><svg class="line" aria-hidden="true"><use href="#i-globe"/></svg>国内</button>
+      <button type="button" class="filter" data-category="social" aria-pressed="false"><svg class="line" aria-hidden="true"><use href="#i-chat"/></svg>社交</button>
+    </nav>
+    <div class="views" role="group" aria-label="显示方式">
+      <button type="button" id="cards" aria-label="卡片视图" title="卡片视图" aria-pressed="true"><svg class="line" aria-hidden="true"><use href="#i-grid"/></svg></button>
+      <button type="button" id="compact" aria-label="精简视图" title="精简视图" aria-pressed="false"><svg class="line" aria-hidden="true"><use href="#i-list"/></svg></button>
     </div>
-  </section>
+  </div>
+  <p class="sr-only" id="count" role="status"></p>
+  <div class="groups pair">
+    <section id="common">
+      <h2><svg class="line" aria-hidden="true"><use href="#i-star"/></svg>常用网站</h2>
+      <div class="grid">
+        <a class="card" href="https://github.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff" aria-hidden="true"><svg viewBox="0 0 40 40"><path fill="#181b29" d="M20 3a17 17 0 0 0-5.4 33.1c.8.2 1.1-.3 1.1-.8v-3.1c-4.8 1-5.8-2.2-5.8-2.2-.8-2-1.9-2.6-1.9-2.6-1.5-1 .1-1 .1-1 1.8.1 2.7 1.8 2.7 1.8 1.5 2.7 4 2 5 1.6.1-1 .6-1.7 1.1-2.1-3.9-.5-8-2-8-8.7 0-1.9.7-3.5 1.8-4.7-.2-.5-.8-2.2.2-4.7 0 0 1.5-.5 4.9 1.8a17 17 0 0 1 8.4 0c3.4-2.3 4.9-1.8 4.9-1.8 1 2.5.4 4.2.2 4.7a6.7 6.7 0 0 1 1.8 4.7c0 6.7-4.1 8.2-8 8.7.7.6 1.2 1.7 1.2 3.2v4.4c0 .5.3 1 1.1.8A17 17 0 0 0 20 3"/></svg></span>
+          <span class="info"><span class="name">GitHub</span><span class="desc">代码托管</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.google.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-google" x="4" y="4" width="32" height="32"/></svg></span>
+          <span class="info"><span class="name">Google</span><span class="desc">搜索引擎</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://mail.google.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff" aria-hidden="true"><svg viewBox="0 0 40 40"><path fill="#4285f4" d="M5 12h6v19H7q-2 0-2-2Z"/><path fill="#34a853" d="M29 12h6v17q0 2-2 2h-4Z"/><path fill="#ea4335" d="m5 15 15 11 15-11v-3q0-5-5-2l-10 8-10-8q-5-3-5 2Z"/><path fill="#fbbc04" d="m29 11 2-1.5q4-2 4 2.5v3l-6 4.5Z"/><path fill="#c5221f" d="m11 11-2-1.5Q5 7.5 5 12v3l6 4.5Z"/></svg></span>
+          <span class="info"><span class="name">Gmail</span><span class="desc">邮箱</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.youtube.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="4" y="9" width="32" height="22" rx="6" fill="#f03"/><path d="M17 14v12l10-6z" fill="#fff"/></svg></span>
+          <span class="info"><span class="name">YouTube</span><span class="desc">视频</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+      </div>
+    </section>
 
-  <section>
-    <h2>AI</h2>
-    <div class="grid">
-      <a class="card" href="https://claude.ai" target="_blank" rel="noopener">
-        <div class="icon" style="background:#d97757">C</div>
-        <div><div class="name">Claude</div><div class="desc">Anthropic</div></div>
+    <section id="tools">
+      <h2><svg class="line" aria-hidden="true"><use href="#i-box"/></svg>实用工具</h2>
+      <a class="feature" href="/HTML/image-to-webp.html" target="_blank" rel="noopener" data-keywords="压缩 图片转格式 png jpg jpeg gif svg webp resize 缩放 格式转换">
+        <span>
+          <span class="name">图片转 WebP</span>
+          <span class="desc">批量转换与缩放，图片不上传</span>
+          <span class="launch">打开工具<svg class="line" aria-hidden="true"><use href="#i-open"/></svg></span>
+        </span>
+        <svg class="art" viewBox="0 0 240 180" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="frame" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cacaff"/></linearGradient>
+            <linearGradient id="photo" x2=".2" y2="1"><stop stop-color="#77b4fc"/><stop offset=".6" stop-color="#c0d6ff"/><stop offset="1" stop-color="#8b8aeb"/></linearGradient>
+            <linearGradient id="tag" x2="1" y2=".9"><stop stop-color="#9dfbe5"/><stop offset="1" stop-color="#48dabb"/></linearGradient>
+          </defs>
+          <circle cx="123" cy="92" r="78" stroke="#fff" stroke-opacity=".16"/>
+          <circle cx="123" cy="92" r="99" stroke="#fff" stroke-opacity=".11"/>
+          <ellipse cx="128" cy="146" rx="74" ry="8" fill="#1d195d" opacity=".22"/>
+          <g transform="rotate(13 130 90)">
+            <rect x="77" y="41" width="119" height="94" rx="14" fill="#6866dc" stroke="#afaaff" stroke-width="2"/>
+            <rect x="85" y="49" width="103" height="76" rx="8" fill="#9a93fb"/>
+          </g>
+          <g transform="rotate(-9 108 90)">
+            <rect x="50" y="43" width="125" height="96" rx="14" fill="#7776c6"/>
+            <rect x="50" y="38" width="125" height="96" rx="14" fill="url(#frame)"/>
+            <rect x="58" y="46" width="109" height="79" rx="8" fill="url(#photo)"/>
+            <circle cx="86" cy="68" r="12" fill="#fff1aa"/>
+            <path d="m58 105 20-19q4-4 8 0l17 17 29-35q4-5 9 0l26 28v21q0 8-8 8H66q-8 0-8-8Z" fill="#6c78e9"/>
+            <path d="m115 89 17-21q4-5 9 0l13 14-14-5-4 6-6-3Z" fill="#eaf2ff"/>
+            <path d="m58 114 27-14q5-3 10 0l29 11 43-15v21q0 8-8 8H66q-8 0-8-8Z" fill="#4649bd"/>
+          </g>
+          <g transform="rotate(5 164 122)">
+            <rect x="121" y="104" width="87" height="36" rx="10" fill="#218d90"/>
+            <rect x="121" y="100" width="87" height="36" rx="10" fill="url(#tag)"/>
+            <text x="164" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="19" fill="#133959">WEBP</text>
+          </g>
+          <use href="#spark" transform="translate(33 69) scale(1.55)"/>
+          <use href="#spark" transform="translate(204 37) scale(1.7)"/>
+          <use href="#spark" transform="translate(219 56) scale(.9)"/>
+        </svg>
       </a>
-      <a class="card" href="https://chat.openai.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#10a37f">O</div>
-        <div><div class="name">ChatGPT</div><div class="desc">OpenAI</div></div>
-      </a>
-      <a class="card" href="https://huggingface.co" target="_blank" rel="noopener">
-        <div class="icon" style="background:#ffcc4d">H</div>
-        <div><div class="name">HuggingFace</div><div class="desc">模型仓库</div></div>
-      </a>
-      <a class="card" href="https://gemini.google.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#4285f4">✦</div>
-        <div><div class="name">Gemini</div><div class="desc">Google AI</div></div>
-      </a>
-      <a class="card" href="https://chat.deepseek.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#4d6bfe">D</div>
-        <div><div class="name">DeepSeek</div><div class="desc">深度求索</div></div>
-      </a>
-      <a class="card" href="https://kimi.moonshot.cn" target="_blank" rel="noopener">
-        <div class="icon" style="background:#1f1f1f">K</div>
-        <div><div class="name">Kimi</div><div class="desc">月之暗面</div></div>
-      </a>
-      <a class="card" href="https://chatglm.cn" target="_blank" rel="noopener">
-        <div class="icon" style="background:#3b82f6">G</div>
-        <div><div class="name">智谱清言</div><div class="desc">ChatGLM</div></div>
-      </a>
-      <a class="card" href="https://yiyan.baidu.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#2932e1">文</div>
-        <div><div class="name">文心一言</div><div class="desc">百度</div></div>
-      </a>
-      <a class="card" href="https://tongyi.aliyun.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#615ced">通</div>
-        <div><div class="name">通义千问</div><div class="desc">阿里</div></div>
-      </a>
-      <a class="card" href="https://yuanbao.tencent.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#0053e0">元</div>
-        <div><div class="name">腾讯元宝</div><div class="desc">混元</div></div>
-      </a>
-      <a class="card" href="https://www.doubao.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#ff2d55">豆</div>
-        <div><div class="name">豆包</div><div class="desc">字节跳动</div></div>
-      </a>
-      <a class="card" href="https://chat.qwenlm.ai" target="_blank" rel="noopener">
-        <div class="icon" style="background:#615ced">Q</div>
-        <div><div class="name">Qwen Chat</div><div class="desc">国际版</div></div>
-      </a>
-    </div>
-  </section>
+    </section>
 
-  <section>
-    <h2>国内</h2>
-    <div class="grid">
-      <a class="card" href="https://www.baidu.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#2932e1">百</div>
-        <div><div class="name">百度</div><div class="desc">搜索引擎</div></div>
-      </a>
-      <a class="card" href="https://www.bilibili.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#fb7299">B</div>
-        <div><div class="name">哔哩哔哩</div><div class="desc">视频</div></div>
-      </a>
-      <a class="card" href="https://www.zhihu.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#0084ff">知</div>
-        <div><div class="name">知乎</div><div class="desc">问答社区</div></div>
-      </a>
-      <a class="card" href="https://weibo.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#e6162d">微</div>
-        <div><div class="name">微博</div><div class="desc">社交</div></div>
-      </a>
-      <a class="card" href="https://www.douban.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#007722">豆</div>
-        <div><div class="name">豆瓣</div><div class="desc">书影音</div></div>
-      </a>
-      <a class="card" href="https://www.taobao.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#ff5000">淘</div>
-        <div><div class="name">淘宝</div><div class="desc">购物</div></div>
-      </a>
-      <a class="card" href="https://www.jd.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#e1251b">京</div>
-        <div><div class="name">京东</div><div class="desc">购物</div></div>
-      </a>
-      <a class="card" href="https://www.xiaohongshu.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#ff2442">书</div>
-        <div><div class="name">小红书</div><div class="desc">生活分享</div></div>
-      </a>
-      <a class="card" href="https://gitee.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#c71d23">G</div>
-        <div><div class="name">Gitee</div><div class="desc">代码托管</div></div>
-      </a>
-      <a class="card" href="https://juejin.cn" target="_blank" rel="noopener">
-        <div class="icon" style="background:#1e80ff">掘</div>
-        <div><div class="name">掘金</div><div class="desc">技术社区</div></div>
-      </a>
-      <a class="card" href="https://www.csdn.net" target="_blank" rel="noopener">
-        <div class="icon" style="background:#fc5531">C</div>
-        <div><div class="name">CSDN</div><div class="desc">技术博客</div></div>
-      </a>
-      <a class="card" href="https://developer.aliyun.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#ff6a00">阿</div>
-        <div><div class="name">阿里云</div><div class="desc">云计算</div></div>
-      </a>
-    </div>
-  </section>
+    <section id="dev">
+      <h2><svg class="line" aria-hidden="true"><use href="#i-code"/></svg>开发资源</h2>
+      <div class="grid">
+        <a class="card" href="https://stackoverflow.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 24v10h22V24" fill="none" stroke="#9a9da4" stroke-width="3"/><path d="M13 29h14M13 23l14 2m-12-8 13 4m-10-9 12 6M22 6l11 9" fill="none" stroke="#f48024" stroke-width="3.3"/></svg></span>
+          <span class="info"><span class="name">StackOverflow</span><span class="desc">问答社区</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://developer.mozilla.org" target="_blank" rel="noopener">
+          <span class="icon" style="background:#080c14" aria-hidden="true"><svg viewBox="0 0 40 40"><path fill="#78b9ff" d="M6 27V11h3l3 10 3-10h3v16h-3v-8l-2 7h-2l-2-7v8zm15 1h14v3H21z"/><path fill="#fff" d="M21 25V12h3l4 7 3-7h3v13h-3v-8l-3 6-4-6v8z"/></svg></span>
+          <span class="info"><span class="name">MDN</span><span class="desc">Web 文档</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://code.visualstudio.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#f0f7ff" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M5 13 9 9l17 13V5l8 4v22l-8 4Z" fill="#0879c9"/><path d="M5 27 9 31 26 18v17l8-4V9l-8-4Z" fill="#29a6ef"/><path d="M26 5v30l8-4V9Z" fill="#158dd1"/></svg></span>
+          <span class="info"><span class="name">VS Code</span><span class="desc">编辑器</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://docs.anthropic.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#f2e7d2" aria-hidden="true"><svg viewBox="0 0 40 40"><path fill="#292623" fill-rule="evenodd" d="m4 30 8-20h5l8 20h-5l-1.5-4.5h-8L9 30Zm8-8h5l-2.5-7ZM22 10h5l9 20h-5Z"/></svg></span>
+          <span class="info"><span class="name">Anthropic</span><span class="desc">Claude 文档</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+      </div>
+    </section>
 
-  <section>
-    <h2>社交</h2>
-    <div class="grid">
-      <a class="card" href="https://twitter.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#1da1f2">X</div>
-        <div><div class="name">Twitter</div><div class="desc">社交</div></div>
-      </a>
-      <a class="card" href="https://www.reddit.com" target="_blank" rel="noopener">
-        <div class="icon" style="background:#ff4500">R</div>
-        <div><div class="name">Reddit</div><div class="desc">论坛</div></div>
-      </a>
-      <a class="card" href="https://t.me" target="_blank" rel="noopener">
-        <div class="icon" style="background:#0088cc">T</div>
-        <div><div class="name">Telegram</div><div class="desc">即时通讯</div></div>
-      </a>
-    </div>
-  </section>
+    <section id="ai">
+      <h2><svg class="line" aria-hidden="true"><use href="#i-ai"/></svg>AI 工具</h2>
+      <div class="grid">
+        <a class="card" href="https://claude.ai" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff2e6" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 5v30M5 20h30M9 9l22 22M9 31 31 9M14 6l12 28M6 26l28-12M14 34 26 6M6 14l28 12" stroke="#d87250" stroke-width="3.3" stroke-linecap="round"/></svg></span>
+          <span class="info"><span class="name">Claude</span><span class="desc">Anthropic</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://chat.openai.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#119d80" aria-hidden="true"><svg viewBox="0 0 40 40"><g stroke="#fff" stroke-width="2.15" stroke-linejoin="round" fill="none"><path id="loop" d="M15 23V12c0-8.5 13-9.5 14.5-.8"/><use href="#loop" transform="rotate(60 20 20)"/><use href="#loop" transform="rotate(120 20 20)"/><use href="#loop" transform="rotate(180 20 20)"/><use href="#loop" transform="rotate(240 20 20)"/><use href="#loop" transform="rotate(300 20 20)"/></g></svg></span>
+          <span class="info"><span class="name">ChatGPT</span><span class="desc">OpenAI</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://huggingface.co" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff4d1" aria-hidden="true"><svg viewBox="0 0 40 40"><text x="20" y="30" font-size="26" text-anchor="middle">🤗</text></svg></span>
+          <span class="info"><span class="name">HuggingFace</span><span class="desc">模型仓库</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://gemini.google.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff" aria-hidden="true"><svg viewBox="0 0 40 40"><linearGradient id="gemini" x2=".4" y2="1"><stop stop-color="#ef8486"/><stop offset=".5" stop-color="#936bee"/><stop offset="1" stop-color="#2688fd"/></linearGradient><path d="M20 2Q21 18 38 20 21 22 20 38 19 22 2 20 19 18 20 2" fill="url(#gemini)"/></svg></span>
+          <span class="info"><span class="name">Gemini</span><span class="desc">Google AI</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://chat.deepseek.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fff" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M32 17q-1-6 5-7 0 8-5 11Q30 33 18 32 5 30 4 15q2-5 8-3l12 8q6 4 7 0-5-1-6-7 6-1 7 4" fill="#416df8"/><circle cx="11" cy="17" r="1.6" fill="#fff"/><path d="M10 22q6 8 15 5" fill="none" stroke="#fff" stroke-width="2"/></svg></span>
+          <span class="info"><span class="name">DeepSeek</span><span class="desc">深度求索</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://kimi.moonshot.cn" target="_blank" rel="noopener">
+          <span class="icon" style="background:#1f1f1f" aria-hidden="true">K</span>
+          <span class="info"><span class="name">Kimi</span><span class="desc">月之暗面</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://chatglm.cn" target="_blank" rel="noopener">
+          <span class="icon" style="background:#3b82f6" aria-hidden="true">G</span>
+          <span class="info"><span class="name">智谱清言</span><span class="desc">ChatGLM</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://yiyan.baidu.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#2932e1" aria-hidden="true">文</span>
+          <span class="info"><span class="name">文心一言</span><span class="desc">百度</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://tongyi.aliyun.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#615ced" aria-hidden="true">通</span>
+          <span class="info"><span class="name">通义千问</span><span class="desc">阿里</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://yuanbao.tencent.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#0053e0" aria-hidden="true">元</span>
+          <span class="info"><span class="name">腾讯元宝</span><span class="desc">混元</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.doubao.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#ff2d55" aria-hidden="true">豆</span>
+          <span class="info"><span class="name">豆包</span><span class="desc">字节跳动</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://chat.qwenlm.ai" target="_blank" rel="noopener">
+          <span class="icon" style="background:#615ced" aria-hidden="true">Q</span>
+          <span class="info"><span class="name">Qwen Chat</span><span class="desc">国际版</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+      </div>
+    </section>
 
-  <footer>© 2026 我的导航</footer>
+    <section id="china">
+      <h2><svg class="line" aria-hidden="true"><use href="#i-globe"/></svg>国内网站</h2>
+      <div class="grid">
+        <a class="card" href="https://www.baidu.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#2932e1" aria-hidden="true">百</span>
+          <span class="info"><span class="name">百度</span><span class="desc">搜索引擎</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.bilibili.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#f06d9b" aria-hidden="true"><svg viewBox="0 0 40 40"><g fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"><rect x="6" y="11" width="28" height="21" rx="5"/><path d="m13 6 5 5m9-5-5 5m-8 8v5m12-5v5"/></g></svg></span>
+          <span class="info"><span class="name">哔哩哔哩</span><span class="desc">视频</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.zhihu.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#0084ff" aria-hidden="true">知</span>
+          <span class="info"><span class="name">知乎</span><span class="desc">问答社区</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://weibo.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#e6162d" aria-hidden="true">微</span>
+          <span class="info"><span class="name">微博</span><span class="desc">社交</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.douban.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#007722" aria-hidden="true">豆</span>
+          <span class="info"><span class="name">豆瓣</span><span class="desc">书影音</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.taobao.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#ff5000" aria-hidden="true">淘</span>
+          <span class="info"><span class="name">淘宝</span><span class="desc">购物</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.jd.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#e1251b" aria-hidden="true">京</span>
+          <span class="info"><span class="name">京东</span><span class="desc">购物</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.xiaohongshu.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#ff2442" aria-hidden="true">书</span>
+          <span class="info"><span class="name">小红书</span><span class="desc">生活分享</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://gitee.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#c71d23" aria-hidden="true">G</span>
+          <span class="info"><span class="name">Gitee</span><span class="desc">代码托管</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://juejin.cn" target="_blank" rel="noopener">
+          <span class="icon" style="background:#2175ee" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="m6 21 14 10 14-10M11 15l9 6 9-6m-12-5 3 2 3-2" stroke="white" fill="none" stroke-width="4"/></svg></span>
+          <span class="info"><span class="name">掘金</span><span class="desc">技术社区</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.csdn.net" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fc5531" aria-hidden="true">C</span>
+          <span class="info"><span class="name">CSDN</span><span class="desc">技术博客</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://developer.aliyun.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#ff6a00" aria-hidden="true">阿</span>
+          <span class="info"><span class="name">阿里云</span><span class="desc">云计算</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+      </div>
+    </section>
 
-</div>
+    <section id="social">
+      <h2><svg class="line" aria-hidden="true"><use href="#i-chat"/></svg>社交平台</h2>
+      <div class="grid">
+        <a class="card" href="https://twitter.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#070a12" aria-hidden="true"><svg viewBox="0 0 40 40"><path fill="none" stroke="white" stroke-width="2.2" d="M8 8h6l18 24h-6ZM8 32l10-11m5-5 8-8"/></svg></span>
+          <span class="info"><span class="name">Twitter</span><span class="desc">社交</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://www.reddit.com" target="_blank" rel="noopener">
+          <span class="icon" style="background:#fa4c13" aria-hidden="true"><svg viewBox="0 0 40 40"><ellipse cx="20" cy="24" rx="14" ry="10" fill="white"/><path d="m20 16 3-9 8 2" stroke="white" stroke-width="2" fill="none"/><circle cx="31" cy="9" r="3" fill="white"/><path d="M14 23h.1M26 23h.1" stroke="#fa4c13" stroke-width="5" stroke-linecap="round"/><path d="M15 28q5 4 10 0" stroke="#fa4c13" fill="none" stroke-width="1.6"/></svg></span>
+          <span class="info"><span class="name">Reddit</span><span class="desc">论坛</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+        <a class="card" href="https://t.me" target="_blank" rel="noopener">
+          <span class="icon" style="background:#239ed8" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 19 32 9l-5 23-10-7 10-11-14 9z" fill="white"/></svg></span>
+          <span class="info"><span class="name">Telegram</span><span class="desc">即时通讯</span></span>
+          <svg class="line out" aria-hidden="true"><use href="#i-open"/></svg>
+        </a>
+      </div>
+    </section>
+  </div>
+  <div id="empty" hidden>
+    <p>没有匹配的链接，按回车可搜索网页。</p>
+    <button type="button" id="reset">显示全部网站</button>
+  </div>
+</main>
+<footer class="wrap">
+  <a href="/">© 2026 言志</a>
+  <a href="#top">回到顶部 ↑</a>
+</footer>
 
 <script>
-  function doSearch(e) {
-    e.preventDefault();
-    const q = document.getElementById('q').value.trim();
-    if (!q) return false;
-    const engine = document.getElementById('engine').value;
-    window.open(engine + encodeURIComponent(q), '_blank');
-    return false;
+  const byId = id => document.getElementById(id);
+  const root = document.documentElement;
+  const query = byId('q');
+  const engine = byId('engine');
+  const filters = document.querySelectorAll('.filter');
+  const groups = document.querySelector('.groups');
+  let current = 'all';
+
+  function save(key, value) {
+    try { localStorage.setItem('yanzhi.nav.' + key, value); } catch {}
   }
-  // 聚焦搜索框
-  document.getElementById('q').focus();
+  function read(key) {
+    try { return localStorage.getItem('yanzhi.nav.' + key); } catch { return null; }
+  }
+  function updateTheme() {
+    const label = root.dataset.theme === 'light' ? '切换深色模式' : '切换浅色模式';
+    byId('theme').title = label;
+    byId('theme').setAttribute('aria-label', label);
+  }
+  byId('theme').addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+    save('theme', root.dataset.theme);
+    updateTheme();
+  });
+  updateTheme();
+
+  function setView(compact) {
+    groups.classList.toggle('compact', compact);
+    byId('cards').setAttribute('aria-pressed', !compact);
+    byId('compact').setAttribute('aria-pressed', compact);
+  }
+  for (const button of document.querySelectorAll('.views button')) {
+    button.addEventListener('click', () => {
+      setView(button.id === 'compact');
+      save('view', button.id);
+    });
+  }
+  setView(read('view') === 'compact');
+
+  // 只在提交表单时向选定的搜索引擎发送关键词。
+  const form = query.form;
+  const engines = [...engine.options];
+  const preferredName = read('engine');
+  const preferred = engines.find(option => option.text === preferredName);
+  if (preferred) engine.value = preferred.value;
+  function setEngine() {
+    const name = engine.selectedOptions[0].text;
+    const destination = new URL(engine.value);
+    form.action = destination.origin + destination.pathname;
+    query.name = destination.searchParams.keys().next().value;
+    byId('engineName').textContent = name;
+    byId('google').toggleAttribute('hidden', name !== 'Google');
+    byId('engineIcon').hidden = name === 'Google';
+    byId('engineIcon').textContent = name === 'DuckDuckGo' ? 'D' : name[0];
+    engine.title = '搜索引擎 · ' + name;
+  }
+  engine.addEventListener('change', () => {
+    setEngine();
+    save('engine', engine.selectedOptions[0].text);
+  });
+  setEngine();
+  form.addEventListener('submit', event => {
+    query.value = query.value.trim();
+    if (!query.value) {
+      event.preventDefault();
+      query.focus();
+    }
+  });
+
+  // 所有链接都是静态 HTML。预先整理检索文本，输入时不访问网络。
+  const sections = [...groups.querySelectorAll('section')].map(section => ({
+    section,
+    entries: [...section.querySelectorAll('a')].map(link => ({
+      link,
+      text: [section.querySelector('h2').textContent, link.querySelector('.name').textContent, link.querySelector('.desc').textContent,
+        link.dataset.keywords || '', link.getAttribute('href')].join(' ').toLowerCase()
+    }))
+  }));
+  function filterSites() {
+    const terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let total = 0;
+    for (const { section, entries } of sections) {
+      const selected = current === 'all' || current === section.id;
+      let visible = 0;
+      for (const { link, text } of entries) {
+        link.hidden = !selected || !terms.every(term => text.includes(term));
+        if (!link.hidden) visible++;
+      }
+      section.hidden = !visible;
+      total += visible;
+    }
+    groups.classList.toggle('pair', !terms.length && current === 'all');
+    groups.hidden = !total;
+    byId('empty').hidden = !!total;
+    byId('count').textContent = total ? '显示 ' + total + ' 个链接' : '没有匹配的链接';
+  }
+  function setCategory(category) {
+    current = category;
+    for (const btn of filters) btn.setAttribute('aria-pressed', btn.dataset.category === current);
+    filterSites();
+  }
+  for (const btn of filters) btn.addEventListener('click', () => setCategory(btn.dataset.category));
+  byId('reset').addEventListener('click', () => {
+    query.value = '';
+    setCategory('all');
+    query.focus();
+  });
+  query.addEventListener('input', filterSites);
+  document.addEventListener('keydown', event => {
+    if (event.isComposing || event.altKey || event.metaKey || event.ctrlKey) return;
+    if (event.key === '/' && event.target !== query && event.target !== engine) {
+      event.preventDefault();
+      query.focus();
+      query.select();
+    } else if (event.key === 'Escape' && event.target === query) {
+      query.value = '';
+      filterSites();
+    }
+  });
+  if (!location.hash && matchMedia('(pointer:fine)').matches) query.focus({ preventScroll:true });
+  filterSites();
 </script>
 </body>
 </html>
