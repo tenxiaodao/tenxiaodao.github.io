@@ -10,7 +10,119 @@
   <rights>All rights reserved 2026, 周言志</rights>
   <subtitle>欢迎来到我的世界</subtitle>
   <title>言志</title>
-  <updated>2026-12-29T05:39:19.000Z</updated>
+  <updated>2026-12-30T14:10:09.000Z</updated>
+  <entry>
+    <author>
+      <name>周言志</name>
+    </author>
+    <category term="生活随笔" scheme="https://www.tenxiaodao.top/categories/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/"/>
+    <category term="年度回顾" scheme="https://www.tenxiaodao.top/tags/%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%BE/"/>
+    <category term="成长" scheme="https://www.tenxiaodao.top/tags/%E6%88%90%E9%95%BF/"/>
+    <category term="个人博客" scheme="https://www.tenxiaodao.top/tags/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/"/>
+    <content>
+      <![CDATA[<h1 id="写了两年博客，我得到了什么？"><a href="#写了两年博客，我得到了什么？" class="headerlink" title="写了两年博客，我得到了什么？"></a>写了两年博客，我得到了什么？</h1><p>最近不知道写些什么文章了。</p><p>眼瞅着就要跨年了，想着好歹在 2026 年结束之前再更一篇。于是打开博客往前翻，看看以前有没有挖了没填的坑。</p><p>还真让我找到了一篇能解决眼下这个问题的文章。</p><p>2024 年 9 月 4 日，<a href="/hexo-ru-he-xie-wen-zhang/">《Hexo如何写文章》</a>。</p><p>点进去，第一步就写着「创建新文章」。</p><p><code>hexo new &quot;文章标题&quot;</code></p><p>谢谢两年前的我，我现在就卡在这俩引号中间。</p><span id="more"></span><h2 id="这两年我都干嘛了"><a href="#这两年我都干嘛了" class="headerlink" title="这两年我都干嘛了"></a>这两年我都干嘛了</h2><p>再看一眼博客首页，上一篇是前两天写的<a href="/hexo-blog-maintenance-workflow/">《我的 Hexo 博客维护经验》</a>。从怎么新建一篇文章，一直讲到发出去之前要检查哪些东西，洋洋洒洒写了九节。</p><p>好家伙，两年多过去了，我还在教人怎么发博客。</p><p>顺手又点开了几篇，这一看就看到了 2025 年 1 月。</p><p>那时候我写了篇<a href="/jiao-huan-ji-de-gong-zuo-yuan-li/">《交换机的工作原理》</a>。开头就讲交换机工作在数据链路层，接着是 ARP 协议、生成树，满满当当，挺像期末复习资料的。</p><p>到了年底，我去了大同，进了数据中心。</p><p>后来写<a href="/data-center-internship/">实习笔记</a>，说到第一次进机房的印象，我最先想到的居然是声音。几百台服务器的风扇一起转，头几天下了班回去，耳朵里还嗡嗡的。</p><p>有一次要查一个端口的问题，我跟着同事从跳线面板一路找到交换机，再看配置、翻日志。当时光顾着看人家敲命令了，生怕漏掉哪一步。</p><p>今天把这两篇挨着看，我才觉得挺有意思。年初我还在写交换机工作在第几层，年底我已经站在机柜前面，跟着人家找那根线插在哪儿了。</p><h2 id="顺着一台玩客云，翻到了三玖"><a href="#顺着一台玩客云，翻到了三玖" class="headerlink" title="顺着一台玩客云，翻到了三玖"></a>顺着一台玩客云，翻到了三玖</h2><p>还有一篇，光看标题我就知道当时自己在想什么。</p><p><a href="/wan-ke-yun-zuo-qing-nas-di-cheng-ben-kan-fan/">《玩客云做轻NAS低成本看番》</a>。</p><p>几十块钱从闲鱼收了台玩客云，刷个系统，挂上闲置的硬盘，扔那儿让它自己下番。到了今年六月写<a href="/my-homelab-setup/">《我的 Homelab 全家桶》</a>的时候，我还特意给它留了一节，说这是我整个 Homelab 的起点。</p><p>说得还挺正式的。当初就是想省点钱看番。</p><p>翻到这儿我突然有点好奇，我当时到底都在看些什么？</p><p>巧了，写 Homelab 的前两天，我刚好写了篇<a href="/anime-that-accompanied-me/">《那些年陪我的二次元》</a>。写 EVA，写《紫罗兰永恒花园》，写到《五等分的新娘》的时候，还生怕别人不知道我是三玖党。</p><p>那篇文章的最后，我给自己留了句话。</p><blockquote><p>等再过几年回头看，也许还能想起当时追番的心情。</p></blockquote><p>也没用等几年，半年就翻回来了。</p><h2 id="翻到最后一页"><a href="#翻到最后一页" class="headerlink" title="翻到最后一页"></a>翻到最后一页</h2><p>平时跟人聊起去年年底的事，我大概一句话就能讲完。找了份实习，去了大同。</p><p>可点开<a href="/living-in-datong/">《我在大同的日子》</a>，我连刚出火车站那阵风刮在脸上是什么感觉都想起来了。那时候我嫌大同冷，说那风跟往人脸上撒沙子似的。</p><p>再往下读，读到自己下了班回到宿舍，有时候会觉得这座城市的夜晚跟自己没什么关系。</p><p>这句话我看了好一会儿。</p><p>平时总觉得自己没走多远。每天上班下班，有空折腾点东西，看看番，一年稀里糊涂就过去了。真把这五十多篇文章一路翻下来，才发现，原来我已经走了这么远啊。</p><p>最后翻到了 2024 年 9 月 2 日，博客里的第一篇文章，<a href="/guan-yu-wang-zhan/">《关于网站》</a>。</p><p>当时整个博客就这么一篇文章，讲我怎么把网站搭起来的。写到最后，我还挺郑重地说了一句。</p><blockquote><p>欢迎你来到我的世界！</p></blockquote><p>两年多过去，这个世界里有了几十块钱的玩客云，有了机房里嗡嗡响的风扇，有了大同的风，当然还有三玖。</p><p>两年前的我大概也没想到，今天在这里逛得最久的人，居然是我自己。</p><p>好了，两个引号中间终于有东西填了。</p><p>新年快乐，咱们明年见。</p>]]>
+    </content>
+    <id>https://www.tenxiaodao.top/two-years-blogging/</id>
+    <link href="https://www.tenxiaodao.top/two-years-blogging/"/>
+    <published>2026-12-30T14:10:09.000Z</published>
+    <summary>年底想给博客更一篇，翻到了两年前写的教程。第一步，创建新文章。巧了，我就卡在这一步。</summary>
+    <title>写了两年博客，我得到了什么？</title>
+    <updated>2026-12-30T14:10:09.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>周言志</name>
+    </author>
+    <category term="开发实战" scheme="https://www.tenxiaodao.top/categories/%E5%BC%80%E5%8F%91%E5%AE%9E%E6%88%98/"/>
+    <category term="AI" scheme="https://www.tenxiaodao.top/tags/AI/"/>
+    <category term="Hexo" scheme="https://www.tenxiaodao.top/tags/Hexo/"/>
+    <category term="Codex" scheme="https://www.tenxiaodao.top/tags/Codex/"/>
+    <category term="WebP" scheme="https://www.tenxiaodao.top/tags/WebP/"/>
+    <category term="效率工具" scheme="https://www.tenxiaodao.top/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/"/>
+    <content>
+      <![CDATA[<h1 id="那些我用-AI-写出来的奇奇怪怪的小工具"><a href="#那些我用-AI-写出来的奇奇怪怪的小工具" class="headerlink" title="那些我用 AI 写出来的奇奇怪怪的小工具"></a>那些我用 AI 写出来的奇奇怪怪的小工具</h1><p>当时想让 AI 帮我写个图片转换器，要求挺简单。</p><p>把<strong>任意</strong>格式的图片转成 WebP。</p><p>现在回头看，口气还挺大。</p><p>最后工具做出来了，放在博客上，谁都可以用。至于「任意」这两个字，我建议大家当没看见。</p><span id="more"></span><h2 id="已经有一个了，怎么又写一个"><a href="#已经有一个了，怎么又写一个" class="headerlink" title="已经有一个了，怎么又写一个"></a>已经有一个了，怎么又写一个</h2><p>六月我就写过<a href="/batch-convert-images-to-webp/">一个批量转 WebP 的 Python 脚本</a>。往图片目录里一丢，跑完旁边多出一个 <code>webp</code> 文件夹，原图还在，压缩完省了多少也给你算好。</p><p>一整个文件夹的图片要处理，用这个挺合适。</p><p>偏偏我写博客经常就差那么一张封面。文章写完，图也挑好了，接下来得想一下，上次那个脚本放在哪台电脑上来着？</p><p>所以这次我跟 AI 提了个特别具体的要求。把工具挂到我自己的博客上，给它留个入口，想用的时候点一下就到。还有一条，别人来看文章，别让人家跟着加载个图片转换器。</p><p>现在打开<a href="/nav/">博客导航</a>，在「工具」里就能找到<a href="/HTML/image-to-webp.html">图片转 WebP</a>。把图拖进去，默认质量 85，嫌图太宽就填个最大宽度，点「开始转换」。处理都在你自己的浏览器里完成，图片不用传给我。</p><p>这也就解释了开头那两个字为啥得删。浏览器得先认得这张图，才有后面的事。手机拍的 HEIC、相机里的 RAW，拖进去未必能打开。动图即便转成功了，也只能留下一帧。</p><p>还有个小细节我挺喜欢。要是转完比原图还大，它会老老实实写上「增大」了百分之多少。</p><p>都大了就别下了呗，原图又没删。</p><h2 id="想少打几行字，结果翻出两年前的坑"><a href="#想少打几行字，结果翻出两年前的坑" class="headerlink" title="想少打几行字，结果翻出两年前的坑"></a>想少打几行字，结果翻出两年前的坑</h2><p>另一个让我想找 AI 帮忙的东西，每篇文章都有，大家平时却看不见。</p><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">---</span></span><br><span class="line"><span class="attr">title:</span></span><br><span class="line"><span class="attr">date:</span></span><br><span class="line"><span class="attr">tags:</span></span><br><span class="line"><span class="attr">categories:</span></span><br><span class="line"><span class="attr">cover:</span></span><br><span class="line"><span class="meta">---</span></span><br></pre></td></tr></table></figure><p>这是我每次新建文章都得面对的开头。光看这几行，手打也没几个字。最方便的办法当然是随手点开上一篇，复制，粘贴，把标题改掉。</p><p>假如下面还有一行 <code>permalink</code>，恰好忘了改呢？</p><p>来，给大家看两篇文章。</p><ul><li>2024 年 9 月 12 日，<a href="/scrapy-an-zhuang-yu-bu-shu-xiang-xi-jiao-cheng/">《Scrapy 安装与部署详细教程》</a></li><li>2024 年 10 月 5 日，<a href="/scrapy-linux/">《Scrapy 安装与部署详细教程》</a></li></ul><p>没贴错。标题一模一样，点进去是两篇。前一篇还讲了 Windows，后一篇专门写 Linux。整理文章头的时候发现，它俩原先连链接都一样。至于两年前到底是我复制忘了改，还是同名生成出来的，现在还真记不清了。</p><p>最后给九月那篇保留原来的地址，十月那篇单独分到 <code>/scrapy-linux/</code>。</p><p>现在我在自己的博客目录里敲这么一行，就能建好一篇草稿。</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm run post -- draft <span class="string">&quot;今天又折腾了什么&quot;</span></span><br></pre></td></tr></table></figure><p>脚本会拿标题生成拼音短链接。要是过两天没想出新标题，又写了篇《今天又折腾了什么》呢？试着连建两篇同名草稿，出来的地址是这样的。</p><ul><li>第一篇分到 <code>/jin-tian-you-zhe-teng-le-shen-me/</code></li><li>第二篇分到 <code>/jin-tian-you-zhe-teng-le-shen-me-2/</code></li></ul><p>新文章撞名，脚本给地址加了个 <code>-2</code>。可要是两篇旧文章已经明明白白写了同一个地址，跑 <code>npm run posts:check</code> 的时候，脚本就会停下来，把两个文件名报给我，让我决定哪个该留。</p><p>这点区别还挺重要。两年前发出去的链接，没准今天还有人在点。想省几下键盘，别顺手把人家收藏夹里的地址给改了。</p><p>至于我平时怎么检查文章、预览、发布，写在了<a href="/hexo-blog-maintenance-workflow/">《我的 Hexo 博客维护经验》</a>里。</p><h2 id="顺着图片转换器，怎么翻出个飞机大战"><a href="#顺着图片转换器，怎么翻出个飞机大战" class="headerlink" title="顺着图片转换器，怎么翻出个飞机大战"></a>顺着图片转换器，怎么翻出个飞机大战</h2><p>看转换器的代码时，我注意到了个老熟人，<code>canvas</code>。</p><p>浏览器把原图画到这块画布上，按需要缩小，再把画好的结果导出成 WebP。上一次我在博客里拿它画东西，画的还是飞机和子弹。</p><p>就是这个<a href="/games/strike-force/">点开就能玩的 Strike Force</a>。电脑上按回车开始，方向键移动，空格开火。<a href="/strike-force-shoot-em-up/">当时写游戏的过程</a>倒是正儿八经讲了一堆架构，现在再翻代码，我看了半天的是一个数字，<code>50</code>。</p><p>游戏里得算上一帧到这一帧隔了多久，才能知道飞机该往前飞多远。假如我切出去改了几秒文章，回来一看，把这几秒的路一口气走完，子弹怕是早飞出屏幕了。</p><p>游戏里处理这件事的代码就一行。</p><figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> dt = lastTime ? <span class="title class_">Math</span>.<span class="title function_">min</span>(timestamp - lastTime, <span class="number">50</span>) : <span class="number">16</span>;</span><br></pre></td></tr></table></figure><p>比如上一帧到现在过了 16 毫秒，就按 16 毫秒算。我要是切出去写了半天博客，再回来，这一帧也最多只补 50 毫秒。</p><p>同样一块画布，一边画好一次就可以收工，另一边只要停一会儿，回来还得想想刚才那几秒怎么算。</p><p>本来这篇只打算放两个能提高写博客效率的小工具。</p><p>现在多放了一个能让你半天写不完博客的。</p><p>我先去试试那个链接还能不能打开。</p>]]>
+    </content>
+    <id>https://www.tenxiaodao.top/little-tools-with-ai/</id>
+    <link href="https://www.tenxiaodao.top/little-tools-with-ai/"/>
+    <published>2026-12-30T14:10:08.000Z</published>
+    <summary>我让 AI 帮忙写个图片转换器，第一句话里就有两个字得删。后来又想省掉几行文章头，结果翻出了两篇撞了链接的旧文。</summary>
+    <title>那些我用 AI 写出来的奇奇怪怪的小工具</title>
+    <updated>2026-12-30T14:10:08.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>周言志</name>
+    </author>
+    <category term="苹果生态" scheme="https://www.tenxiaodao.top/categories/%E8%8B%B9%E6%9E%9C%E7%94%9F%E6%80%81/"/>
+    <category term="虚拟化" scheme="https://www.tenxiaodao.top/tags/%E8%99%9A%E6%8B%9F%E5%8C%96/"/>
+    <category term="MacBook Air" scheme="https://www.tenxiaodao.top/tags/MacBook-Air/"/>
+    <category term="M4" scheme="https://www.tenxiaodao.top/tags/M4/"/>
+    <category term="Apple" scheme="https://www.tenxiaodao.top/tags/Apple/"/>
+    <content>
+      <![CDATA[<h1 id="MacBook-Air-M4-使用半年后，16G-内存够用吗？"><a href="#MacBook-Air-M4-使用半年后，16G-内存够用吗？" class="headerlink" title="MacBook Air M4 使用半年后，16G 内存够用吗？"></a>MacBook Air M4 使用半年后，16G 内存够用吗？</h1><p>六月写<a href="/macbook-air-m4-unboxing/">开箱体验</a>的时候，我在文章最后给自己留了句话。</p><blockquote><p>等用一段时间之后再回来更新长期使用感受。</p></blockquote><p>半年过去了，我来还债了。</p><p>刚才特意翻回去看了一眼，当时写 16G 内存那一段，我用的词是「绰绰有余」。</p><p>现在让我重新写一遍，还是四个字。</p><p><strong>勉强够用。</strong></p><span id="more"></span><h2 id="开箱那天，我都开了些什么"><a href="#开箱那天，我都开了些什么" class="headerlink" title="开箱那天，我都开了些什么"></a>开箱那天，我都开了些什么</h2><p>这台是天蓝色的 MacBook Air M4，10 核 CPU、10 核 GPU，16G 内存，512GB 硬盘。</p><p>开箱那篇写得还挺详细，几十个 Chrome 标签页，VS Code，几个终端窗口，微信，邮件。挨个打开，来回切了切，挺流畅。要是把时间拨回六月，光看眼前这堆窗口，我估计还会得出一样的结论。</p><p>可现在看这份清单，有个挺好玩的问题。</p><p>「几个终端窗口」里，到底跑了些什么？</p><p>一个窗口敲完 <code>git status</code>，放那儿等我想起来下一步干嘛。另一个窗口启动本地开发服务，改一行代码，它在后面跟着重新编译。看上去都是一个黑框框，里面的活儿差远了。</p><p>后来我又翻到六月写的<a href="/my-homelab-setup/">《我的 Homelab 全家桶》</a>。那篇给这台电脑列的活儿倒是挺全，开发、写博客、跑虚拟机、剪视频。</p><p>可翻回开箱文，偏偏没写这几件事赶到一块儿的时候怎么样。</p><h2 id="临时再开个虚拟机呢"><a href="#临时再开个虚拟机呢" class="headerlink" title="临时再开个虚拟机呢"></a>临时再开个虚拟机呢</h2><p>拿写博客来说，左边改 Markdown，右边看本地预览，终端里跑着 Hexo。写到不确定的地方，再开几个网页翻翻资料。这些事交给这台 Air，我用着挺舒服。</p><p>麻烦的是，我写的好多东西，光靠翻资料还真写不完。</p><p>比如写一篇 Linux 部署教程。写到中间，突然不记得前面那个依赖是系统自带的，还是我上次装别的东西顺手装上的。最踏实的办法就是找个干净环境，从第一条命令开始再跑一遍。</p><p>这时候我希望能直接开台虚拟机。教程还写着，项目留着，刚翻到的那几页文档等会儿还得对照，哪一个也不太想关。</p><p>假设给虚拟机分 4G，配额就相当于整机内存的四分之一。填个 8G，已经是一半了。当然，设置里填了 8G，跟它此刻真用了 8G 是两回事。</p><p>这时候让我关几个网页腾点地方，我还真得挨个看一眼。这个是安装文档，得留着。那个是刚搜到的报错，待会儿还要看。再往右一看，博客预览。</p><p>六月开箱，我还在数自己能开多少个标签页。现在我倒在数，到底有几个能关。</p><p>这就是我说的「勉强」。只写这篇文章，16G 够用。要是边写教程边开虚拟机验证步骤，我就开始惦记还有多少余量了。</p><h2 id="要看数字，我会挑最忙的时候看"><a href="#要看数字，我会挑最忙的时候看" class="headerlink" title="要看数字，我会挑最忙的时候看"></a>要看数字，我会挑最忙的时候看</h2><p>要是你手上正好也有台 Mac，想看看自己的内存到底够不够，可以挑一次平常干活最忙的时候，打开「活动监视器」，点「内存」，看看窗口底下那张「内存压力」图。</p><p>比如先让项目跑起来，接着开虚拟机，在里面也跑点东西，再切回编辑器接着写。看这段时间图怎么变，切窗口、补全代码有没有跟着变慢。等虚拟机里的活干完了，再看一眼。</p><p><a href="https://support.apple.com/zh-cn/guide/activity-monitor/actmntr1004/mac">苹果对这几个数字的解释</a>里有一项叫「已缓存文件」。系统会把暂时空闲的内存拿来缓存文件，方便下次再打开。所以只盯着「还剩几个 G」，很容易把自己吓一跳。</p><h2 id="要是重新买一次"><a href="#要是重新买一次" class="headerlink" title="要是重新买一次"></a>要是重新买一次</h2><p>我还是会选 Air。</p><p>六月写开箱，编译速度、屏幕、续航，挨个单独拎出来讲。说到重量，一句「单手拿着完全没有负担」就带过去了。</p><p>现在我倒想把这句挪到最前面去。</p><p>有时候出门前也说不准今天到底用不用得上电脑。要是明知道得出去干活，多重我都得背着。偏偏是这种可能用得上、也可能白背一天的时候，电脑够轻，我才愿意顺手把它带上。</p><p>这就是我用这台 MacBook 最主要的原因，方便携带。</p><p>所以要是能把六月的我叫回来，我就提醒他一句，选内存的时候，别急着关掉手头的项目。留着它，把平时用的虚拟机也开起来，照着自己写的教程从头跑一遍。</p><p>至于重量，倒是不用再试了。这半年出门前，我已经替他试过好多回了。</p>]]>
+    </content>
+    <id>https://www.tenxiaodao.top/macbook-air-m4-16gb-six-months/</id>
+    <link href="https://www.tenxiaodao.top/macbook-air-m4-16gb-six-months/"/>
+    <published>2026-12-30T14:10:06.000Z</published>
+    <summary>开箱时我写 16G 绰绰有余。半年过去，得把这四个字改成勉强够用。倒是当时一笔带过的重量，成了我最看重的地方。</summary>
+    <title>MacBook Air M4 使用半年后，16G 内存够用吗？</title>
+    <updated>2026-12-30T14:10:06.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>周言志</name>
+    </author>
+    <category term="网络运维" scheme="https://www.tenxiaodao.top/categories/%E7%BD%91%E7%BB%9C%E8%BF%90%E7%BB%B4/"/>
+    <category term="玩客云" scheme="https://www.tenxiaodao.top/tags/%E7%8E%A9%E5%AE%A2%E4%BA%91/"/>
+    <category term="NAS" scheme="https://www.tenxiaodao.top/tags/NAS/"/>
+    <category term="Docker" scheme="https://www.tenxiaodao.top/tags/Docker/"/>
+    <category term="飞牛NAS" scheme="https://www.tenxiaodao.top/tags/%E9%A3%9E%E7%89%9BNAS/"/>
+    <content>
+      <![CDATA[<h1 id="折腾了这么久的-NAS，最后我到底用上了什么？"><a href="#折腾了这么久的-NAS，最后我到底用上了什么？" class="headerlink" title="折腾了这么久的 NAS，最后我到底用上了什么？"></a>折腾了这么久的 NAS，最后我到底用上了什么？</h1><p>要是有人问我，家里的 NAS 平时拿来干嘛，我能跟他聊半天。</p><p>玩客云怎么刷的，硬盘怎么挂的，Docker 里能跑点啥，飞牛上怎么部署服务。聊到网络这块儿，还能顺带提一嘴我做过个旁路由。</p><p>要是他再追问一句，那你平时往里面存什么？</p><p>电影。</p><p>嗯，前面说了半天，两个字就能答完。</p><span id="more"></span><h2 id="最早连电影都没想那么多"><a href="#最早连电影都没想那么多" class="headerlink" title="最早连电影都没想那么多"></a>最早连电影都没想那么多</h2><p>2025 年 3 月，我写了篇<a href="/wan-ke-yun-zuo-qing-nas-di-cheng-ben-kan-fan/">《玩客云做轻NAS低成本看番》</a>。现在回头看，这标题起得真好。买什么、图个便宜、拿来干嘛，基本都交代清楚了。</p><p>当时从闲鱼花几十块钱收了台玩客云，刷上 Armbian，手头正好还有块闲置硬盘，挂上就能用。</p><p>比如追的番更新了，给玩客云上的 Transmission 丢个下载任务，关电脑。等想看的时候，再从局域网里打开 Samba 共享的文件夹，找到那一集，点开。</p><p>这句话里我最喜欢的三个字，<strong>关电脑</strong>。</p><p>就为了等一集番下完，专门开着台电脑，总感觉哪儿不太划算。换成这小盒子，功耗低，发热也小，扔那儿一天到晚开着，我倒不怎么惦记它了。</p><h2 id="后来我开始给它找活干"><a href="#后来我开始给它找活干" class="headerlink" title="后来我开始给它找活干"></a>后来我开始给它找活干</h2><p>刚开始想得挺简单，能下、能看就行。等这两件事都搞定了，看着一台 24 小时开机、还能跑 Linux 的小机器，又总觉得只让它下东西有点浪费。</p><p>于是接着看 CasaOS，研究怎么用 Docker 装应用，翻别人家 NAS 上都跑了些什么。看教程的时候尤其容易产生一种错觉。</p><p>这个我用得上。这个也挺好。这个虽然暂时想不到干嘛，但都看到这一步了。</p><p>后来折腾到飞牛，光是给 AI 助手配环境，我就写了两篇文章。一篇讲<a href="/cowagent-fnnas-deploy/">怎么让局域网里的其他设备用上 CowAgent</a>，另一篇讲<a href="/headroom-fnnas-deploy/">给它接上 Headroom</a>。</p><p>两篇教程加起来，比我当初写玩客云看番的那篇长多了。光看博客，估计会觉得我天天在 NAS 上研究 AI。</p><p>可要是按平时用得最多的功能写教程，正文大概就这么长。</p><p>新建文件夹，把电影放进去。</p><p>完了。</p><h2 id="最没存在感的一个，旁路由"><a href="#最没存在感的一个，旁路由" class="headerlink" title="最没存在感的一个，旁路由"></a>最没存在感的一个，旁路由</h2><p>旁路由我也做了，不过确实没怎么用。硬要从这一堆东西里挑个「装完就吃灰」的，它算一个。</p><p>这事儿和存电影放一块儿就挺有意思。搭旁路由能折腾好一阵子，往硬盘里放部电影，拖一下鼠标就行。真到晚上想在家里看点什么，哪怕旁路由没开，我估计也想不起来。电影目录要是打不开，那可就得立马爬起来看看了。</p><p>我发现这个问题还挺适合反过来想。假如明天要重装，所有配置都得自己重新弄一遍，我会先恢复哪个？</p><p>我会先看硬盘认出来没有，电影目录还在不在，别的电脑能不能打开。接着把下载工具配好。那些跟着项目一起搭起来的服务，等下次要用那个项目再说。</p><p>之前写<a href="/my-homelab-setup/">《我的 Homelab 全家桶》</a>，把以后想添的多盘位 NAS、UPS、监控面板都列上去了。现在再让我列一遍，我还想往前面插一项，看看盘里哪些东西只有这一份，真要丢了还找不找得回来。</p><p>电影大多还能重新找。自己折腾好几天才弄明白的那份配置，可未必还记得当时是怎么改的。</p><h2 id="这几十块钱花得值吗"><a href="#这几十块钱花得值吗" class="headerlink" title="这几十块钱花得值吗"></a>这几十块钱花得值吗</h2><p>我觉得挺值。</p><p>先是拿它追番，顺便学会了怎么在 Linux 里挂硬盘、做共享。后来折腾了一圈，写了好几篇教程，又老老实实拿 NAS 存电影去了。</p><p>至于下一次打开共享文件夹，估计还有个问题解决不了。</p><p>存了这么多，今晚看哪部？</p>]]>
+    </content>
+    <id>https://www.tenxiaodao.top/what-i-use-my-nas-for/</id>
+    <link href="https://www.tenxiaodao.top/what-i-use-my-nas-for/"/>
+    <published>2026-12-30T14:10:05.000Z</published>
+    <summary>从几十块钱的玩客云折腾到飞牛，还做了个旁路由。现在要是把 NAS 关了，我最先惦记的还是硬盘里的电影。</summary>
+    <title>折腾了这么久的 NAS，最后我到底用上了什么？</title>
+    <updated>2026-12-30T14:10:05.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>周言志</name>
+    </author>
+    <category term="苹果生态" scheme="https://www.tenxiaodao.top/categories/%E8%8B%B9%E6%9E%9C%E7%94%9F%E6%80%81/"/>
+    <category term="macOS" scheme="https://www.tenxiaodao.top/tags/macOS/"/>
+    <category term="MacBook Air" scheme="https://www.tenxiaodao.top/tags/MacBook-Air/"/>
+    <category term="Apple" scheme="https://www.tenxiaodao.top/tags/Apple/"/>
+    <content>
+      <![CDATA[<h1 id="从黑苹果到白苹果，我还会继续折腾吗？"><a href="#从黑苹果到白苹果，我还会继续折腾吗？" class="headerlink" title="从黑苹果到白苹果，我还会继续折腾吗？"></a>从黑苹果到白苹果，我还会继续折腾吗？</h1><p>5 月 24 日，我在博客里写，前几天心血来潮，想装一台完美黑苹果。</p><p>5 月 30 日，趁热打铁，又写了一篇<a href="/hei-ping-guo-ji-chu/">《黑苹果基础》</a>。</p><p>6 月 18 日，<a href="/macbook-air-m4-unboxing/">MacBook Air M4 开箱</a>。</p><p>把这三篇的日期放到一块儿看，多少有点像那种教程。</p><p>第一步，准备一个 U 盘。</p><p>第二步，配置好 EFI。</p><p>第三步，下单一台 MacBook。</p><span id="more"></span><h2 id="微软的平板，苹果的系统"><a href="#微软的平板，苹果的系统" class="headerlink" title="微软的平板，苹果的系统"></a>微软的平板，苹果的系统</h2><p>我手里那台 <a href="/surfacepro4/">Surface Pro 4</a> 还真跑起来过 macOS。</p><p>你说想体验一下 macOS，找台 Mac 用用多省事。可换成一台背后明明印着微软标志、掰开支架就能立在桌子上的平板，看到它进了苹果的桌面，这事儿就格外有意思。</p><p>尤其是 Surface 这种机器。拿到手，第一反应大概是摸一下屏幕。装完系统，触摸能不能用，恰好又成了一道题。</p><p>还有无线网卡、摄像头、休眠、触控笔。以前买电脑，压根想不到要把这些东西单独列一张表。</p><p>比如装好系统，关机，拔掉 U 盘，再按一下电源键。平时谁会特意测这个啊？可要是引导文件还留在 U 盘里，没拷到硬盘上，刚才还好好的苹果桌面，下次开机你就找不着了。</p><p>翻到那篇教程的最后，我发现自己还挺实在的。写完一大堆准备工作、驱动和常见问题，末尾给大家留了个建议。</p><blockquote><p>直接购买二手 MacBook &#x2F; Mac mini</p></blockquote><p>看来这篇教程，读得最认真的人可能是我自己。</p><h2 id="终于有一台可以放心装包里的电脑"><a href="#终于有一台可以放心装包里的电脑" class="headerlink" title="终于有一台可以放心装包里的电脑"></a>终于有一台可以放心装包里的电脑</h2><p>折腾 Surface 的时候，合上盖子再打开，我想知道它到底能不能正常唤醒。</p><p>换到 Air 上，合上盖子，往包里一塞，脑子里想的是充电器带没带。</p><p>我要是坐在桌前，手头没别的事，让我为了个驱动翻一晚上帖子，我可能还挺乐意。可要是已经背着电脑出了门，临时想改篇文章、跑个项目，这时候再让我查无线网卡兼不兼容，我大概就笑不出来了。</p><p>现在两台机器都有了用处。Air 跟着我出门，写代码、写博客。Surface 偶尔当平板带出去，想做点硬件兼容性测试、试个系统，还能把它拿出来。</p><p>有了台能随时干活的主力机，另一台反倒更敢随便折腾了。</p><h2 id="安分了一个星期"><a href="#安分了一个星期" class="headerlink" title="安分了一个星期"></a>安分了一个星期</h2><p>我本来还想写，换了白苹果，终于消停了。</p><p>一看日期，6 月 25 日，<a href="/mineradio-macos-port/">《把 Mineradio 移植到 macOS》</a>。</p><p>距离发开箱文，刚好七天。</p><p>当时想在 Mac 上用这个播放器，手头只有 Windows 版。好在它用 Electron 做的，试着把项目跑起来，窗口居然真弹出来了。</p><p>点全屏，没反应。</p><p>这个播放器的窗口是透明的，连系统那圈边框也去掉了。在 Mac 上，这俩设置凑到一起，原来那句 <code>setFullScreen(true)</code> 执行完，窗口还在原地，连个报错都不给我。</p><p>换成 <code>setSimpleFullScreen(true)</code>，总算铺满了。接下来还得管退出，窗口原来多大，退出来就得恢复多大，按 Esc 也得管用。光这一颗按钮，前前后后改了四处，收尾还给它打了个 DMG 安装包。</p><p>写到这儿我才发现，这两次折腾还挺像。</p><p>在 Surface 上，看到桌面出来觉得成了，接下来得挨个试哪些硬件能用。在 Mac 上，看到播放器窗口弹出来也觉得成了，手欠点了一下全屏，又有活干了。</p><h2 id="还会继续吗"><a href="#还会继续吗" class="headerlink" title="还会继续吗"></a>还会继续吗</h2><p>会啊。</p><p>只不过下次真想试个什么系统，我会先把这篇文章保存好，合上 MacBook。</p><p>然后去找那台 Surface 的充电器。</p>]]>
+    </content>
+    <id>https://www.tenxiaodao.top/surface-to-macbook/</id>
+    <link href="https://www.tenxiaodao.top/surface-to-macbook/"/>
+    <published>2026-12-30T14:10:04.000Z</published>
+    <summary>五月还想着把 Surface Pro 4 装成一台完美的黑苹果，六月就背上了 MacBook。新电脑到手没几天，我又跟一个全屏按钮较上了劲。</summary>
+    <title>从黑苹果到白苹果，我还会继续折腾吗？</title>
+    <updated>2026-12-30T14:10:04.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>周言志</name>
+    </author>
+    <category term="Hexo" scheme="https://www.tenxiaodao.top/categories/Hexo/"/>
+    <category term="Hexo" scheme="https://www.tenxiaodao.top/tags/Hexo/"/>
+    <category term="博客优化" scheme="https://www.tenxiaodao.top/tags/%E5%8D%9A%E5%AE%A2%E4%BC%98%E5%8C%96/"/>
+    <category term="前端性能" scheme="https://www.tenxiaodao.top/tags/%E5%89%8D%E7%AB%AF%E6%80%A7%E8%83%BD/"/>
+    <content>
+      <![CDATA[<h1 id="我的博客打开居然要等-20-秒"><a href="#我的博客打开居然要等-20-秒" class="headerlink" title="我的博客打开居然要等 20 秒"></a>我的博客打开居然要等 20 秒</h1><p>同一台电脑，同一个浏览器，前后打开了两次我的博客首页。</p><p>头一回，等到屏幕中间那个头像彻底消失，花了 <strong>20.88 秒</strong>。</p><p>紧接着再开一次，<strong>1.10 秒</strong>。</p><p>我要是只看第二次的结果，这篇文章大概就写到这儿了。</p><p>「我这儿打开挺快的啊。」</p><span id="more"></span><h2 id="一张差点背锅的图"><a href="#一张差点背锅的图" class="headerlink" title="一张差点背锅的图"></a>一张差点背锅的图</h2><p>我在 2025 年写过一篇<a href="/hexo-bo-ke-xing-neng-you-hua-zhi-nan/">《Hexo 博客性能优化指南》</a>，第一节就给图片优化标了个「优先级最高」。</p><p>按我自己的教程，先找张大图。还真有，首页有张头图接近 2 MB。看到这个大小，我连压缩工具都想好了。</p><p>然后看了一眼它发起请求的时间。</p><p><strong>第 19.68 秒。</strong></p><p>第 19.93 秒，收完了。</p><p>前面那十几秒白花花的屏幕，跟这张图有啥关系啊？它都还没上班。</p><p>我把 2026 年 12 月 29 日那次电脑端的记录往前拖。从浏览器开始访问首页算起，事情是这么个顺序。</p><table><thead><tr><th>从打开首页算起</th><th>浏览器这会儿在干嘛</th></tr></thead><tbody><tr><td>2.30 秒</td><td>收到首页的第一个字节</td></tr><tr><td>6.72 秒</td><td>收完 HTML，开始请求主样式表</td></tr><tr><td>12.96 秒</td><td>收完约 93 KB 的主样式表</td></tr><tr><td>13.10 秒</td><td>屏幕上终于画出了点东西</td></tr><tr><td>20.88 秒</td><td>全屏加载动画彻底消失</td></tr></tbody></table><p>最让我纳闷的是中间那份 <code>/css/index.css</code>。从发出请求到收到响应头用了 1.03 秒，接下来光收完这 93 KB 就花了 5.21 秒。样式表收完，过了大约 0.15 秒，屏幕就有画面了。</p><p>画出来的是我的头像。</p><p>也就是说，你第一次来我家，先在门口站上 13 秒。好不容易等到我出来了，我举着个牌子跟你说，再等等。</p><h2 id="明明写了-10-秒超时，怎么还能等-20-多秒"><a href="#明明写了-10-秒超时，怎么还能等-20-多秒" class="headerlink" title="明明写了 10 秒超时，怎么还能等 20 多秒"></a>明明写了 10 秒超时，怎么还能等 20 多秒</h2><p>我去翻了安知鱼主题里管加载动画的那几行代码。页面加载完就把遮罩撤掉，另外还设了个 10 秒的定时器，哪个先到听哪个的。等不及也可以自己点掉。</p><p>听着挺合理，问题出在这 10 秒从哪儿开始算。</p><p>另一次测试里，浏览器走到创建遮罩这一步，已经是第 13.52 秒了。定时器这才开始走，第 23.53 秒启动淡出，第 23.74 秒彻底消失。</p><p>难怪我觉得它等了半天才开始转。</p><p>我还做了个小实验。把首页放在本地，用手机大小的窗口打开，故意让主样式晚到 1.5 秒，再让一张隐藏的测试图晚到 4 秒。其他条件一样，一次留着遮罩，一次把它拿掉，看看什么时候能点到左上角的站名。</p><p>两边都是第 1.66 秒画出内容。没遮罩那边，第 1.67 秒就点到了。留着遮罩的那边，得等到第 4.10 秒。</p><p><strong>我想点的是左上角的站名，等的却是一张压根看不见的图。</strong></p><p>这两秒多是我在本地故意拖出来的。关掉遮罩以后，站名能早点儿点了，第一帧画面倒是一点儿没提前。换到线上究竟能省几秒，还得重新测。</p><h2 id="为什么我平时没觉得这么慢"><a href="#为什么我平时没觉得这么慢" class="headerlink" title="为什么我平时没觉得这么慢"></a>为什么我平时没觉得这么慢</h2><p>回头看开头那次只花了 1.10 秒的复访。浏览器手里已经有了好多文件，直接拿来用。上一次等到第 12.96 秒才收完的主样式表，这回第 0.68 秒就好了。</p><p>偏偏还有一组复访直接超时了。当天在同一条网络下，用全新的浏览器环境测了五次首页，三次等到遮罩退完，分别是 23.74 秒、20.88 秒和 19.13 秒。另外两次，测到结束都没等到画面出来。</p><p>所以这 20 秒是我亲眼等过的一回。换条线路，换个时间，结果都可能不一样。光凭这几次记录，我还真说不准到底是哪一段网络出了问题。</p><h2 id="下次再有人说慢"><a href="#下次再有人说慢" class="headerlink" title="下次再有人说慢"></a>下次再有人说慢</h2><p>我打算先把全屏遮罩关掉试试，再换两条线路，单独盯着首页和 <code>/css/index.css</code>，看看时间花在等响应上，还是花在接收文件上。那张快 2 MB 的图也得压，列表里放个小封面就够了。</p><p>如果你也搭了个博客，可以试试把所有无痕窗口关掉，重新开一个，按 F12，打开「网络」面板，再第一次访问自己的网站。等它加载完，保持缓存开启，接着刷新一次。把两次的请求摆在一起看，挺有意思的。</p><p>至于我，得给以前那篇优化指南补个第零步。</p><p><strong>先假装自己是个路人，来一趟自己的博客。</strong></p>]]>
+    </content>
+    <id>https://www.tenxiaodao.top/why-my-blog-took-20-seconds/</id>
+    <link href="https://www.tenxiaodao.top/why-my-blog-took-20-seconds/"/>
+    <published>2026-12-30T14:10:03.000Z</published>
+    <summary>我以为把那张接近 2 MB 的头图压一压就行了。结果等了 13 秒，浏览器连这张图都还没开始下。</summary>
+    <title>我的博客打开居然要等 20 秒</title>
+    <updated>2026-12-30T14:10:03.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>周言志</name>
@@ -135,9 +247,9 @@
       <name>周言志</name>
     </author>
     <category term="AI 探索" scheme="https://www.tenxiaodao.top/categories/AI-%E6%8E%A2%E7%B4%A2/"/>
-    <category term="Headroom" scheme="https://www.tenxiaodao.top/tags/Headroom/"/>
     <category term="CowAgent" scheme="https://www.tenxiaodao.top/tags/CowAgent/"/>
     <category term="飞牛NAS" scheme="https://www.tenxiaodao.top/tags/%E9%A3%9E%E7%89%9BNAS/"/>
+    <category term="Headroom" scheme="https://www.tenxiaodao.top/tags/Headroom/"/>
     <category term="GLM" scheme="https://www.tenxiaodao.top/tags/GLM/"/>
     <category term="智谱" scheme="https://www.tenxiaodao.top/tags/%E6%99%BA%E8%B0%B1/"/>
     <category term="压缩代理" scheme="https://www.tenxiaodao.top/tags/%E5%8E%8B%E7%BC%A9%E4%BB%A3%E7%90%86/"/>
@@ -317,145 +429,5 @@
     </summary>
     <title>写了一个开箱即用的批量图片转 WebP 脚本</title>
     <updated>2026-06-19T02:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>周言志</name>
-    </author>
-    <category term="苹果生态" scheme="https://www.tenxiaodao.top/categories/%E8%8B%B9%E6%9E%9C%E7%94%9F%E6%80%81/"/>
-    <category term="MacBook Air" scheme="https://www.tenxiaodao.top/tags/MacBook-Air/"/>
-    <category term="M4" scheme="https://www.tenxiaodao.top/tags/M4/"/>
-    <category term="Apple" scheme="https://www.tenxiaodao.top/tags/Apple/"/>
-    <category term="开箱" scheme="https://www.tenxiaodao.top/tags/%E5%BC%80%E7%AE%B1/"/>
-    <content>
-      <![CDATA[<blockquote><p>本文于 2026 年 6 月 18 日持续更新中。</p></blockquote><hr><h2 id="为什么换这台机器"><a href="#为什么换这台机器" class="headerlink" title="为什么换这台机器"></a>为什么换这台机器</h2><p>之前的机器已经不太够用了——编译慢、电池崩、风扇起飞是常态。正好 M4 Air 发布之后口碑一直不错，忍了一段时间终于下单了。</p><p>选的是 10 核 CPU + 10 核 GPU 的满血版，16G 内存配 512GB 存储。对我目前的开发和工作场景来说，这个配置应该够用很久了。</p><p>下单之后那几天，物流信息一天刷八遍。</p><hr><h2 id="开箱"><a href="#开箱" class="headerlink" title="开箱"></a>开箱</h2><p>包裹到的第一时间拆箱。MacBook Air 的包装还是一贯的简洁风格——白色盒子，正面就是机器的俯视图。</p><p>打开之后机器本体在最上面，下面是电源线和充电头。这次选了 <strong>天蓝色</strong> 的新配色。拿到手第一感觉比官网渲染图更耐看——光线好的时候偏淡蓝，暗处接近银灰，很低调又有点不一样。</p><hr><h2 id="外观与手感"><a href="#外观与手感" class="headerlink" title="外观与手感"></a>外观与手感</h2><p>先说重量。Air 系列一直以轻薄著称，这台也不例外。从盒子里拿出来第一感觉就是轻——比想象中还轻，单手拿着完全没有负担。</p><p>机身很薄，最薄的地方大概跟 USB-C 接口差不多厚。天晚上放进包里，第二天背去上班基本感觉不到多了什么东西。</p><p>做工方面 Apple 一直在线，机身一体成型，手感温润，没什么好挑剔的。</p><hr><h2 id="屏幕"><a href="#屏幕" class="headerlink" title="屏幕"></a>屏幕</h2><p>Liquid Retina 显示屏，13.6 英寸，亮度够高，色彩表现好。日常写代码、看文档、看视频都完全够用。</p><p>刘海屏确实存在，但用起来很快就忽略了——至少对我而言，它没有影响任何实际使用。</p><hr><h2 id="性能"><a href="#性能" class="headerlink" title="性能"></a>性能</h2><h3 id="编译体验"><a href="#编译体验" class="headerlink" title="编译体验"></a>编译体验</h3><p>第一次跑项目的编译时感受最明显，比我旧机器快了一大截。</p><p>根据公开的跑分数据，M4（10 核）的 Geekbench 6 单核成绩在 <strong>3700 左右</strong>，多核约 <strong>14500</strong>——比 M3 提升了大概 20%，比我的旧机器翻了一倍还不止。日常的 Xcode 编译、前端构建这些任务，体感速度提升非常明显。</p><h3 id="日常使用"><a href="#日常使用" class="headerlink" title="日常使用"></a>日常使用</h3><p>开了几十个 Chrome 标签页 + VS Code + 几个终端窗口 + 微信 + 邮件，完全没有卡顿。16G 内存对于我目前的开发场景来说绰绰有余，完全没有感受到内存压力。</p><h3 id="风扇噪音"><a href="#风扇噪音" class="headerlink" title="风扇噪音"></a>风扇噪音</h3><p>零。这台机器没有风扇。</p><p>这是我最满意的地方之一。之前的机器编译时风扇声音大得离谱，开会的时候很尴尬。M4 Air 无论怎么跑都是安静的。满载时机身会热，但没有风扇声。</p><hr><h2 id="续航"><a href="#续航" class="headerlink" title="续航"></a>续航</h2><p>满电状态下：</p><ul><li>日常开发（VS Code + 浏览器 + 终端）：大概能撑 <strong>12-14 小时</strong></li><li>视频播放：<strong>18 小时</strong>（Apple 官方标称数据）</li><li>轻度使用（写文档 + 网页浏览）：<strong>15-18 小时</strong></li></ul><blockquote><p>续航数据来自 Apple 官方标称（视频播放 18 小时 &#x2F; 无线网页 15 小时），日常综合使用预计在 14-16 小时左右。实际续航等用一段时间后回来更新。</p></blockquote><p>充电用的是 MagSafe，很喜欢这个设计——有人绊到线的时候会安全脱落，不会把电脑带下去。</p><hr><h2 id="键盘与触控板"><a href="#键盘与触控板" class="headerlink" title="键盘与触控板"></a>键盘与触控板</h2><p>键盘是妙控键盘，键程比旧款 MacBook 好一些，打字手感扎实。触控板还是那么大，手势操作一如既往地好用。</p><p>Touch ID 很方便，解锁和支付按一下就行，省了输密码。</p><hr><h2 id="接口"><a href="#接口" class="headerlink" title="接口"></a>接口</h2><p>两个雷雳 4（USB-C）接口 + 一个 MagSafe 充电口 + 一个 3.5mm 耳机孔。</p><p>接口不算多，但对我够了。外接显示器和扩展坞的时候走一个 USB-C 就行。MagSafe 充电时两个 USB-C 都能空出来用。</p><hr><h2 id="适合谁"><a href="#适合谁" class="headerlink" title="适合谁"></a>适合谁</h2><p><strong>适合：</strong></p><ul><li>日常开发、写代码、写文档为主的人</li><li>需要一台轻薄、安静、续航好的笔记本</li><li>对学生和刚工作的开发者很友好</li></ul><p><strong>不太适合：</strong></p><ul><li>需要长时间跑 GPU 渲染、大规模机器学习的</li><li>需要外接多个高分辨率显示器的</li><li>手头有大量 x86 专用软件还没适配 ARM 的</li></ul><hr><h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>MacBook Air M4 是一台目标明确的产品——它不要做性能猛兽，而是做一台你愿意每天都带出门的电脑。</p><p>对我而言，它做到了。轻、安静、续航好、性能够用。这就够了。</p><p><em>等用一段时间之后再回来更新长期使用感受。</em></p>]]>
-    </content>
-    <id>https://www.tenxiaodao.top/macbook-air-m4-unboxing/</id>
-    <link href="https://www.tenxiaodao.top/macbook-air-m4-unboxing/"/>
-    <published>2026-06-18T02:00:00.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>本文于 2026 年 6 月 18 日持续更新中。</p>
-</blockquote>
-<hr>
-<h2 id="为什么换这台机器"><a href="#为什么换这台机器" class="headerlink" title="为什么换这台机器"><]]>
-    </summary>
-    <title>MacBook Air M4（10+10 核）开箱与初体验</title>
-    <updated>2026-06-18T02:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>周言志</name>
-    </author>
-    <category term="网络运维" scheme="https://www.tenxiaodao.top/categories/%E7%BD%91%E7%BB%9C%E8%BF%90%E7%BB%B4/"/>
-    <category term="NAS" scheme="https://www.tenxiaodao.top/tags/NAS/"/>
-    <category term="Homelab" scheme="https://www.tenxiaodao.top/tags/Homelab/"/>
-    <category term="虚拟化" scheme="https://www.tenxiaodao.top/tags/%E8%99%9A%E6%8B%9F%E5%8C%96/"/>
-    <category term="设备" scheme="https://www.tenxiaodao.top/tags/%E8%AE%BE%E5%A4%87/"/>
-    <content>
-      <![CDATA[<p>从大一开始折腾，东西不算多，但每一件都是慢慢添起来的。写一篇总结，记录一下目前手上在用的设备。</p><hr><h2 id="MacBook-Air-M4"><a href="#MacBook-Air-M4" class="headerlink" title="MacBook Air M4"></a>MacBook Air M4</h2><p>主力机，MacBook Air M4 16G 内存 + 512GB 硬盘。</p><p>这台机器是我目前最核心的生产力工具。开发、写博客、跑虚拟机、剪视频——大部分时间都在这上面。M4 的性能对我目前的需求来说完全溢出，好处是不管怎么折腾都几乎没有风扇声。</p><p>我之前折腾黑苹果的时候，想在非苹果硬件上体验 macOS；现在换了白苹果之后，回头看那段时间的经历还挺感慨的——轻是真的轻——出门塞包里几乎感觉不到重量，续航也够撑一整天。之前折腾黑苹果的时候总想体验白苹果是什么感觉，现在用上了，确实不一样。</p><hr><h2 id="玩客云-NAS"><a href="#玩客云-NAS" class="headerlink" title="玩客云 NAS"></a>玩客云 NAS</h2><p>这台玩客云是我 Homelab 的起点。</p><p>几十块在闲鱼收的，刷了 Armbian，挂了块闲置硬盘。主要用来做下载机和轻量文件存储。功耗低、发热小、24 小时开着不用管。部署了 Samba 共享和 Transmission 下载，平时追的番剧都是它下的。</p><p>关于玩客云的具体折腾过程，我之前写过一篇《玩客云做轻NAS低成本看番》，记录了刷机配置的完整步骤。</p><hr><h2 id="Surface-Pro-4"><a href="#Surface-Pro-4" class="headerlink" title="Surface Pro 4"></a>Surface Pro 4</h2><p>这台 Surface Pro 4 目前的主力用途——装 macOS。</p><p>是的，我在上面跑过 macOS，过程记录了一篇文章《在 Surface Pro 4 里安装 macOS》。虽然平时不用它做主力，但用来做硬件兼容性测试和系统实验非常方便。偶尔也带着出门当平板用。</p><hr><h2 id="网络设备"><a href="#网络设备" class="headerlink" title="网络设备"></a>网络设备</h2><p>家里有一条千兆宽带，配合一台支持端口聚合的交换机使用。我写过《如何配置端口聚合》来记录链路的配置过程。交换机之前也没少折腾——从 VLAN 划分到链路聚合，早期 Homelab 的网络知识基本都是靠这玩意儿练出来的。</p><hr><h2 id="虚拟化与开发环境"><a href="#虚拟化与开发环境" class="headerlink" title="虚拟化与开发环境"></a>虚拟化与开发环境</h2><p>主力虚拟化平台用的 VMware，在上面跑过 Ubuntu Server 来部署各种服务。WSL2 也一直在用，适合在 Windows 上快速搭 Linux 环境。</p><p>开发这块涉及的比较多——Java、Python、Vue、Flutter 都写过。Docker 用来容器化部署，Git 用来管理代码。从爬虫到 API 开发到前端页面，我的 Homelab 不只是硬件折腾，也是我练技术的一块试验田。</p><hr><h2 id="为什么折腾"><a href="#为什么折腾" class="headerlink" title="为什么折腾"></a>为什么折腾</h2><p>说到底，Homelab 对我来说不是目的，是过程。从一台几十块的玩客云开始，到学会 Linux、网络协议、虚拟化、CI&#x2F;CD——这些东西在学校学的是理论，在家搭一遍才是自己的。</p><p>而且说真的，就是感觉好玩。</p><p>未来打算上一台真正的多盘位 NAS，给核心设备配个 UPS，再搭一套监控面板。慢慢来，不着急。</p>]]>
-    </content>
-    <id>https://www.tenxiaodao.top/my-homelab-setup/</id>
-    <link href="https://www.tenxiaodao.top/my-homelab-setup/"/>
-    <published>2026-06-17T08:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>从大一开始折腾，东西不算多，但每一件都是慢慢添起来的。写一篇总结，记录一下目前手上在用的设备。</p>
-<hr>
-<h2 id="MacBook-Air-M4"><a href="#MacBook-Air-M4" class="headerlink" title="MacB]]>
-    </summary>
-    <title>我的 Homelab 全家桶</title>
-    <updated>2026-06-17T08:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>周言志</name>
-    </author>
-    <category term="生活随笔" scheme="https://www.tenxiaodao.top/categories/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/"/>
-    <category term="大同" scheme="https://www.tenxiaodao.top/tags/%E5%A4%A7%E5%90%8C/"/>
-    <category term="工作" scheme="https://www.tenxiaodao.top/tags/%E5%B7%A5%E4%BD%9C/"/>
-    <category term="漂泊" scheme="https://www.tenxiaodao.top/tags/%E6%BC%82%E6%B3%8A/"/>
-    <content>
-      <![CDATA[<p>去年十二月开始在大同实习，到现在也半年了。谈不上多适应，但也慢慢习惯了这座城市。</p><hr><h2 id="为什么来大同"><a href="#为什么来大同" class="headerlink" title="为什么来大同"></a>为什么来大同</h2><p>很简单，数据中心在这里。</p><p>拿到中联数据集团的 offer 之后，同学问我去哪，我说大同。大部分人的反应是——啊？大同？不是只有煤矿和刀削面吗？</p><p>我一开始也是这么想的。但来了之后发现，大同跟我印象里的那个大同不太一样。</p><hr><h2 id="初印象"><a href="#初印象" class="headerlink" title="初印象"></a>初印象</h2><p>12 月的大同，是真的冷。出火车站那一刻，风刮过来像是有人在往你脸上撒沙子。我从太原过来，按理说也是山西人，但大同比太原还要冷一个级别。</p><p>实习第一个星期住在单位安排的宿舍。房间不大，暖气倒是很足。每天走着去上班，路过古城墙——对，大同有一个完整的古城墙，晚上灯一亮挺好看的。之前完全不知道，来了之后才发现的。</p><hr><h2 id="日常"><a href="#日常" class="headerlink" title="日常"></a>日常</h2><p>工作日的节奏很简单：起床、上班、吃饭、下班、回宿舍躺着。</p><p>数据中心在 1 号楼。机房里的日常前面那篇实习笔记已经写过了，这里就不重复了。说说下班之后的生活吧。</p><p>大同的吃食跟太原有点像，但又有自己的特色。刀削面两边都有，但大同的刀削面面片更厚更劲道。还有浑源凉粉，用土豆淀粉做的，跟南方的凉粉完全不一样，浇上醋和辣椒油，夏天来一碗很爽。</p><p>周末偶尔去古城里转转。华严寺去过一次，里面的壁画和塑像保存得很好，是整个寺里最值得看的地方。善化寺也去了，比华严寺小一些，但更安静，适合发呆。</p><hr><h2 id="一个人的时候"><a href="#一个人的时候" class="headerlink" title="一个人的时候"></a>一个人的时候</h2><p>说实话，刚来的时候挺不适应的。太原离大同不远，但毕竟不是家。下了班回到宿舍，有时候会觉得这座城市的夜晚跟自己没什么关系。</p><p>后来慢慢找到了一些自己的节奏。周末去网吧打打游戏，或者去超市买点东西回来自己做饭。偶尔跟同事出去吃顿烧烤，喝点啤酒，聊聊天。</p><p>其实在哪都一样，关键是身边有没有能说话的人。</p><hr><h2 id="大同这个城市"><a href="#大同这个城市" class="headerlink" title="大同这个城市"></a>大同这个城市</h2><p>半年下来，对大同的印象改变了不少。没有以前想象的那么灰暗。古城修得很好，护城河也注了水，天气好的时候天很蓝。</p><p>但对我来说，它还不是”家”。家是太原，大同是工作的城市。我不知道会在这里待多久，但既然来了，就好好待着吧。</p><blockquote><p>抛弃幻想，准备斗争。</p></blockquote>]]>
-    </content>
-    <id>https://www.tenxiaodao.top/living-in-datong/</id>
-    <link href="https://www.tenxiaodao.top/living-in-datong/"/>
-    <published>2026-06-17T07:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>去年十二月开始在大同实习，到现在也半年了。谈不上多适应，但也慢慢习惯了这座城市。</p>
-<hr>
-<h2 id="为什么来大同"><a href="#为什么来大同" class="headerlink" title="为什么来大同"></a>为什么来大同</h2><p>很]]>
-    </summary>
-    <title>我在大同的日子</title>
-    <updated>2026-06-17T07:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>周言志</name>
-    </author>
-    <category term="生活随笔" scheme="https://www.tenxiaodao.top/categories/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/"/>
-    <category term="年度回顾" scheme="https://www.tenxiaodao.top/tags/%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%BE/"/>
-    <category term="旅行" scheme="https://www.tenxiaodao.top/tags/%E6%97%85%E8%A1%8C/"/>
-    <category term="成长" scheme="https://www.tenxiaodao.top/tags/%E6%88%90%E9%95%BF/"/>
-    <content>
-      <![CDATA[<p>今天翻了一下云盘里的照片，发现 2025 年实在是过得太快了——从年初的海南到年末的数据中心，像是被人按了快进键。趁还记得清楚，记一笔。</p><hr><h2 id="一月-·-海南与直升机"><a href="#一月-·-海南与直升机" class="headerlink" title="一月 · 海南与直升机"></a>一月 · 海南与直升机</h2><p>年初是在海南过的，带着家人。第一次在海边过年，暖和的、湿润的，跟大同的冬天完全是两个世界。</p><p>最难忘的是坐了直升机。直升机和民航客机完全不是一个东西——起飞的时候那种震动从座椅直接传到骨头里，视野一下子拉高，海岸线尽收眼底。落地之后腿有点软，但值。</p><p>从海南的照片来看，那时候还胖一点。</p><hr><h2 id="三月-·-宿舍日常"><a href="#三月-·-宿舍日常" class="headerlink" title="三月 · 宿舍日常"></a>三月 · 宿舍日常</h2><p>回到学校。三月拍了一张宿舍大合照，现在已经想不起来那天是什么由头拍的了，但看到那几个人的脸还是觉得挺开心的。</p><p>现在大家各奔东西了，有人在备考，有人在上班，还有人在不知道哪里的地方躺着。</p><hr><h2 id="四月-·-挣扎"><a href="#四月-·-挣扎" class="headerlink" title="四月 · 挣扎"></a>四月 · 挣扎</h2><p>四月的短文写得不多，有一句话我记得很清楚：”抛弃幻想，准备斗争。”</p><p>那时候在学一些东西，但进度很慢，焦虑和丧气交替出现。现在回头看，其实那段时间也没浪费，只是当时的自己不知道。</p><hr><h2 id="九月-·-山东之旅"><a href="#九月-·-山东之旅" class="headerlink" title="九月 · 山东之旅"></a>九月 · 山东之旅</h2><p>九月是我这一整年最开心的几天。</p><p>泰山是第一站。凌晨开始爬，到山顶正好赶上日出。泰山顶上那个风大得夸张，但日出那几分钟，所有人都安静了。</p><p>然后一路走下去：济南的泉水、淄博的烧烤——淄博烧烤是真的好吃，小饼一卷，肉串一撸，放上葱和酱，那个味道我现在写文章还在咽口水。</p><p>威海的海很蓝。那几天天气好，海边能见度很高，随便拍一张都能当壁纸。</p><p>最后一站是青岛。红瓦绿树，碧海蓝天，名不虚传。走了很多路，吃了很多海鲜。</p><p>回程的时候心里空落落的，因为知道这样的日子不会常有。</p><hr><h2 id="十一月-·-低谷与转机"><a href="#十一月-·-低谷与转机" class="headerlink" title="十一月 · 低谷与转机"></a>十一月 · 低谷与转机</h2><p>十一月状态不好。短文里写了很多情绪化的东西——关于失去、关于后悔、关于一些说不清道不明的事情。</p><p>但就在这个月，”龙族”里的这句话一直跟着我：</p><blockquote><p>“我是不是就这样参加高考，上一所不好不坏的大学，我也找不到我喜欢的女孩。我将来会找一份我不太喜欢的工作，找一个房子，然后就跟一个可能愿意和我结婚的女人过一辈子。”</p></blockquote><p>像在照镜子。</p><hr><h2 id="十二月-·-拿到-offer"><a href="#十二月-·-拿到-offer" class="headerlink" title="十二月 · 拿到 offer"></a>十二月 · 拿到 offer</h2><p>12 月 7 日，拿到了中联数据集团的实习 offer。</p><p>那天我没发朋友圈，就在随笔里写了一句话：今天拿到中联数据集团的实习offer了,加油吧！！！</p><p>十天后入职培训结束，被分到了 1 号楼。从此开始了在数据中心搬砖的日子。</p><hr><h2 id="一年下来"><a href="#一年下来" class="headerlink" title="一年下来"></a>一年下来</h2><p>读了一遍自己写的，发现 2025 是这样的：上半年在走，下半年在熬。</p><p>走过了泰山、济南、淄博、威海、青岛、海南。熬过了焦虑、失眠、自我怀疑。</p><p>最后拿到 offer 的那一刻，谈不上多激动，但觉得没白过这一年。</p><p>2026 年，继续走吧。</p><blockquote><p>君看今日树头花，不是去年枝上朵。</p></blockquote>]]>
-    </content>
-    <id>https://www.tenxiaodao.top/my-2025-review/</id>
-    <link href="https://www.tenxiaodao.top/my-2025-review/"/>
-    <published>2026-06-17T05:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>今天翻了一下云盘里的照片，发现 2025 年实在是过得太快了——从年初的海南到年末的数据中心，像是被人按了快进键。趁还记得清楚，记一笔。</p>
-<hr>
-<h2 id="一月-·-海南与直升机"><a href="#一月-·-海南与直升机" class="headerli]]>
-    </summary>
-    <title>我的 2025 年度回顾</title>
-    <updated>2026-06-17T05:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>周言志</name>
-    </author>
-    <category term="生活随笔" scheme="https://www.tenxiaodao.top/categories/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/"/>
-    <category term="运维" scheme="https://www.tenxiaodao.top/tags/%E8%BF%90%E7%BB%B4/"/>
-    <category term="数据中心" scheme="https://www.tenxiaodao.top/tags/%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83/"/>
-    <category term="实习" scheme="https://www.tenxiaodao.top/tags/%E5%AE%9E%E4%B9%A0/"/>
-    <category term="基础设施运维" scheme="https://www.tenxiaodao.top/tags/%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E8%BF%90%E7%BB%B4/"/>
-    <content>
-      <![CDATA[<p>2025 年 12 月 7 日，我拿到了中联数据集团的实习 offer。说实话，当时的心情比想象中平静——大概是准备材料、面试、等通知这一套流程走下来，人已经有些麻木了。</p><p>但入职那天走进机房的那一刻，我才真正意识到：我真的要开始在这地方上班了。</p><hr><h2 id="进机房的第一印象"><a href="#进机房的第一印象" class="headerlink" title="进机房的第一印象"></a>进机房的第一印象</h2><p>之前在学校学网络、学服务器，全是纸上谈兵。第一次进数据中心机房的感觉，很难形容。</p><p>首先是声音。你想象一下几百台服务器同时转风扇的声音——不是巨响，是一种持续的、低沉的嗡嗡声，像置身在一台巨大的机器内部。待久了其实会习惯，但头几天下班回家耳朵里还是那个声音。</p><p>然后是温度。制冷通道和热通道是分开的，冷通道待久了甚至觉得有点冷。巡检的时候从冷区走到热区，温差特别明显。</p><p>还有那种整齐的压迫感——一排又一排的机柜，闪着绿灯，标签打得整整齐齐。每一台机器都能在网上找到它的踪迹，但现实中它们就安安静静地待在这里。</p><p>我的岗位是基础设施运维，被分到了 1 号楼。</p><p>说白了就是维护数据中心的基础设施——电力、制冷、网络链路、服务器硬件。服务器出问题了要去换硬盘，网络不通了要跟着排查链路，空调报警了也要去看。跟学校里学的”运维”概念不太一样，这里的活更偏硬件和底层。</p><hr><h2 id="日常做什么"><a href="#日常做什么" class="headerlink" title="日常做什么"></a>日常做什么</h2><p>实习生的日常没有那么酷。巡检、跳线、换硬件、配合工单——说白了就是脏活累活。</p><p>但对我来说一切都是新鲜的。第一次拿着螺丝刀开机柜门，第一次看运维同事排查网络故障时在命令行里的操作速度——真的快，不带犹豫的。我在旁边看着，心里默默记。</p><p>有时候碰上割接或者变更，得留在现场配合。这种时候虽然累，但能学到最多的东西——原来生产环境里一个操作要经过这么多审批和复核。</p><hr><h2 id="最有收获的事"><a href="#最有收获的事" class="headerlink" title="最有收获的事"></a>最有收获的事</h2><p>有次网络波动，需要排查一个端口的问题。同事带着我从物理链路开始看，一步一步顺着走——从跳线面板到交换机端口，再看配置、看日志。最后发现是一个配置跟预期不一致。</p><p>排查过程本身并不复杂，但那种”按顺序来，不要跳步”的思路，对我影响挺大的。以前我自己折腾网络，总喜欢跳着试，试对了就行。但在数据中心里，每一步都要有据可查。</p><hr><h2 id="一些感受"><a href="#一些感受" class="headerlink" title="一些感受"></a>一些感受</h2><p>实习之前我对数据中心的想象全是错的——不是那种电影里蓝色灯光的高科技场景，也不是科幻片里那样空旷无人。真实的机房是务实的地方：亮就行，冷就行，不出故障就行。</p><p>同事们都挺有意思，虽然大家平时话不多，但遇到问题的时候配合很默契。吃饭的时候偶尔聊聊设备配置、聊聊最近的故障处理，我大部分时间在听，也挺满足。</p><p>说到底，这份实习让我从一个在学校里”学过网络”的状态，慢慢变成了一个真的在处理网络问题的人。</p><p>还差得远，但至少上路了。</p><hr><blockquote><p>“当下的所有问题都是上一个问题的答案，但当下的答案又会成为下一个问题。”<br>— 2025 年 11 月 18 日的随笔</p></blockquote>]]>
-    </content>
-    <id>https://www.tenxiaodao.top/data-center-internship/</id>
-    <link href="https://www.tenxiaodao.top/data-center-internship/"/>
-    <published>2026-06-17T04:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>2025 年 12 月 7 日，我拿到了中联数据集团的实习 offer。说实话，当时的心情比想象中平静——大概是准备材料、面试、等通知这一套流程走下来，人已经有些麻木了。</p>
-<p>但入职那天走进机房的那一刻，我才真正意识到：我真的要开始在这地方上班了。</p>
-<hr]]>
-    </summary>
-    <title>数据中心实习笔记</title>
-    <updated>2026-06-17T04:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>周言志</name>
-    </author>
-    <category term="生活随笔" scheme="https://www.tenxiaodao.top/categories/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/"/>
-    <category term="二次元" scheme="https://www.tenxiaodao.top/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/"/>
-    <category term="动漫" scheme="https://www.tenxiaodao.top/tags/%E5%8A%A8%E6%BC%AB/"/>
-    <category term="EVA" scheme="https://www.tenxiaodao.top/tags/EVA/"/>
-    <category term="紫罗兰永恒花园" scheme="https://www.tenxiaodao.top/tags/%E7%B4%AB%E7%BD%97%E5%85%B0%E6%B0%B8%E6%81%92%E8%8A%B1%E5%9B%AD/"/>
-    <category term="五等分的新娘" scheme="https://www.tenxiaodao.top/tags/%E4%BA%94%E7%AD%89%E5%88%86%E7%9A%84%E6%96%B0%E5%A8%98/"/>
-    <content>
-      <![CDATA[<p>前几天整理博客关于页的时候，写到了自己看过的番。列完才发现，原来不知不觉已经追了这么多。</p><p>想想还是写一篇吧，当个记录。</p><hr><h2 id="EVA-—-最痛的成长"><a href="#EVA-—-最痛的成长" class="headerlink" title="EVA — 最痛的成长"></a>EVA — 最痛的成长</h2><p>第一次看 EVA 是在一个暑假的深夜。说真的，看完之后好几天没缓过来。</p><p>真嗣的性格让很多人反感，可我觉得正因为不完美，这个角色才是真实的。一个十四岁的少年被推上驾驶舱，没人问过他愿不愿意。明日香用嚣张来掩饰脆弱，绫波丽用沉默来掩盖空洞。</p><p>“梦是现实的延续，现实是梦的终结。”</p><p>长大之后重看，才明白这部作品讲的不是机甲，是人跟人之间永远无法彻底相互理解的孤独。每次看都有不同的感受，这就是经典该有的样子。</p><hr><h2 id="紫罗兰永恒花园-—-每集都在哭"><a href="#紫罗兰永恒花园-—-每集都在哭" class="headerlink" title="紫罗兰永恒花园 — 每集都在哭"></a>紫罗兰永恒花园 — 每集都在哭</h2><p>这部是朋友强推的，第一集我还不以为然，觉得画面好归好，也不至于那么夸张。结果从第三集开始，每集结尾准时掉眼泪。</p><p>薇尔莉特从不懂感情的人偶，到慢慢理解”我爱你”这三个字的分量，这个过程本身就很动人。印象最深的是第十集——母亲给女儿写的五十封信，每年一封，直到女儿成年。看到那里我直接破防了。</p><blockquote><p>“我爱你，就是你给予我的，让我成为人。”</p></blockquote><p>画面很美，配乐也美，但最打动人的还是那种克制的温柔。如果你想找一部能让你静下心来的番，选它没错。</p><hr><h2 id="国家队（Darling-in-the-Franxx）—-遗憾也是一种美"><a href="#国家队（Darling-in-the-Franxx）—-遗憾也是一种美" class="headerlink" title="国家队（Darling in the Franxx）— 遗憾也是一种美"></a>国家队（Darling in the Franxx）— 遗憾也是一种美</h2><p>这部是我追得最投入的番之一。前期的世界观、男女主的互动、战斗场面，真的让人上头。002 和 广那种”只有你能和我一起飞”的羁绊，中二但是动人。</p><p>可惜后期的剧情走向争议挺大，结尾更是让很多人意难平。但我不后悔追过它——有些作品的魅力就在于它的不完美，遗憾本身就是它的一部分。</p><p>毕竟，哪段青春没有遗憾呢。</p><hr><h2 id="五等分的新娘-—-纯粹的快乐"><a href="#五等分的新娘-—-纯粹的快乐" class="headerlink" title="五等分的新娘 — 纯粹的快乐"></a>五等分的新娘 — 纯粹的快乐</h2><p>前面说的几部都比较沉重，来点轻松的。</p><p>五等分就是那种不需要带脑子看的番。五个性格迥异的姐妹同一个男主，悬疑式的”最后娶了谁”的设定，追番过程充满乐趣。</p><p>一花的帅气、二乃的傲娇、三玖的安静、四叶的元气、五月的认真——总有一款你会喜欢。虽然炒股番容易让人站错队急得跺脚（没错我就是三玖党），但这种轻松的恋爱喜剧，在工作学习之余看一看，真的很解压。</p><hr><h2 id="尾声"><a href="#尾声" class="headerlink" title="尾声"></a>尾声</h2><p>写这篇不是为了安利谁入坑，只是想记录下来——在某个年纪，这些作品实实在在地陪过我。</p><p>技术教程写多了，偶尔也写点这种不费脑子的东西。等再过几年回头看，也许还能想起当时追番的心情。</p><blockquote><p>君看今日树头花，不是去年枝上朵。</p></blockquote><p>那就写到这里吧。</p>]]>
-    </content>
-    <id>https://www.tenxiaodao.top/anime-that-accompanied-me/</id>
-    <link href="https://www.tenxiaodao.top/anime-that-accompanied-me/"/>
-    <published>2026-06-15T13:30:00.000Z</published>
-    <summary>
-      <![CDATA[<p>前几天整理博客关于页的时候，写到了自己看过的番。列完才发现，原来不知不觉已经追了这么多。</p>
-<p>想想还是写一篇吧，当个记录。</p>
-<hr>
-<h2 id="EVA-—-最痛的成长"><a href="#EVA-—-最痛的成长" class="headerlink]]>
-    </summary>
-    <title>那些年陪我的二次元</title>
-    <updated>2026-06-15T13:30:00.000Z</updated>
   </entry>
 </feed>

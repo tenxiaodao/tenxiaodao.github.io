@@ -4,6 +4,188 @@
   
     
     <entry>
+      <title>写了两年博客，我得到了什么？</title>
+      <link href="/two-years-blogging/"/>
+      <url>/two-years-blogging/</url>
+      
+        <content type="html"><![CDATA[<h1 id="写了两年博客，我得到了什么？"><a href="#写了两年博客，我得到了什么？" class="headerlink" title="写了两年博客，我得到了什么？"></a>写了两年博客，我得到了什么？</h1><p>最近不知道写些什么文章了。</p><p>眼瞅着就要跨年了，想着好歹在 2026 年结束之前再更一篇。于是打开博客往前翻，看看以前有没有挖了没填的坑。</p><p>还真让我找到了一篇能解决眼下这个问题的文章。</p><p>2024 年 9 月 4 日，<a href="/hexo-ru-he-xie-wen-zhang/">《Hexo如何写文章》</a>。</p><p>点进去，第一步就写着「创建新文章」。</p><p><code>hexo new &quot;文章标题&quot;</code></p><p>谢谢两年前的我，我现在就卡在这俩引号中间。</p><span id="more"></span><h2 id="这两年我都干嘛了"><a href="#这两年我都干嘛了" class="headerlink" title="这两年我都干嘛了"></a>这两年我都干嘛了</h2><p>再看一眼博客首页，上一篇是前两天写的<a href="/hexo-blog-maintenance-workflow/">《我的 Hexo 博客维护经验》</a>。从怎么新建一篇文章，一直讲到发出去之前要检查哪些东西，洋洋洒洒写了九节。</p><p>好家伙，两年多过去了，我还在教人怎么发博客。</p><p>顺手又点开了几篇，这一看就看到了 2025 年 1 月。</p><p>那时候我写了篇<a href="/jiao-huan-ji-de-gong-zuo-yuan-li/">《交换机的工作原理》</a>。开头就讲交换机工作在数据链路层，接着是 ARP 协议、生成树，满满当当，挺像期末复习资料的。</p><p>到了年底，我去了大同，进了数据中心。</p><p>后来写<a href="/data-center-internship/">实习笔记</a>，说到第一次进机房的印象，我最先想到的居然是声音。几百台服务器的风扇一起转，头几天下了班回去，耳朵里还嗡嗡的。</p><p>有一次要查一个端口的问题，我跟着同事从跳线面板一路找到交换机，再看配置、翻日志。当时光顾着看人家敲命令了，生怕漏掉哪一步。</p><p>今天把这两篇挨着看，我才觉得挺有意思。年初我还在写交换机工作在第几层，年底我已经站在机柜前面，跟着人家找那根线插在哪儿了。</p><h2 id="顺着一台玩客云，翻到了三玖"><a href="#顺着一台玩客云，翻到了三玖" class="headerlink" title="顺着一台玩客云，翻到了三玖"></a>顺着一台玩客云，翻到了三玖</h2><p>还有一篇，光看标题我就知道当时自己在想什么。</p><p><a href="/wan-ke-yun-zuo-qing-nas-di-cheng-ben-kan-fan/">《玩客云做轻NAS低成本看番》</a>。</p><p>几十块钱从闲鱼收了台玩客云，刷个系统，挂上闲置的硬盘，扔那儿让它自己下番。到了今年六月写<a href="/my-homelab-setup/">《我的 Homelab 全家桶》</a>的时候，我还特意给它留了一节，说这是我整个 Homelab 的起点。</p><p>说得还挺正式的。当初就是想省点钱看番。</p><p>翻到这儿我突然有点好奇，我当时到底都在看些什么？</p><p>巧了，写 Homelab 的前两天，我刚好写了篇<a href="/anime-that-accompanied-me/">《那些年陪我的二次元》</a>。写 EVA，写《紫罗兰永恒花园》，写到《五等分的新娘》的时候，还生怕别人不知道我是三玖党。</p><p>那篇文章的最后，我给自己留了句话。</p><blockquote><p>等再过几年回头看，也许还能想起当时追番的心情。</p></blockquote><p>也没用等几年，半年就翻回来了。</p><h2 id="翻到最后一页"><a href="#翻到最后一页" class="headerlink" title="翻到最后一页"></a>翻到最后一页</h2><p>平时跟人聊起去年年底的事，我大概一句话就能讲完。找了份实习，去了大同。</p><p>可点开<a href="/living-in-datong/">《我在大同的日子》</a>，我连刚出火车站那阵风刮在脸上是什么感觉都想起来了。那时候我嫌大同冷，说那风跟往人脸上撒沙子似的。</p><p>再往下读，读到自己下了班回到宿舍，有时候会觉得这座城市的夜晚跟自己没什么关系。</p><p>这句话我看了好一会儿。</p><p>平时总觉得自己没走多远。每天上班下班，有空折腾点东西，看看番，一年稀里糊涂就过去了。真把这五十多篇文章一路翻下来，才发现，原来我已经走了这么远啊。</p><p>最后翻到了 2024 年 9 月 2 日，博客里的第一篇文章，<a href="/guan-yu-wang-zhan/">《关于网站》</a>。</p><p>当时整个博客就这么一篇文章，讲我怎么把网站搭起来的。写到最后，我还挺郑重地说了一句。</p><blockquote><p>欢迎你来到我的世界！</p></blockquote><p>两年多过去，这个世界里有了几十块钱的玩客云，有了机房里嗡嗡响的风扇，有了大同的风，当然还有三玖。</p><p>两年前的我大概也没想到，今天在这里逛得最久的人，居然是我自己。</p><p>好了，两个引号中间终于有东西填了。</p><p>新年快乐，咱们明年见。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 生活随笔 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 年度回顾 </tag>
+            
+            <tag> 成长 </tag>
+            
+            <tag> 个人博客 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>那些我用 AI 写出来的奇奇怪怪的小工具</title>
+      <link href="/little-tools-with-ai/"/>
+      <url>/little-tools-with-ai/</url>
+      
+        <content type="html"><![CDATA[<h1 id="那些我用-AI-写出来的奇奇怪怪的小工具"><a href="#那些我用-AI-写出来的奇奇怪怪的小工具" class="headerlink" title="那些我用 AI 写出来的奇奇怪怪的小工具"></a>那些我用 AI 写出来的奇奇怪怪的小工具</h1><p>当时想让 AI 帮我写个图片转换器，要求挺简单。</p><p>把<strong>任意</strong>格式的图片转成 WebP。</p><p>现在回头看，口气还挺大。</p><p>最后工具做出来了，放在博客上，谁都可以用。至于「任意」这两个字，我建议大家当没看见。</p><span id="more"></span><h2 id="已经有一个了，怎么又写一个"><a href="#已经有一个了，怎么又写一个" class="headerlink" title="已经有一个了，怎么又写一个"></a>已经有一个了，怎么又写一个</h2><p>六月我就写过<a href="/batch-convert-images-to-webp/">一个批量转 WebP 的 Python 脚本</a>。往图片目录里一丢，跑完旁边多出一个 <code>webp</code> 文件夹，原图还在，压缩完省了多少也给你算好。</p><p>一整个文件夹的图片要处理，用这个挺合适。</p><p>偏偏我写博客经常就差那么一张封面。文章写完，图也挑好了，接下来得想一下，上次那个脚本放在哪台电脑上来着？</p><p>所以这次我跟 AI 提了个特别具体的要求。把工具挂到我自己的博客上，给它留个入口，想用的时候点一下就到。还有一条，别人来看文章，别让人家跟着加载个图片转换器。</p><p>现在打开<a href="/nav/">博客导航</a>，在「工具」里就能找到<a href="/HTML/image-to-webp.html">图片转 WebP</a>。把图拖进去，默认质量 85，嫌图太宽就填个最大宽度，点「开始转换」。处理都在你自己的浏览器里完成，图片不用传给我。</p><p>这也就解释了开头那两个字为啥得删。浏览器得先认得这张图，才有后面的事。手机拍的 HEIC、相机里的 RAW，拖进去未必能打开。动图即便转成功了，也只能留下一帧。</p><p>还有个小细节我挺喜欢。要是转完比原图还大，它会老老实实写上「增大」了百分之多少。</p><p>都大了就别下了呗，原图又没删。</p><h2 id="想少打几行字，结果翻出两年前的坑"><a href="#想少打几行字，结果翻出两年前的坑" class="headerlink" title="想少打几行字，结果翻出两年前的坑"></a>想少打几行字，结果翻出两年前的坑</h2><p>另一个让我想找 AI 帮忙的东西，每篇文章都有，大家平时却看不见。</p><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">---</span></span><br><span class="line"><span class="attr">title:</span></span><br><span class="line"><span class="attr">date:</span></span><br><span class="line"><span class="attr">tags:</span></span><br><span class="line"><span class="attr">categories:</span></span><br><span class="line"><span class="attr">cover:</span></span><br><span class="line"><span class="meta">---</span></span><br></pre></td></tr></table></figure><p>这是我每次新建文章都得面对的开头。光看这几行，手打也没几个字。最方便的办法当然是随手点开上一篇，复制，粘贴，把标题改掉。</p><p>假如下面还有一行 <code>permalink</code>，恰好忘了改呢？</p><p>来，给大家看两篇文章。</p><ul><li>2024 年 9 月 12 日，<a href="/scrapy-an-zhuang-yu-bu-shu-xiang-xi-jiao-cheng/">《Scrapy 安装与部署详细教程》</a></li><li>2024 年 10 月 5 日，<a href="/scrapy-linux/">《Scrapy 安装与部署详细教程》</a></li></ul><p>没贴错。标题一模一样，点进去是两篇。前一篇还讲了 Windows，后一篇专门写 Linux。整理文章头的时候发现，它俩原先连链接都一样。至于两年前到底是我复制忘了改，还是同名生成出来的，现在还真记不清了。</p><p>最后给九月那篇保留原来的地址，十月那篇单独分到 <code>/scrapy-linux/</code>。</p><p>现在我在自己的博客目录里敲这么一行，就能建好一篇草稿。</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm run post -- draft <span class="string">&quot;今天又折腾了什么&quot;</span></span><br></pre></td></tr></table></figure><p>脚本会拿标题生成拼音短链接。要是过两天没想出新标题，又写了篇《今天又折腾了什么》呢？试着连建两篇同名草稿，出来的地址是这样的。</p><ul><li>第一篇分到 <code>/jin-tian-you-zhe-teng-le-shen-me/</code></li><li>第二篇分到 <code>/jin-tian-you-zhe-teng-le-shen-me-2/</code></li></ul><p>新文章撞名，脚本给地址加了个 <code>-2</code>。可要是两篇旧文章已经明明白白写了同一个地址，跑 <code>npm run posts:check</code> 的时候，脚本就会停下来，把两个文件名报给我，让我决定哪个该留。</p><p>这点区别还挺重要。两年前发出去的链接，没准今天还有人在点。想省几下键盘，别顺手把人家收藏夹里的地址给改了。</p><p>至于我平时怎么检查文章、预览、发布，写在了<a href="/hexo-blog-maintenance-workflow/">《我的 Hexo 博客维护经验》</a>里。</p><h2 id="顺着图片转换器，怎么翻出个飞机大战"><a href="#顺着图片转换器，怎么翻出个飞机大战" class="headerlink" title="顺着图片转换器，怎么翻出个飞机大战"></a>顺着图片转换器，怎么翻出个飞机大战</h2><p>看转换器的代码时，我注意到了个老熟人，<code>canvas</code>。</p><p>浏览器把原图画到这块画布上，按需要缩小，再把画好的结果导出成 WebP。上一次我在博客里拿它画东西，画的还是飞机和子弹。</p><p>就是这个<a href="/games/strike-force/">点开就能玩的 Strike Force</a>。电脑上按回车开始，方向键移动，空格开火。<a href="/strike-force-shoot-em-up/">当时写游戏的过程</a>倒是正儿八经讲了一堆架构，现在再翻代码，我看了半天的是一个数字，<code>50</code>。</p><p>游戏里得算上一帧到这一帧隔了多久，才能知道飞机该往前飞多远。假如我切出去改了几秒文章，回来一看，把这几秒的路一口气走完，子弹怕是早飞出屏幕了。</p><p>游戏里处理这件事的代码就一行。</p><figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> dt = lastTime ? <span class="title class_">Math</span>.<span class="title function_">min</span>(timestamp - lastTime, <span class="number">50</span>) : <span class="number">16</span>;</span><br></pre></td></tr></table></figure><p>比如上一帧到现在过了 16 毫秒，就按 16 毫秒算。我要是切出去写了半天博客，再回来，这一帧也最多只补 50 毫秒。</p><p>同样一块画布，一边画好一次就可以收工，另一边只要停一会儿，回来还得想想刚才那几秒怎么算。</p><p>本来这篇只打算放两个能提高写博客效率的小工具。</p><p>现在多放了一个能让你半天写不完博客的。</p><p>我先去试试那个链接还能不能打开。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 开发实战 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> AI </tag>
+            
+            <tag> Hexo </tag>
+            
+            <tag> Codex </tag>
+            
+            <tag> WebP </tag>
+            
+            <tag> 效率工具 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>MacBook Air M4 使用半年后，16G 内存够用吗？</title>
+      <link href="/macbook-air-m4-16gb-six-months/"/>
+      <url>/macbook-air-m4-16gb-six-months/</url>
+      
+        <content type="html"><![CDATA[<h1 id="MacBook-Air-M4-使用半年后，16G-内存够用吗？"><a href="#MacBook-Air-M4-使用半年后，16G-内存够用吗？" class="headerlink" title="MacBook Air M4 使用半年后，16G 内存够用吗？"></a>MacBook Air M4 使用半年后，16G 内存够用吗？</h1><p>六月写<a href="/macbook-air-m4-unboxing/">开箱体验</a>的时候，我在文章最后给自己留了句话。</p><blockquote><p>等用一段时间之后再回来更新长期使用感受。</p></blockquote><p>半年过去了，我来还债了。</p><p>刚才特意翻回去看了一眼，当时写 16G 内存那一段，我用的词是「绰绰有余」。</p><p>现在让我重新写一遍，还是四个字。</p><p><strong>勉强够用。</strong></p><span id="more"></span><h2 id="开箱那天，我都开了些什么"><a href="#开箱那天，我都开了些什么" class="headerlink" title="开箱那天，我都开了些什么"></a>开箱那天，我都开了些什么</h2><p>这台是天蓝色的 MacBook Air M4，10 核 CPU、10 核 GPU，16G 内存，512GB 硬盘。</p><p>开箱那篇写得还挺详细，几十个 Chrome 标签页，VS Code，几个终端窗口，微信，邮件。挨个打开，来回切了切，挺流畅。要是把时间拨回六月，光看眼前这堆窗口，我估计还会得出一样的结论。</p><p>可现在看这份清单，有个挺好玩的问题。</p><p>「几个终端窗口」里，到底跑了些什么？</p><p>一个窗口敲完 <code>git status</code>，放那儿等我想起来下一步干嘛。另一个窗口启动本地开发服务，改一行代码，它在后面跟着重新编译。看上去都是一个黑框框，里面的活儿差远了。</p><p>后来我又翻到六月写的<a href="/my-homelab-setup/">《我的 Homelab 全家桶》</a>。那篇给这台电脑列的活儿倒是挺全，开发、写博客、跑虚拟机、剪视频。</p><p>可翻回开箱文，偏偏没写这几件事赶到一块儿的时候怎么样。</p><h2 id="临时再开个虚拟机呢"><a href="#临时再开个虚拟机呢" class="headerlink" title="临时再开个虚拟机呢"></a>临时再开个虚拟机呢</h2><p>拿写博客来说，左边改 Markdown，右边看本地预览，终端里跑着 Hexo。写到不确定的地方，再开几个网页翻翻资料。这些事交给这台 Air，我用着挺舒服。</p><p>麻烦的是，我写的好多东西，光靠翻资料还真写不完。</p><p>比如写一篇 Linux 部署教程。写到中间，突然不记得前面那个依赖是系统自带的，还是我上次装别的东西顺手装上的。最踏实的办法就是找个干净环境，从第一条命令开始再跑一遍。</p><p>这时候我希望能直接开台虚拟机。教程还写着，项目留着，刚翻到的那几页文档等会儿还得对照，哪一个也不太想关。</p><p>假设给虚拟机分 4G，配额就相当于整机内存的四分之一。填个 8G，已经是一半了。当然，设置里填了 8G，跟它此刻真用了 8G 是两回事。</p><p>这时候让我关几个网页腾点地方，我还真得挨个看一眼。这个是安装文档，得留着。那个是刚搜到的报错，待会儿还要看。再往右一看，博客预览。</p><p>六月开箱，我还在数自己能开多少个标签页。现在我倒在数，到底有几个能关。</p><p>这就是我说的「勉强」。只写这篇文章，16G 够用。要是边写教程边开虚拟机验证步骤，我就开始惦记还有多少余量了。</p><h2 id="要看数字，我会挑最忙的时候看"><a href="#要看数字，我会挑最忙的时候看" class="headerlink" title="要看数字，我会挑最忙的时候看"></a>要看数字，我会挑最忙的时候看</h2><p>要是你手上正好也有台 Mac，想看看自己的内存到底够不够，可以挑一次平常干活最忙的时候，打开「活动监视器」，点「内存」，看看窗口底下那张「内存压力」图。</p><p>比如先让项目跑起来，接着开虚拟机，在里面也跑点东西，再切回编辑器接着写。看这段时间图怎么变，切窗口、补全代码有没有跟着变慢。等虚拟机里的活干完了，再看一眼。</p><p><a href="https://support.apple.com/zh-cn/guide/activity-monitor/actmntr1004/mac">苹果对这几个数字的解释</a>里有一项叫「已缓存文件」。系统会把暂时空闲的内存拿来缓存文件，方便下次再打开。所以只盯着「还剩几个 G」，很容易把自己吓一跳。</p><h2 id="要是重新买一次"><a href="#要是重新买一次" class="headerlink" title="要是重新买一次"></a>要是重新买一次</h2><p>我还是会选 Air。</p><p>六月写开箱，编译速度、屏幕、续航，挨个单独拎出来讲。说到重量，一句「单手拿着完全没有负担」就带过去了。</p><p>现在我倒想把这句挪到最前面去。</p><p>有时候出门前也说不准今天到底用不用得上电脑。要是明知道得出去干活，多重我都得背着。偏偏是这种可能用得上、也可能白背一天的时候，电脑够轻，我才愿意顺手把它带上。</p><p>这就是我用这台 MacBook 最主要的原因，方便携带。</p><p>所以要是能把六月的我叫回来，我就提醒他一句，选内存的时候，别急着关掉手头的项目。留着它，把平时用的虚拟机也开起来，照着自己写的教程从头跑一遍。</p><p>至于重量，倒是不用再试了。这半年出门前，我已经替他试过好多回了。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 苹果生态 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 虚拟化 </tag>
+            
+            <tag> MacBook Air </tag>
+            
+            <tag> M4 </tag>
+            
+            <tag> Apple </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>折腾了这么久的 NAS，最后我到底用上了什么？</title>
+      <link href="/what-i-use-my-nas-for/"/>
+      <url>/what-i-use-my-nas-for/</url>
+      
+        <content type="html"><![CDATA[<h1 id="折腾了这么久的-NAS，最后我到底用上了什么？"><a href="#折腾了这么久的-NAS，最后我到底用上了什么？" class="headerlink" title="折腾了这么久的 NAS，最后我到底用上了什么？"></a>折腾了这么久的 NAS，最后我到底用上了什么？</h1><p>要是有人问我，家里的 NAS 平时拿来干嘛，我能跟他聊半天。</p><p>玩客云怎么刷的，硬盘怎么挂的，Docker 里能跑点啥，飞牛上怎么部署服务。聊到网络这块儿，还能顺带提一嘴我做过个旁路由。</p><p>要是他再追问一句，那你平时往里面存什么？</p><p>电影。</p><p>嗯，前面说了半天，两个字就能答完。</p><span id="more"></span><h2 id="最早连电影都没想那么多"><a href="#最早连电影都没想那么多" class="headerlink" title="最早连电影都没想那么多"></a>最早连电影都没想那么多</h2><p>2025 年 3 月，我写了篇<a href="/wan-ke-yun-zuo-qing-nas-di-cheng-ben-kan-fan/">《玩客云做轻NAS低成本看番》</a>。现在回头看，这标题起得真好。买什么、图个便宜、拿来干嘛，基本都交代清楚了。</p><p>当时从闲鱼花几十块钱收了台玩客云，刷上 Armbian，手头正好还有块闲置硬盘，挂上就能用。</p><p>比如追的番更新了，给玩客云上的 Transmission 丢个下载任务，关电脑。等想看的时候，再从局域网里打开 Samba 共享的文件夹，找到那一集，点开。</p><p>这句话里我最喜欢的三个字，<strong>关电脑</strong>。</p><p>就为了等一集番下完，专门开着台电脑，总感觉哪儿不太划算。换成这小盒子，功耗低，发热也小，扔那儿一天到晚开着，我倒不怎么惦记它了。</p><h2 id="后来我开始给它找活干"><a href="#后来我开始给它找活干" class="headerlink" title="后来我开始给它找活干"></a>后来我开始给它找活干</h2><p>刚开始想得挺简单，能下、能看就行。等这两件事都搞定了，看着一台 24 小时开机、还能跑 Linux 的小机器，又总觉得只让它下东西有点浪费。</p><p>于是接着看 CasaOS，研究怎么用 Docker 装应用，翻别人家 NAS 上都跑了些什么。看教程的时候尤其容易产生一种错觉。</p><p>这个我用得上。这个也挺好。这个虽然暂时想不到干嘛，但都看到这一步了。</p><p>后来折腾到飞牛，光是给 AI 助手配环境，我就写了两篇文章。一篇讲<a href="/cowagent-fnnas-deploy/">怎么让局域网里的其他设备用上 CowAgent</a>，另一篇讲<a href="/headroom-fnnas-deploy/">给它接上 Headroom</a>。</p><p>两篇教程加起来，比我当初写玩客云看番的那篇长多了。光看博客，估计会觉得我天天在 NAS 上研究 AI。</p><p>可要是按平时用得最多的功能写教程，正文大概就这么长。</p><p>新建文件夹，把电影放进去。</p><p>完了。</p><h2 id="最没存在感的一个，旁路由"><a href="#最没存在感的一个，旁路由" class="headerlink" title="最没存在感的一个，旁路由"></a>最没存在感的一个，旁路由</h2><p>旁路由我也做了，不过确实没怎么用。硬要从这一堆东西里挑个「装完就吃灰」的，它算一个。</p><p>这事儿和存电影放一块儿就挺有意思。搭旁路由能折腾好一阵子，往硬盘里放部电影，拖一下鼠标就行。真到晚上想在家里看点什么，哪怕旁路由没开，我估计也想不起来。电影目录要是打不开，那可就得立马爬起来看看了。</p><p>我发现这个问题还挺适合反过来想。假如明天要重装，所有配置都得自己重新弄一遍，我会先恢复哪个？</p><p>我会先看硬盘认出来没有，电影目录还在不在，别的电脑能不能打开。接着把下载工具配好。那些跟着项目一起搭起来的服务，等下次要用那个项目再说。</p><p>之前写<a href="/my-homelab-setup/">《我的 Homelab 全家桶》</a>，把以后想添的多盘位 NAS、UPS、监控面板都列上去了。现在再让我列一遍，我还想往前面插一项，看看盘里哪些东西只有这一份，真要丢了还找不找得回来。</p><p>电影大多还能重新找。自己折腾好几天才弄明白的那份配置，可未必还记得当时是怎么改的。</p><h2 id="这几十块钱花得值吗"><a href="#这几十块钱花得值吗" class="headerlink" title="这几十块钱花得值吗"></a>这几十块钱花得值吗</h2><p>我觉得挺值。</p><p>先是拿它追番，顺便学会了怎么在 Linux 里挂硬盘、做共享。后来折腾了一圈，写了好几篇教程，又老老实实拿 NAS 存电影去了。</p><p>至于下一次打开共享文件夹，估计还有个问题解决不了。</p><p>存了这么多，今晚看哪部？</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 网络运维 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 玩客云 </tag>
+            
+            <tag> NAS </tag>
+            
+            <tag> Docker </tag>
+            
+            <tag> 飞牛NAS </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>从黑苹果到白苹果，我还会继续折腾吗？</title>
+      <link href="/surface-to-macbook/"/>
+      <url>/surface-to-macbook/</url>
+      
+        <content type="html"><![CDATA[<h1 id="从黑苹果到白苹果，我还会继续折腾吗？"><a href="#从黑苹果到白苹果，我还会继续折腾吗？" class="headerlink" title="从黑苹果到白苹果，我还会继续折腾吗？"></a>从黑苹果到白苹果，我还会继续折腾吗？</h1><p>5 月 24 日，我在博客里写，前几天心血来潮，想装一台完美黑苹果。</p><p>5 月 30 日，趁热打铁，又写了一篇<a href="/hei-ping-guo-ji-chu/">《黑苹果基础》</a>。</p><p>6 月 18 日，<a href="/macbook-air-m4-unboxing/">MacBook Air M4 开箱</a>。</p><p>把这三篇的日期放到一块儿看，多少有点像那种教程。</p><p>第一步，准备一个 U 盘。</p><p>第二步，配置好 EFI。</p><p>第三步，下单一台 MacBook。</p><span id="more"></span><h2 id="微软的平板，苹果的系统"><a href="#微软的平板，苹果的系统" class="headerlink" title="微软的平板，苹果的系统"></a>微软的平板，苹果的系统</h2><p>我手里那台 <a href="/surfacepro4/">Surface Pro 4</a> 还真跑起来过 macOS。</p><p>你说想体验一下 macOS，找台 Mac 用用多省事。可换成一台背后明明印着微软标志、掰开支架就能立在桌子上的平板，看到它进了苹果的桌面，这事儿就格外有意思。</p><p>尤其是 Surface 这种机器。拿到手，第一反应大概是摸一下屏幕。装完系统，触摸能不能用，恰好又成了一道题。</p><p>还有无线网卡、摄像头、休眠、触控笔。以前买电脑，压根想不到要把这些东西单独列一张表。</p><p>比如装好系统，关机，拔掉 U 盘，再按一下电源键。平时谁会特意测这个啊？可要是引导文件还留在 U 盘里，没拷到硬盘上，刚才还好好的苹果桌面，下次开机你就找不着了。</p><p>翻到那篇教程的最后，我发现自己还挺实在的。写完一大堆准备工作、驱动和常见问题，末尾给大家留了个建议。</p><blockquote><p>直接购买二手 MacBook &#x2F; Mac mini</p></blockquote><p>看来这篇教程，读得最认真的人可能是我自己。</p><h2 id="终于有一台可以放心装包里的电脑"><a href="#终于有一台可以放心装包里的电脑" class="headerlink" title="终于有一台可以放心装包里的电脑"></a>终于有一台可以放心装包里的电脑</h2><p>折腾 Surface 的时候，合上盖子再打开，我想知道它到底能不能正常唤醒。</p><p>换到 Air 上，合上盖子，往包里一塞，脑子里想的是充电器带没带。</p><p>我要是坐在桌前，手头没别的事，让我为了个驱动翻一晚上帖子，我可能还挺乐意。可要是已经背着电脑出了门，临时想改篇文章、跑个项目，这时候再让我查无线网卡兼不兼容，我大概就笑不出来了。</p><p>现在两台机器都有了用处。Air 跟着我出门，写代码、写博客。Surface 偶尔当平板带出去，想做点硬件兼容性测试、试个系统，还能把它拿出来。</p><p>有了台能随时干活的主力机，另一台反倒更敢随便折腾了。</p><h2 id="安分了一个星期"><a href="#安分了一个星期" class="headerlink" title="安分了一个星期"></a>安分了一个星期</h2><p>我本来还想写，换了白苹果，终于消停了。</p><p>一看日期，6 月 25 日，<a href="/mineradio-macos-port/">《把 Mineradio 移植到 macOS》</a>。</p><p>距离发开箱文，刚好七天。</p><p>当时想在 Mac 上用这个播放器，手头只有 Windows 版。好在它用 Electron 做的，试着把项目跑起来，窗口居然真弹出来了。</p><p>点全屏，没反应。</p><p>这个播放器的窗口是透明的，连系统那圈边框也去掉了。在 Mac 上，这俩设置凑到一起，原来那句 <code>setFullScreen(true)</code> 执行完，窗口还在原地，连个报错都不给我。</p><p>换成 <code>setSimpleFullScreen(true)</code>，总算铺满了。接下来还得管退出，窗口原来多大，退出来就得恢复多大，按 Esc 也得管用。光这一颗按钮，前前后后改了四处，收尾还给它打了个 DMG 安装包。</p><p>写到这儿我才发现，这两次折腾还挺像。</p><p>在 Surface 上，看到桌面出来觉得成了，接下来得挨个试哪些硬件能用。在 Mac 上，看到播放器窗口弹出来也觉得成了，手欠点了一下全屏，又有活干了。</p><h2 id="还会继续吗"><a href="#还会继续吗" class="headerlink" title="还会继续吗"></a>还会继续吗</h2><p>会啊。</p><p>只不过下次真想试个什么系统，我会先把这篇文章保存好，合上 MacBook。</p><p>然后去找那台 Surface 的充电器。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 苹果生态 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> macOS </tag>
+            
+            <tag> MacBook Air </tag>
+            
+            <tag> Apple </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>我的博客打开居然要等 20 秒</title>
+      <link href="/why-my-blog-took-20-seconds/"/>
+      <url>/why-my-blog-took-20-seconds/</url>
+      
+        <content type="html"><![CDATA[<h1 id="我的博客打开居然要等-20-秒"><a href="#我的博客打开居然要等-20-秒" class="headerlink" title="我的博客打开居然要等 20 秒"></a>我的博客打开居然要等 20 秒</h1><p>同一台电脑，同一个浏览器，前后打开了两次我的博客首页。</p><p>头一回，等到屏幕中间那个头像彻底消失，花了 <strong>20.88 秒</strong>。</p><p>紧接着再开一次，<strong>1.10 秒</strong>。</p><p>我要是只看第二次的结果，这篇文章大概就写到这儿了。</p><p>「我这儿打开挺快的啊。」</p><span id="more"></span><h2 id="一张差点背锅的图"><a href="#一张差点背锅的图" class="headerlink" title="一张差点背锅的图"></a>一张差点背锅的图</h2><p>我在 2025 年写过一篇<a href="/hexo-bo-ke-xing-neng-you-hua-zhi-nan/">《Hexo 博客性能优化指南》</a>，第一节就给图片优化标了个「优先级最高」。</p><p>按我自己的教程，先找张大图。还真有，首页有张头图接近 2 MB。看到这个大小，我连压缩工具都想好了。</p><p>然后看了一眼它发起请求的时间。</p><p><strong>第 19.68 秒。</strong></p><p>第 19.93 秒，收完了。</p><p>前面那十几秒白花花的屏幕，跟这张图有啥关系啊？它都还没上班。</p><p>我把 2026 年 12 月 29 日那次电脑端的记录往前拖。从浏览器开始访问首页算起，事情是这么个顺序。</p><table><thead><tr><th>从打开首页算起</th><th>浏览器这会儿在干嘛</th></tr></thead><tbody><tr><td>2.30 秒</td><td>收到首页的第一个字节</td></tr><tr><td>6.72 秒</td><td>收完 HTML，开始请求主样式表</td></tr><tr><td>12.96 秒</td><td>收完约 93 KB 的主样式表</td></tr><tr><td>13.10 秒</td><td>屏幕上终于画出了点东西</td></tr><tr><td>20.88 秒</td><td>全屏加载动画彻底消失</td></tr></tbody></table><p>最让我纳闷的是中间那份 <code>/css/index.css</code>。从发出请求到收到响应头用了 1.03 秒，接下来光收完这 93 KB 就花了 5.21 秒。样式表收完，过了大约 0.15 秒，屏幕就有画面了。</p><p>画出来的是我的头像。</p><p>也就是说，你第一次来我家，先在门口站上 13 秒。好不容易等到我出来了，我举着个牌子跟你说，再等等。</p><h2 id="明明写了-10-秒超时，怎么还能等-20-多秒"><a href="#明明写了-10-秒超时，怎么还能等-20-多秒" class="headerlink" title="明明写了 10 秒超时，怎么还能等 20 多秒"></a>明明写了 10 秒超时，怎么还能等 20 多秒</h2><p>我去翻了安知鱼主题里管加载动画的那几行代码。页面加载完就把遮罩撤掉，另外还设了个 10 秒的定时器，哪个先到听哪个的。等不及也可以自己点掉。</p><p>听着挺合理，问题出在这 10 秒从哪儿开始算。</p><p>另一次测试里，浏览器走到创建遮罩这一步，已经是第 13.52 秒了。定时器这才开始走，第 23.53 秒启动淡出，第 23.74 秒彻底消失。</p><p>难怪我觉得它等了半天才开始转。</p><p>我还做了个小实验。把首页放在本地，用手机大小的窗口打开，故意让主样式晚到 1.5 秒，再让一张隐藏的测试图晚到 4 秒。其他条件一样，一次留着遮罩，一次把它拿掉，看看什么时候能点到左上角的站名。</p><p>两边都是第 1.66 秒画出内容。没遮罩那边，第 1.67 秒就点到了。留着遮罩的那边，得等到第 4.10 秒。</p><p><strong>我想点的是左上角的站名，等的却是一张压根看不见的图。</strong></p><p>这两秒多是我在本地故意拖出来的。关掉遮罩以后，站名能早点儿点了，第一帧画面倒是一点儿没提前。换到线上究竟能省几秒，还得重新测。</p><h2 id="为什么我平时没觉得这么慢"><a href="#为什么我平时没觉得这么慢" class="headerlink" title="为什么我平时没觉得这么慢"></a>为什么我平时没觉得这么慢</h2><p>回头看开头那次只花了 1.10 秒的复访。浏览器手里已经有了好多文件，直接拿来用。上一次等到第 12.96 秒才收完的主样式表，这回第 0.68 秒就好了。</p><p>偏偏还有一组复访直接超时了。当天在同一条网络下，用全新的浏览器环境测了五次首页，三次等到遮罩退完，分别是 23.74 秒、20.88 秒和 19.13 秒。另外两次，测到结束都没等到画面出来。</p><p>所以这 20 秒是我亲眼等过的一回。换条线路，换个时间，结果都可能不一样。光凭这几次记录，我还真说不准到底是哪一段网络出了问题。</p><h2 id="下次再有人说慢"><a href="#下次再有人说慢" class="headerlink" title="下次再有人说慢"></a>下次再有人说慢</h2><p>我打算先把全屏遮罩关掉试试，再换两条线路，单独盯着首页和 <code>/css/index.css</code>，看看时间花在等响应上，还是花在接收文件上。那张快 2 MB 的图也得压，列表里放个小封面就够了。</p><p>如果你也搭了个博客，可以试试把所有无痕窗口关掉，重新开一个，按 F12，打开「网络」面板，再第一次访问自己的网站。等它加载完，保持缓存开启，接着刷新一次。把两次的请求摆在一起看，挺有意思的。</p><p>至于我，得给以前那篇优化指南补个第零步。</p><p><strong>先假装自己是个路人，来一趟自己的博客。</strong></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> Hexo </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Hexo </tag>
+            
+            <tag> 博客优化 </tag>
+            
+            <tag> 前端性能 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>我的 Hexo 博客维护经验：把写作、检查和发布变成固定流程</title>
       <link href="/hexo-blog-maintenance-workflow/"/>
       <url>/hexo-blog-maintenance-workflow/</url>
@@ -204,11 +386,11 @@
       
         <tags>
             
-            <tag> Headroom </tag>
-            
             <tag> CowAgent </tag>
             
             <tag> 飞牛NAS </tag>
+            
+            <tag> Headroom </tag>
             
             <tag> GLM </tag>
             
@@ -662,9 +844,9 @@
             
             <tag> Hexo </tag>
             
-            <tag> CI/CD </tag>
-            
             <tag> GitHub Actions </tag>
+            
+            <tag> CI/CD </tag>
             
             <tag> 自动化部署 </tag>
             
@@ -693,9 +875,9 @@
             
             <tag> Hexo </tag>
             
-            <tag> CI/CD </tag>
-            
             <tag> GitHub Actions </tag>
+            
+            <tag> CI/CD </tag>
             
             <tag> 自动化部署 </tag>
             
@@ -1384,11 +1566,11 @@
       
         <tags>
             
+            <tag> Windows </tag>
+            
             <tag> 虚拟机 </tag>
             
             <tag> VMware </tag>
-            
-            <tag> Windows </tag>
             
         </tags>
       
